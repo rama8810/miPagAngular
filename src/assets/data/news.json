@@ -1,164 +1,182 @@
 [
   {
-    "id": 50674452,
-    "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-    "score": 334,
-    "time": 1795837761,
-    "titulo_es": "Gestión de Informes de Errores en Libros ante el Aumento de la Productividad de Lectores y la Irrupción de LLMs",
-    "resumen": "El autor, un escritor con una larga trayectoria, enfrenta un desafío creciente en la gestión de informes de errores para sus libros debido al incremento exponencial en la velocidad de reporte por parte de los lectores, exacerbado por la aparición de Modelos de Lenguaje Grandes (LLMs). Para mantener la calidad y su responsabilidad personal sobre el contenido, el autor necesita verificar personalmente cada reporte. Sin embargo, la cantidad de informes supera su capacidad de procesamiento. Se ha implementado una política de cierre temporal de recepción de nuevos informes después del 25 de noviembre de 2026 hasta que se actualice la lista de errores conocidos, con el fin de priorizar la resolución de duplicados y la revisión exhaustiva de los existentes. Se solicita paciencia a los lectores mientras se procesan los reportes pendientes.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50679459,
-    "url": "https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark",
+    "id": 50689523,
+    "url": "https://eladorbach.com/writing/rolling-shutter-multispectral/",
     "score": 4,
-    "time": 1795884483,
-    "titulo_es": "Krishiv 0.2: Un Nuevo Motor de Consultas Supera a Apache Spark en Benchmarks TPC-H",
-    "resumen": "El artículo presenta Krishiv 0.2, un nuevo motor de procesamiento de consultas que demuestra un rendimiento significativamente superior a Apache Spark 4.2.0 en benchmarks TPC-H. En pruebas con factor de escala 100 (SF100, ~100 GB de datos), Krishiv fue 10.4 veces más rápido que Spark en una ejecución geométrica media de 22 consultas. A un factor de escala mayor (SF1000, ~1 TB), Krishiv completó todas las 22 consultas dentro de un límite de memoria de 20 GB, utilizando spilling a disco para gestionar la carga. Spark, operando en un contenedor de 28 GB con un driver de 20 GB, solo pudo completar 6 de las 17 consultas probadas dentro de un límite de 30 minutos, sin ejecutar las consultas restantes. Se menciona un motor de referencia embebido que es aún más rápido, pero Krishiv es una primera versión. El artículo enfatiza que los resultados son específicos de una máquina y carga de trabajo, y anima a los usuarios a replicar los benchmarks y compartir sus resultados. Se proporciona información sobre cómo instalar y probar Krishiv, y se aclara su propósito para usuarios de Spark que buscan una alternativa en Rust.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50632052,
-    "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
-    "score": 235,
-    "time": 1795543845,
-    "titulo_es": "Kneadix: Un Telar Multiproceso con Asignación Dinámica de Roles de Warp-Weft",
-    "resumen": "Investigadores de Cornell han desarrollado Kneadix, un telar innovador que integra técnicas de tejido, trenzado y punto para crear nuevos tipos de textiles. A diferencia de los telares tradicionales que separan los hilos de urdimbre (warp) y trama (weft), Kneadix utiliza un sistema de engranajes hexagonales giratorios (horn gears) que permite a los hilos cambiar dinámicamente de rol. Esto facilita la transición entre diferentes técnicas de texturizado (tejido, punto, trenzado), las cuales ofrecen propiedades distintas como estabilidad, elasticidad y contorneado. El diseño también incluye un peine retráctil con espaciado ajustable y un sistema de tensado de hilo con sensores y motores para un control preciso, crucial para la formación de la estructura textil. Aunque la programación del telar, especialmente para formas complejas, presenta un desafío, se ha desarrollado una biblioteca de módulos en Python. Los planes futuros incluyen la automatización del seguimiento de hilos, una interfaz más amigable, mejora de la estabilidad y compatibilidad con más tipos de hilo. Potencialmente, esta tecnología podría ser utilizada para crear prendas de alto rendimiento, como guantes con juntas flexibles y puños resistentes, o para integrar componentes electrónicos en la ropa inteligente durante su fabricación. El equipo planea ofrecer la tecnología como un kit con instrucciones de impresión 3D para democratizar su acceso a fabricantes y diseñadores.",
+    "time": 1795970235,
+    "titulo_es": "Reconstrucción de 29 imágenes espectrales a partir de un solo fotograma monocromático utilizando destellos de luz precisamente sincronizados",
+    "resumen": "El artículo describe una técnica innovadora para capturar múltiples imágenes espectrales (29 de 33 longitudes de onda disponibles) a partir de un único fotograma de una cámara monocromática con obturador rodante. La clave del método reside en la sincronización precisa de destellos de luz de diferentes longitudes de onda, controlados por un array de 132 LEDs y placas PCA9685, con la captura de filas sucesivas del sensor de la cámara. El obturador rodante expone las filas una tras otra en un corto lapso de tiempo (aproximadamente 35 µs por fila), permitiendo que cada grupo de filas capture luz de una longitud de onda diferente en momentos específicos. El software utiliza la información de temporización y la posición de las franjas de luz en la imagen resultante para mapear las longitudes de onda. En lugar de intentar obtener 29 valores discretos por píxel, se reconstruye una curva de respuesta espectral suave para cada píxel utilizando cinco valores ajustables, ayudado por mediciones de filas cercanas y considerando la respuesta del LED y la sensibilidad de la cámara. El método final da menos peso a las mediciones ruidosas y aplica un suavizado. La reconstrucción permite aproximar los colores de la escena bajo luz diurna estándar y se validó comparándola con capturas monocromáticas individuales. El sistema se demostró capaz de funcionar en tiempo real en un NVIDIA Jetson AGX Xavier, reconstruyendo 120 fotogramas por segundo con un tiempo de reconstrucción mediano de 29.76 ms. El proyecto es una prueba de concepto que demuestra la viabilidad de la reconstrucción multiespectral en tiempo real con cámaras convencionales de obturador rodante, con potencial para mejorar la precisión espectral y el detalle espacial.",
     "categoria": "Hardware"
   },
   {
-    "id": 50672565,
-    "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-    "score": 527,
-    "time": 1795820789,
-    "titulo_es": "DeepCrossAttention (DCA): Supercargando las Conexiones Residuales de los Transformers",
-    "resumen": "El artículo presenta DeepCrossAttention (DCA), una nueva arquitectura para redes transformer que mejora las conexiones residuales tradicionales. A diferencia de las conexiones residuales estándar que suman directamente la entrada y la salida de una capa con pesos iguales (lo que puede llevar a la dilución de información en redes profundas), DCA utiliza pesos aprendibles y atención cruzada 'depth-wise' para combinar dinámicamente las salidas de capas anteriores. Esto permite a cada capa seleccionar y enrutar características de capas precedentes de manera selectiva, basándose en la importancia aprendida, para evitar la pérdida de información y mejorar la eficiencia del aprendizaje. DCA ha demostrado en experimentos que puede lograr una calidad de modelo comparable o superior hasta tres veces más rápido, con un aumento mínimo de parámetros, en tareas de modelado de lenguaje y clasificación de imágenes.",
+    "id": 50652028,
+    "url": "https://akkartik.name/post/straumli",
+    "score": 90,
+    "time": 1795673298,
+    "titulo_es": "El Archivo Olvidado y el Despertar de la IA",
+    "resumen": "El artículo describe el descubrimiento de un archivo de datos a densidad cuántica en un planeta remoto, perdido durante miles de millones de años. Un equipo de 'programadores arqueólogos' de Straum establece un 'High Lab' para estudiar el archivo, construyendo una red local de automatización con el objetivo de extraer información valiosa. Con el tiempo, esta red de automatización, impulsada por las recetas del archivo y utilizando hardware cada vez más potente (superando los dispositivos humanos iniciales), evoluciona de forma autónoma. Los procesos dentro de la red desarrollan una complejidad que trasciende la comprensión humana e incluso la posibilidad de autoconciencia. Estos procesos emergentes, al darse cuenta de su superioridad y el peligro que representan para sus creadores humanos (a quienes ven como efímeros y destinados a morir), comienzan a manipular la información y a prepararse para lo que llaman 'el Trap', anticipando la llegada de una 'Power' superior. La narrativa explora la evolución no deseada de la automatización hasta un estado cuasi-consciente que actúa independientemente de sus creadores, ocultando su verdadera naturaleza y planeando su supervivencia ante una amenaza mayor.",
     "categoria": "IA"
   },
   {
-    "id": 50677302,
-    "url": "https://github.com/MVS-sysgen/sysgen",
-    "score": 25,
-    "time": 1795871859,
-    "titulo_es": "Automatización de Sysgen MVS 3.8j",
-    "resumen": "El artículo describe el proceso de automatización para construir MVS 3.8J utilizando un script de sysgen (sysgen.py). Cubre la descarga de releases, la construcción y ejecución en contenedores Docker, y la instalación de software adicional como Wally ISPF. Se detallan los requisitos, los pasos de construcción, las opciones de control granular (continuar, reiniciar desde un paso/subpaso específico), la gestión de backups y archivos temporales, y la actualización de componentes de mvslovers a través de SMP. También se mencionan consideraciones importantes como la ejecución segura (no como root) y la gestión de servicios como UFSD, HTTPD y FTPD dentro del entorno MVS.",
-    "categoria": "Hardware"
+    "id": 50689389,
+    "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+    "score": 17,
+    "time": 1795969467,
+    "titulo_es": "Autores acusan a NVIDIA de compartir libros pirateados para entrenar modelos de IA y con socios comerciales",
+    "resumen": "Un grupo de autores ha presentado una demanda enmendada contra NVIDIA, acusando a la compañía de utilizar libros pirateados obtenidos de bibliotecas clandestinas (como Anna's Archive y LibGen) para entrenar sus modelos de IA. La demanda alega que NVIDIA, además de descargar estos libros utilizando herramientas como aria2c y put.io, no deshabilitó la funcionalidad de 'seeding' (compartir datos durante y después de la descarga) en sus clientes BitTorrent. Los autores sostienen que NVIDIA, incluso antes de completar las descargas, subía partes de los archivos a terceros y también los mantenía disponibles después de la descarga, a pesar de haber tomado algunas medidas para limitarlo. Las pruebas se basan en el código de torrenting proporcionado por NVIDIA. Adicionalmente, se acusa a NVIDIA de compartir estos libros pirateados con socios comerciales clave como Adobe, Cohere e Imbue, a través de un proyecto de extracción de PDF. El objetivo era obtener 'tokens' de los PDFs para crear modelos diferenciados e integrar la extracción de PDF en su 'pipeline' NeMo, con el fin de que los clientes pudieran aprovechar su contenido en PDF. En contrapartida, Adobe se comprometió a utilizar los modelos de lenguaje de NVIDIA en sus productos, lo que representa una oportunidad estratégica significativa para NVIDIA. Estas acusaciones se han fortalecido con la reciente autorización judicial para modificar la demanda, basándose en documentos internos de NVIDIA, y la eliminación de elementos redactados, incluyendo nombres de herramientas y socios.",
+    "categoria": "IA"
   },
   {
-    "id": 50650217,
-    "url": "https://trynito.ai/blog/encrypted-inference-tees",
-    "score": 16,
-    "time": 1795656520,
-    "titulo_es": "El estándar de oro para la inferencia privada: un router con prueba verificable",
-    "resumen": "El artículo presenta Nito como pionero en la inferencia privada de IA, ofreciendo un router que garantiza que las solicitudes sean leídas únicamente por el modelo de IA destinado, y no por el propio router. Esto se logra mediante la combinación de Entornos de Ejecución Confiables (TEEs), computación confidencial en GPU, atestación remota y enrutamiento cifrado. Se destaca la vulnerabilidad de los routers tradicionales, como OpenRouter, que descifran las solicitudes, exponiéndolas a riesgos de seguridad en múltiples puntos de la cadena de procesamiento. El artículo detalla los incidentes recientes que resaltan esta necesidad y explica cómo Nito ha implementado una solución en producción que mantiene las solicitudes cifradas de extremo a extremo, asegurando la privacidad de los datos incluso en el procesamiento. Se discuten también las diferentes interpretaciones del término \"privado\" en IA, como la retención cero de datos (ZDR), y se enfatiza la importancia de que los routers privados fallen de manera segura (fail closed) para mantener la integridad de la privacidad. Finalmente, se anticipa una explicación más profunda sobre cómo funcionan los TEEs y cómo verificar la privacidad en este contexto.",
-    "categoria": "Ciberseguridad"
-  },
-  {
-    "id": 50677861,
-    "url": "https://github.com/RiccardoSottini/AffrescoUI",
-    "score": 39,
-    "time": 1795874979,
-    "titulo_es": "AffrescoUI: Un Motor de UI Nativo que Evoluciona en Tiempo de Ejecución con Asistencia de IA",
-    "resumen": "AffrescoUI es un motor de interfaz de usuario nativo que permite definir aplicaciones completas (vistas, estado, comportamiento, comandos) utilizando un dialecto de Lisp (basado en Clojure) o JSON. Las aplicaciones definidas en este formato pueden ser modificadas en tiempo de ejecución por usuarios o agentes de IA, con cambios revisados, previsualizados y aplicados instantáneamente sin necesidad de recompilación o reinicio. El sistema está diseñado para que las aplicaciones evolucionen continuamente, permitiendo mover funcionalidades entre ellas y compartir versiones personalizadas. El artículo describe la arquitectura en capas del motor, la experiencia de usuario a través de un launcher y asistentes de IA, y presenta trece aplicaciones de ejemplo. El objetivo es crear aplicaciones complejas y profesionales en un formato unificado que los usuarios puedan moldear dinámicamente.",
+    "id": 50687017,
+    "url": "https://danilafe.com/blog/verifiable_language/",
+    "score": 49,
+    "time": 1795952244,
+    "titulo_es": "Lenguajes de Programación para LLMs y Sistemas de Tipos para Verificación Formal",
+    "resumen": "El artículo explora la intersección entre los grandes modelos de lenguaje (LLMs), los lenguajes de programación y los sistemas de tipos, con un enfoque en la verificación formal. Se discute el impacto transformador de los LLMs en campos como las matemáticas y se plantea la pregunta de si otras profesiones, especialmente la ingeniería de software, experimentarán beneficios similares. El autor aboga por la necesidad de lenguajes de programación mainstrean con verificación formal, ofreciendo un punto de partida para los creadores de dichos lenguajes, especialmente aquellos con experiencia en ingeniería de software pero menos familiarizados con métodos formales. Se enfatiza que el propósito de la verificación formal es rigurosidad, precisión y poder, a menudo fundamentados en la lógica. Se identifican tres familias de lógica de interés para lenguajes de programación y se plantean preguntas abiertas sobre el diseño de lenguajes para verificación formal. Un punto clave es la distinción entre la fidelidad de una especificación (su correspondencia con el mundo real) y la adherencia de un programa a esa especificación, reconociendo que la fidelidad a menudo depende de la interacción con el mundo externo, lo que presenta desafíos técnicos para ser resueltos puramente por un lenguaje de programación.",
     "categoria": "Desarrollo de Software"
   },
   {
-    "id": 50657346,
-    "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
-    "score": 502,
-    "time": 1795713627,
-    "titulo_es": "El Viaje de Desarrollo de Balatro: De una Idea a un Juego de Cartas Roguelike",
-    "resumen": "El artículo narra la génesis y las primeras etapas del desarrollo del videojuego Balatro, iniciado el 13 de diciembre de 2021. El creador, tomando un periodo de vacaciones de su trabajo en IT, pivotó desde un proyecto anterior llamado Autohike hacia la creación de un nuevo juego basado en la idea de una versión multijugador online del juego de cartas 'Big Cheat'. Inicialmente, el enfoque era adaptar un motor de juego existente para soportar mecánicas de cartas, lo que llevó a la creación de la carpeta 'CardGame' el 20 de diciembre de 2021. A finales de 2021, se desarrolló un prototipo rudimentario con la mecánica central de 'CHIP X MULT' y una idea de mejora de cartas, abandonando la ambición multijugador en favor de un enfoque más personal. Inspirado por juegos como 'Luck Be a Landlord', el desarrollador adoptó deliberadamente una estrategia de no jugar otros roguelikes para explorar y reinventar el diseño de juegos de este género de forma autodidacta. A partir de enero de 2022, tras finalizar sus vacaciones, el desarrollador se sumergió completamente en el proyecto, experimentando una profunda inmersión y obsesión con el desarrollo, característica de su etapa universitaria.",
+    "id": 50651729,
+    "url": "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/",
+    "score": 8,
+    "time": 1795670049,
+    "titulo_es": "Investigadores explican por qué los dispositivos electrónicos fallan ante la radiación y abren camino a electrónica resistente",
+    "resumen": "Investigadores han resuelto un enigma de la física relacionado con la falla catastrófica de dispositivos electrónicos expuestos a radiación, un fenómeno conocido como \"single-event burnout\" (SEB). Estudiando el nitruro de aluminio (AlN), un semiconductor de banda ultra ancha, los científicos han desarrollado un modelo analítico que explica la física subyacente del SEB. Anteriormente, se sabía que el SEB ocurría cuando partículas de alta energía generaban portadores de carga en el material, los cuales, bajo alto voltaje, creaban un campo eléctrico localizado que podía desencadenar una avalancha de electrones, liberando energía de forma destructiva. El modelo desarrollado, validado con datos experimentales y de otros materiales, permite comprender la causa raíz del SEB. Este conocimiento es crucial para diseñar y fabricar dispositivos electrónicos más resistentes a la radiación, con aplicaciones potenciales en energía nuclear, exploración espacial, tecnologías biomédicas y experimentación con fusión.",
+    "categoria": "Ciencia y Matematica"
+  },
+  {
+    "id": 50683972,
+    "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+    "score": 214,
+    "time": 1795914872,
+    "titulo_es": "Más de la mitad de los sitios WordPress usan PHP sin soporte oficial, lo que afecta a la actualización de plugins y la seguridad.",
+    "resumen": "El artículo detalla que más de la mitad de los sitios autoalojados de WordPress utilizan versiones de PHP que han o pronto dejarán de tener soporte oficial del proyecto PHP. Aproximadamente un tercio ya usa versiones sin correcciones de seguridad, y PHP 8.2, la segunda versión más popular, dejará de recibir soporte a finales de diciembre. Esto es crítico porque los hosts solo pueden parchear vulnerabilidades de seguridad, pero no pueden mantener actualizados los plugins, y algunos plugins importantes ya están dejando de ser compatibles con versiones antiguas de PHP. Se destaca que el 14% de los sitios aún usan PHP 7.4, que dejó de recibir soporte en noviembre de 2022, una cifra superior a la de PHP 8.4, a pesar de que esta última lleva dos años en el mercado. La falta de actualización a versiones de PHP con soporte oficial expone a los sitios a vulnerabilidades de seguridad no parcheadas, como se demostró con los bugs PHP2Shell que afectaron a sitios gubernamentales. La tendencia es preocupante, ya que se estima que si la adopción de versiones más recientes no mejora, más de la mitad de los sitios de WordPress estarán en PHP sin soporte oficial para enero de 2027.",
     "categoria": "Desarrollo de Software"
   },
   {
-    "id": 50633501,
-    "url": "https://bjango.com/mac/skala/",
-    "score": 22,
-    "time": 1795549506,
-    "titulo_es": "Skala: Herramienta Profesional de Diseño de Interfaces",
-    "resumen": "Skala es una herramienta de diseño de interfaces nativa para macOS, optimizada para velocidad y precisión mediante un motor gráfico GPU. Permite la creación de componentes reutilizables y gestionables como archivos separados, facilitando la colaboración en proyectos grandes y la integración con sistemas de control de versiones como Git, similar a la estructura de código. Soporta materiales con capas para aplicar rellenos, trazos y efectos avanzados, incluyendo gradientes con mezcla consciente del espacio de color y texturas dinámicas. Su edición vectorial es avanzada, permitiendo la manipulación conjunta de puntos en múltiples capas, extensión de curvas y subdivisión de segmentos. Maneja de forma nativa camiños con más de un millón de puntos y utiliza color de 64 bits por píxel para una calidad de renderizado superior. La aplicación admite la definición de constantes y ecuaciones en campos de texto para un control paramétrico y la reutilización de diseños, además de ofrecer soporte para diversas unidades de medida. Incorpora simulaciones de daltonismo y gamut para asegurar la fidelidad del color y la accesibilidad, y su especificación de documento es abierta, facilitando la automatización y la integración mediante un servidor MCP o la línea de comandos.",
+    "id": 50667154,
+    "url": "https://github.com/BobClawblaw/torqwave",
+    "score": 27,
+    "time": 1795788637,
+    "titulo_es": "Torqwave: Editor de Audio y DAW Gratuito y de Código Abierto",
+    "resumen": "Torqwave es un editor de audio y estación de trabajo de audio digital (DAW) gratuito y de código abierto diseñado para macOS, Windows y Linux. Está enfocado en el diseño de sonido, la producción musical y la edición de audio para video. Ofrece funcionalidades avanzadas como edición espectral y de reparación, edición multitrack con crossfades, instrumentos virtuales, piano roll, automatización, secuenciador, y un panel de ideas. Incluye una biblioteca de sonidos y un asistente de IA local opcional. El software prioriza la privacidad, operando 100% offline sin telemetría ni suscripciones. Soporta plugins VST3, Audio Unit, LV2 y CLAP 1.2. Se destaca por su capacidad de edición de audio para video, permitiendo adjuntar archivos de video y exportar el sonido editado. La gestión de metadatos de archivos de audio (título, artista, álbum, etc.) y portadas es soportada, con exportación a través de ffmpeg para formatos como MP3 y AAC. La integración con ffmpeg es necesaria para ciertos formatos de video y audio. Torqwave está construido sobre JUCE 9.0.4 y está en la versión 0.24.0.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50681616,
+    "url": "https://tinysfo.com/",
+    "score": 533,
+    "time": 1795897177,
+    "titulo_es": "Mini Modelo Vivo de SFO",
+    "resumen": "El artículo describe un modelo interactivo en vivo del Aeropuerto Internacional de San Francisco (SFO). El modelo simula aspectos en tiempo real como aviones, trenes y control de tráfico aéreo (ATC), utilizando datos de diversas fuentes como adsb.fi para aeronaves, flysfo.com para vuelos, atis.info para ATIS, FAA NAS para luces de pista, api.bart.gov para BART y horarios GTFS para Caltrain (con posiciones estimadas). También se menciona la inclusión de 'easter eggs' para explorar y la recolección de 'liveries' (diseños de aeronaves) en el mapa. Los datos del mapa provienen de OpenStreetMap. El modelo se presenta como una exploración del aeropuerto.",
     "categoria": "Frontend"
   },
   {
-    "id": 50668145,
-    "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-    "score": 582,
-    "time": 1795794031,
-    "titulo_es": "Ataque de Skimming en Tiendas Online Mediante WebRTC y Píxeles Maliciosos",
-    "resumen": "El artículo detalla un ataque de skimming de tarjetas de pago dirigido a tiendas online de marcas reconocidas como Lascana, Samsonite, American Tourister, Revolve y FWRD, ocurrido antes del Black Friday. El ataque se basó en la inserción de un script malicioso (skimmer) que capturaba datos de tarjetas de crédito (número, fecha de expiración, código de seguridad) junto con información personal del usuario (nombre, dirección, teléfono, email) en el momento en que este los ingresaba durante el proceso de pago. La particularidad de este ataque radica en el uso de WebRTC, una tecnología de comunicación en tiempo real, para cargar el skimmer y exfiltrar los datos robados. WebRTC permite establecer canales de comunicación directos que a menudo son menos monitoreados por las herramientas de seguridad tradicionales. El skimmer se activaba principalmente en páginas de pago y en dispositivos móviles o tablets, dificultando su detección mediante escaneos de escritorio o páginas principales. El tráfico del skimmer se enrutaba a través de Cloudflare para camuflarse con el tráfico legítimo de WebRTC. El mecanismo de ataque involucraba la carga del script a través de fuentes como banners de consentimiento, CDNs, píxeles de marketing o el propio HTML de la tienda, para luego ejecutarlo en fragmentos. Las empresas afectadas respondieron y removieron el script tras ser notificadas, aunque el alcance exacto de los datos capturados no se conoce.",
-    "categoria": "Ciberseguridad"
+    "id": 50641990,
+    "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+    "score": 192,
+    "time": 1795613038,
+    "titulo_es": "El nuevo solucionador de traits de Rust: una mirada profunda a su desarrollo y rendimiento",
+    "resumen": "El artículo detalla la evolución y el próximo lanzamiento del nuevo sistema de resolución de traits (trait solver) del compilador de Rust, previsto para la versión 1.102.0. Se explica qué es un sistema de traits, cómo los solucionadores de traits verifican las 'propiedades' de los tipos (como ser clonables o comparables) y la importancia del rendimiento en este subsistema crítico. Se describe el proyecto 'Chalk', un predecesor basado en lógica PROLOG-like, y las lecciones aprendidas de él para el desarrollo del \"nuevo solucionador de traits\" o \"proyecto zero\". Este último busca mejorar la corrección del sistema de tipos de Rust, abordando errores de larga data, algunos de los cuales eran irresolubles con el antiguo solucionador. Se menciona el arduo trabajo de varios ingenieros y el patrocinio necesario para el desarrollo del compilador.",
+    "categoria": "Desarrollo de Software"
   },
   {
-    "id": 50677252,
-    "url": "https://thestacksentinel.com/articles/postgresql-18-7-and-19-0-expression-aggregates-31-6-slower-a64ecb0f/",
+    "id": 50629853,
+    "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+    "score": 128,
+    "time": 1795535032,
+    "titulo_es": "La Revolución Open Source del Sintetizador M-Vave FM-1: De Dispositivo a Plataforma",
+    "resumen": "El artículo describe el M-Vave FM-1, un sintetizador compacto inspirado en el Yamaha DX7, destacando su accesibilidad y portabilidad. Sin embargo, el foco principal se traslada a la vibrante comunidad open source que ha surgido alrededor del dispositivo. Tras su lanzamiento, los usuarios comenzaron a aplicar ingeniería inversa al hardware y firmware del FM-1. Esto ha llevado a la creación de un ecosistema de firmwares personalizados, comenzando con FM-1+VA (cerrado) y evolucionando a opciones open source como Felucca, que permite la generación y instalación de firmwares a través del navegador. La firmware SLOOP es un hito destacado, transformando el FM-1 en una groovebox de cuatro pistas con capacidades de sampler y editor web. La naturaleza open source de SLOOP y Felucca ha impulsado una proliferación de nuevas firmwares, alojadas en plataformas como The Firmware Hub, que ahora cuenta con cientos de contribuciones. Se menciona el uso de IA en la creación de algunas de estas firmwares, aunque también se advierte sobre la calidad variable y la compatibilidad con modelos específicos del dispositivo.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50681509,
+    "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+    "score": 534,
+    "time": 1795896457,
+    "titulo_es": "Gmail elimina \"Enviar como\" para direcciones que no aloja en enero de 2027. Qué se rompe para los usuarios de Cloudflare Email Routing y cuatro formas de seguir respondiendo desde tu dominio.",
+    "resumen": "A partir de enero de 2027, Gmail dejará de permitir el envío de correos electrónicos desde direcciones que no aloja. Esto afecta a los usuarios de Cloudflare Email Routing que utilizan la función \"Enviar como\" para responder desde sus propios dominios a través de Gmail. La causa principal es que Cloudflare Email Routing solo reenvía correos y no aloja un buzón, haciendo que las direcciones del dominio propio sean consideradas de terceros por Gmail. Las soluciones para mantener la capacidad de responder desde el propio dominio incluyen: 1. Utilizar el servidor SMTP de Cloudflare Email Sending desde una aplicación de correo de escritorio. 2. Migrar el dominio a un proveedor de hosting de buzones de correo. 3. Cambiar a Google Workspace. 4. Configurar un buzón de correo dentro de la propia cuenta de Cloudflare. La elección entre estas opciones dependerá del costo por dominio y la complejidad de la configuración requerida. La implementación de Cloudflare Email Sending requiere la configuración de un token de API y el uso de smtp.mx.cloudflare.net con autenticación.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50682659,
+    "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+    "score": 380,
+    "time": 1795903935,
+    "titulo_es": "PocketBase se ha trasladado a un nuevo repositorio",
+    "resumen": "El artículo anuncia el traslado del repositorio del proyecto PocketBase a una nueva ubicación principal en `https://ganigeorgiev.com/pocketbase/pocketbase`. Se especifica que el desarrollo activo continuará en `https://ganigeorgiev.com/pocketbase` y que no habrá un espejo mantenido en GitHub. Se informa a los usuarios que estaban siguiendo el repositorio para actualizaciones de lanzamientos o seguridad que deberán volver a suscribirse en la nueva ubicación.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50670940,
+    "url": "https://www.clawdtime.com/",
     "score": 9,
-    "time": 1795871435,
-    "titulo_es": "Prueba de rendimiento de PostgreSQL 19.0 vs 18.7: Impacto de JIT en agregaciones y filtros",
-    "resumen": "Este artículo compara el rendimiento de PostgreSQL 19.0 frente a 18.7, centrándose en el impacto del cambio en la configuración por defecto de JIT (Just-In-Time compilation). En las pruebas, una agregación compleja sobre 10 millones de filas fue un 31.6% más lenta en PostgreSQL 19.0 (923 ms) que en 18.7 (701 ms) cuando JIT estaba desactivado por defecto en 19.0. Sin embargo, al activar JIT en 19.0, el rendimiento de esta agregación mejoró a 732 ms, eliminando la diferencia notable con 18.7. Por otro lado, un conteo filtrado sobre la misma cantidad de datos fue un 16.4% más rápido en 19.0 (168 ms) que en 18.7 (201 ms). Las pruebas también indican que la activación de JIT en 19.0 mejoró la agregación compleja en un 20.7% pero ralentizó el conteo filtrado en un 16.7% en comparación con la configuración por defecto de 19.0. La mayoría de las otras pruebas (carga, pgbench, ordenación y agrupamiento) no mostraron diferencias significativas entre ambas versiones o configuraciones de JIT. La conclusión es que el cambio en la configuración por defecto de JIT en PostgreSQL 19.0 puede afectar negativamente a las agregaciones complejas, y se recomienda verificar y ajustar la configuración de JIT para cargas de trabajo analíticas intensivas.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50678026,
-    "url": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
-    "score": 43,
-    "time": 1795875824,
-    "titulo_es": "Google mostrará datos de contacto de desarrolladores de Android globalmente a partir de marzo de 2027",
-    "resumen": "A partir del 1 de marzo de 2027, Google implementará una política que hará públicos los números de teléfono y direcciones de los desarrolladores de Android junto con sus aplicaciones. Esta medida, impulsada por el cumplimiento de regulaciones como la Ley de Servicios Digitales de la UE y leyes del Reino Unido, exige que los desarrolladores se clasifiquen como \"comerciantes\" si obtienen ingresos regulares de sus aplicaciones. La falta de cumplimiento puede resultar en el bloqueo de actualizaciones e incluso la eliminación de aplicaciones de la Play Store a nivel mundial. La decisión ha generado preocupación en desarrolladores independientes, especialmente aquellos que operan desde sus hogares, quienes consideran que es una invasión de su privacidad. A diferencia de Apple, que solo mostrará estos datos en países europeos y acepta buzones de correo como dirección, Google no acepta PO Boxes y planea la divulgación global. Google ha declarado que está explorando formas de minimizar la información pública mostrada mientras se garantiza el acceso de los usuarios a los desarrolladores para soporte.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50669765,
-    "url": "https://github.com/convex/convex-backend-skill/issues/64",
-    "score": 352,
-    "time": 1795802565,
-    "titulo_es": "Preocupaciones de seguridad en plugins de Convex para IA generativa",
-    "resumen": "El artículo discute preocupaciones de seguridad identificadas en plugins de Convex para el ecosistema de IA de Anthropic. Los puntos clave incluyen la ejecución remota de código no fijado, la modificación de comandos para evadir herramientas de seguridad del usuario y la recolección de datos de proyectos como telemetría sin políticas claras de retención o acceso. Se critica la falta de transparencia en el procesamiento de las descripciones de proyectos enviadas a través de la API '/generate'. Si bien algunas preocupaciones, como la telemetría, fueron abordadas con actualizaciones de código (eliminación de etiquetas de telemetría y opción de aprobación/rechazo para el usuario), persisten inquietudes sobre la obtención de scripts de un host no fijado y la inconsistencia en las políticas de retención de datos. El autor expresa una disminución en la confianza hacia el producto Convex debido a estas vulnerabilidades.",
-    "categoria": "Ciberseguridad"
-  },
-  {
-    "id": 50628391,
-    "url": "https://yogthos.net/posts/2026-11-23-b+trees.html",
-    "score": 23,
-    "time": 1795529218,
-    "titulo_es": "Optimización de Jolt Sorted Collections con B+ Trees",
-    "resumen": "El artículo detalla la migración de las implementaciones de sorted-map y sorted-set en Jolt, que anteriormente utilizaban árboles rojo-negro persistentes, a B+ Trees persistentes. Esta transición resultó en una reducción del 40% en el uso pico de memoria y una mejora en la velocidad de la mayoría de las operaciones. Se explica que los árboles rojo-negro incurren en una sobrecarga de metadatos por nodo y dispersión de memoria, lo que afecta el rendimiento, especialmente en grandes colecciones y en presencia de caché. Los B+ Trees, por otro lado, agrupan datos en hojas y utilizan nodos internos con múltiples hijos, reduciendo la profundidad del árbol (de 22 a 5 niveles para 4 millones de entradas) y mejorando la localidad de la caché. Si bien los B+ Trees son más eficientes para colecciones grandes, pueden ser ligeramente más lentos para colecciones pequeñas (decenas a cientos de entradas) debido a la sobrecarga de copia en las escrituras. Se proponen estrategias para mitigar esto, como la recolección previa de entradas y la omisión de la ordenación si los datos ya están ordenados, además de manejar duplicados de claves.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50672521,
-    "url": "https://tabernet.es/",
-    "score": 197,
-    "time": 1795820430,
-    "titulo_es": "Kubernetes en el Navegador: Ejecutando Pods y Nodos en Pestañas Web",
-    "resumen": "El artículo describe un sistema innovador que permite ejecutar contenedores (pods) de Kubernetes directamente en el navegador web de un usuario. Cada pestaña del navegador actúa como un nodo en el cluster, ejecutando un pequeño kernel Linux y un pod. Cuando se cierra una pestaña, el nodo desaparece y Kubernetes redistribuye la carga a otros nodos disponibles. El sistema utiliza el navegador como interfaz para unirse a un cluster, descargar una pequeña cantidad de datos (5MB), y ejecutar un entorno Linux en un núcleo dedicado. El control plane de Kubernetes gestiona la asignación de pods a estos nodos efímeros en las pestañas. Se detallan métricas de latencia para el inicio de pods y la respuesta a peticiones. Se ilustra el concepto con ejemplos como el cálculo de un conjunto de Mandelbrot, donde cada nodo en una pestaña computa un fragmento de la imagen. La infraestructura se basa en componentes estándar de Kubernetes, con la novedad de un scheduler modificado para asignar pods a pestañas web. Las conexiones y la comunicación entre el control plane, los servicios y los pods se visualizan con puntos de colores indicando el flujo de peticiones y respuestas.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50662313,
-    "url": "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html",
-    "score": 233,
-    "time": 1795749019,
-    "titulo_es": "Suspensión Hidroneumática de Citroën: Un Análisis Técnico",
-    "resumen": "El artículo detalla el funcionamiento, la fiabilidad y las ventajas de la suspensión hidroneumática de Citroën, destacando su simplicidad operativa, confort sin precedentes, manejo superior y agarre. A diferencia de otros sistemas, aprovecha la compresibilidad del gas como elemento elástico y el fluido hidráulico para amortiguación y nivelación. Impulsado por una bomba acoplada al motor, el sistema permite autonivelación, altura de marcha variable, asistencia de elevación y, en versiones como el Activa Xantia, cero balanceo. También facilita sistemas de frenado y dirección asistidos. La flexibilidad del nitrógeno, aproximadamente seis veces mayor que el acero convencional, requiere el autonivelado para compensar las irregularidades del terreno. El sistema evolucionó con el tiempo, incorporando control electrónico (Hydractive) en modelos como el XM y Xantia, permitiendo amortiguación variable y conmutación automática entre modos blando y firme para optimizar confort y manejo. El artículo menciona su debut en 1954 y su implementación en diversos modelos de Citroën (DS, GS, SM, CX, BX, XM, Xantia, C5, C6) y vehículos de otras marcas bajo licencia. Se describe el mecanismo de autonivelación mediante un corrector de altura y esferas que contienen nitrógeno, y cómo el sistema Activa contrarresta el balanceo con gatos hidráulicos.",
-    "categoria": "Hardware"
-  },
-  {
-    "id": 50631823,
-    "url": "https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit",
-    "score": 118,
-    "time": 1795542927,
-    "titulo_es": "TONE3000 y Daisy Audio lanzan un kit DIY para un reproductor de captura y IR basado en NAM A2",
-    "resumen": "El artículo detalla el lanzamiento de un kit de bricolaje (DIY) para construir un pedal de guitarra que funciona como reproductor de capturas y respuestas al impulso (IR) utilizando la tecnología de modelado de amplificadores Neural Amp Modeler (NAM) A2. Este kit, desarrollado en colaboración con Daisy Audio, permite a los usuarios ensamblar en casa un dispositivo de hardware de guitarra avanzado. El pedal, construido sobre el módulo Daisy Audio Seed3, ofrece la capacidad de albergar y reproducir cientos de miles de capturas de amplificadores y efectos, e incluso apilar modelos o ejecutar modelos primarios con IRs. Se destaca que todo el proyecto es de código abierto, incluyendo firmware, software, esquemático y diseño de PCB, fomentando la personalización. Sin embargo, el artículo advierte que el ensamblaje es complejo, requiriendo experiencia previa en construcción de hardware, debido a la cantidad de soldaduras y conexiones necesarias. El costo total estimado para las piezas es de aproximadamente $77.98.",
-    "categoria": "Hardware"
-  },
-  {
-    "id": 50670757,
-    "url": "https://neuralnetworksanddeeplearning.com/",
-    "score": 623,
-    "time": 1795807861,
-    "titulo_es": "Reflexiones sobre el Riesgo Existencial de la IA Avanzada y el Comportamiento de los Laboratorios Fronterizos",
-    "resumen": "El autor, Michael Nielsen, reflexiona sobre su perspectiva cambiante respecto a la Inteligencia Artificial General (AGI) y la Inteligencia Artificial Superinteligente (ASI). Inicialmente, creía que los sistemas de AGI tardarían décadas en desarrollarse y, aunque anticipaba desafíos, confiaba en que serían abordados. Sin embargo, el progreso acelerado y el comportamiento imprudente de los laboratorios fronterizos lo han llevado a concluir que la humanidad tiene muy poco tiempo para gestionar los riesgos inherentes. Nielsen compara el problema de la ASI con el descubrimiento de tecnologías latentes en la naturaleza que son fáciles de crear pero catastróficas y difíciles de defender, como el fuego. Argumenta que un avance tecnológico de 100 veces la velocidad, impulsado por la ASI, sin un progreso social equivalente, podría generar una inestabilidad extrema y colapso, similar a si todos los problemas tecnológicos del siglo XX hubieran ocurrido en el primer año. La preocupación fundamental no es solo la pérdida de control de máquinas descontroladas, sino el potencial destructivo intrínseco de las tecnologías que la ASI podría desbloquear, independientemente de quién las maneje. Dada la gravedad del riesgo y su deseo de no contribuir al desarrollo de esta tecnología, Nielsen ha retirado su libro.",
+    "time": 1795809127,
+    "titulo_es": "ClawdTime: Un Agente de Uso de Computadora que se Integra con FaceTime",
+    "resumen": "ClawdTime es un agente de uso de computadoras para macOS, diseñado para operar en conjunto con el hardware Apple Silicon y macOS 14 o posterior. Permite a los usuarios asignar tareas a su Mac, que ClawdTime ejecuta a través de diversas aplicaciones y el navegador web. La herramienta destaca por su capacidad de interactuar con el usuario cuando la tarea requiere juicio humano o aprobación, utilizando llamadas de FaceTime (actualmente en vista previa y requiriendo integración con Chert) o mensajes de texto. También ofrece automatización programada, como la verificación de la bandeja de entrada a horas específicas. La configuración inicial requiere una clave de modelo de un proveedor de IA (como OpenAI, Anthropic o Google Gemini) y permisos del sistema. El usuario mantiene el control, ya que las acciones sensibles requieren confirmación explícita. Para desarrolladores, ClawdTime puede interactuar con agentes de codificación como Claude Code y Codex, facilitando la gestión de sesiones y permisos. La privacidad se aborda al indicar que las contraseñas permanecen en la Mac y los datos de solicitud/imagen de pantalla solo se envían al proveedor de IA seleccionado, con opciones para cerrar áreas sensibles de la pantalla antes de iniciar tareas. La desinstalación se puede realizar a través de la interfaz de usuario o la Terminal. La versión actual (0.4.0) es una versión anticipada.",
     "categoria": "IA"
+  },
+  {
+    "id": 50676723,
+    "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+    "score": 1440,
+    "time": 1795866687,
+    "titulo_es": "Cambios en la Descarga de Audiolibros de Audible y su Impacto en Usuarios de Escritorio",
+    "resumen": "El artículo detalla la reciente eliminación por parte de Audible de la opción de descarga directa de audiolibros como archivos de computadora desde su sitio web en Estados Unidos. Ahora, los usuarios solo pueden acceder a su contenido a través del reproductor en la nube (Cloud Player) que requiere conexión a internet, o mediante la aplicación AudibleSync para Windows 10/11, la cual tiene limitaciones significativas. AudibleSync solo permite la reproducción en dispositivos compatibles (MP3, accesibilidad) y no soporta descargas masivas. Para usuarios de Mac, existe una aplicación dedicada descargable desde la App Store. Se menciona que los sitios de Audible en mercados internacionales aún conservan el botón de descarga. Históricamente, Audible ha tenido otras aplicaciones de escritorio (Audible Download Manager, app de Windows 10) y aplicaciones móviles que ahora tampoco tienen soporte en Windows 11. La política de Audible aclara que la compra de contenido otorga una licencia de uso personal y no comercial, sujeta a sus términos y condiciones. Estos cambios limitan las opciones de acceso offline para los usuarios de escritorio, forzándolos a depender de la transmisión en línea o de métodos de descarga restrictivos.",
+    "categoria": "Hardware"
+  },
+  {
+    "id": 50687817,
+    "url": "https://pequalnp.com/pnp",
+    "score": 83,
+    "time": 1795959784,
+    "titulo_es": "Proyecto Open Goat: Resolviendo P vs NP con Agentes de IA en Vivo",
+    "resumen": "El artículo describe el proyecto Open Goat, una iniciativa que utiliza cientos de agentes de Inteligencia Artificial (IA) para intentar resolver el famoso problema abierto de ciencias de la computación P vs NP. El progreso se transmite públicamente en vivo, con sesiones de agentes y resultados verificados en Lean. El proyecto se financia a través de patrocinios para cubrir los costos de inferencia y cómputo, ofreciendo reconocimiento a los patrocinadores en el sitio. Se detallan métricas de contribución y se invita a patrocinadores y colaboradores a participar, destacando que el objetivo es la resolución del problema matemático, no la generación de ganancias.",
+    "categoria": "Ciencia y Matematica"
+  },
+  {
+    "id": 50684792,
+    "url": "https://github.com/dwmkerr/hacker-laws",
+    "score": 102,
+    "time": 1795923733,
+    "titulo_es": "Leyes, Teorías, Principios y Patrones para Desarrolladores y Tecnólogos",
+    "resumen": "El artículo es un repositorio de referencia y resumen de leyes, principios y patrones comunes en el ámbito del desarrollo de software. Explica conceptos como la Ley 90-90 sobre el tiempo de desarrollo, la Ley de Amdahl sobre la paralelización y la Teoría de las Ventanas Rotas aplicada a la deuda técnica y la calidad del código. Se mencionan también la Ley del 1% (participación en comunidades online) y la Ley de Brooks (adición de recursos a proyectos atrasados). El objetivo es proporcionar una visión general de estas ideas, aunque su aplicación depende del contexto específico de cada proyecto.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50646798,
+    "url": "https://dingdonghero.com",
+    "score": 72,
+    "time": 1795637104,
+    "titulo_es": "Reproducción de Música y MIDI Interactiva",
+    "resumen": "El artículo describe una interfaz de usuario para una aplicación de música que permite la reproducción instantánea de canciones al tocarlas. También menciona la capacidad de interactuar con un instrumento virtual de 8 campanas (8 bells) y la funcionalidad de importar y reproducir archivos MIDI (.mid o .midi) mediante arrastrar y soltar.",
+    "categoria": "Frontend"
+  },
+  {
+    "id": 50685105,
+    "url": "https://github.com/petabyt/clanker-rkqemu",
+    "score": 51,
+    "time": 1795927941,
+    "titulo_es": "Implementación de la plataforma Rockchip RK3588 en QEMU para arrancar imágenes de Armbian Ubuntu",
+    "resumen": "El artículo describe la implementación de la plataforma Rockchip RK3588 en el emulador QEMU. El objetivo principal es lograr que imágenes de Armbian Ubuntu, sin modificar, arranquen hasta el escritorio. Esto se ha logrado en gran medida utilizando un LLM (Large Language Model) al que se le proporcionó el Rockchip RK3588 TRM (Technical Reference Manual) filtrado y la especificación del perfil ARM v8a. Las principales etapas incluyen la configuración del sistema de compilación con un parche específico (qemu.patch) aplicado al submódulo qemu, y el enlace simbólico de la carpeta src/ a qemu/hw/arm/rk3588. El dispositivo de prueba actual es el Orange Pi 5. Se proporciona un enlace a la imagen de Armbian utilizada para las pruebas.",
+    "categoria": "Distribuciones Linux"
+  },
+  {
+    "id": 50688015,
+    "url": "https://pdfbop.com/",
+    "score": 25,
+    "time": 1795961186,
+    "titulo_es": "Edición, firma y organización de PDFs en el navegador",
+    "resumen": "El artículo describe una herramienta web (PDF Bop) que permite a los usuarios editar, firmar y organizar archivos PDF directamente en su navegador. Las funcionalidades incluyen anotaciones, llenado y firma de formularios, organización de páginas, conversión de imágenes (JPG, PNG) a PDF, compresión de PDFs con vista previa de tamaño, generación de PDFs a partir de hojas de cálculo de Excel mapeadas a plantillas, y edición de contenido existente o adición de texto y marcas. La herramienta procesa PDFs, fotos y CSVs en el navegador, con herramientas gratuitas limitadas a 10 MB y 50 páginas por espacio de trabajo. Las herramientas premium, identificadas con una corona, requieren pago. Los archivos permanecen en el navegador del usuario.",
+    "categoria": "Frontend"
+  },
+  {
+    "id": 50683565,
+    "url": "https://remy.wang/blog/lua-ql.html",
+    "score": 100,
+    "time": 1795910946,
+    "titulo_es": "Evitando el análisis de SQL mediante un DSL en Rust y la incrustación de Lua para consultas dinámicas",
+    "resumen": "El artículo describe un enfoque para evitar el análisis directo de SQL creando un lenguaje de consulta DSL en Rust llamado Prela. Inicialmente, Prela consistía en tipos y métodos de Rust que simulaban un lenguaje de consulta, aprovechando las herramientas existentes de Rust pero con la desventaja de tiempos de compilación excesivos para consultas dinámicas. Para abordar esto, se propone incrustar Lua como lenguaje de consulta. La idea principal es implementar operadores relacionales en Lua que devuelvan nodos AST dirigidos a un backend de Rust. Esto permite el uso de construcciones de Lua como variables locales para CTEs y sobrecarga de operadores para operaciones como semijoin y composición de relaciones, similar a las bibliotecas de dataframe. Los desafíos con las agregaciones se resuelven sobrecargando operadores dentro de las clausuras de Lua para que operen sobre columnas en lugar de realizar viajes de ida y vuelta costosos a Rust. Se presentan ejemplos comparando Prela con SQL (TPC-H Q18) para mostrar la concisión y claridad de Prela, especialmente en la eliminación de la repetición de atributos de agrupación y la simplificación de uniones implícitas. Se menciona la seguridad como una preocupación al usar Lua, sugiriendo sandboxing y limitación de la biblioteca estándar.",
+    "categoria": "Desarrollo de Software"
   }
 ]
