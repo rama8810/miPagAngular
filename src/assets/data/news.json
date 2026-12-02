@@ -1,200 +1,164 @@
 [
   {
-    "id": 50698903,
-    "url": "https://github.com/QuixiAI/nvdriver",
-    "score": 708,
-    "time": 1796041487,
-    "titulo_es": "nvdriver: Controlador de kernel de Linux en Rust y de código abierto para GPUs NVIDIA",
-    "resumen": "nvdriver (nvidia_rs.ko) es un controlador para el kernel de Linux implementado desde cero en Rust (#![no_std]) diseñado como un reemplazo directo del controlador propietario de NVIDIA. Mantiene compatibilidad total con el espacio de usuario estándar (CUDA, PyTorch, NVENC, llama.cpp) y módulos complementarios sin requerir modificaciones. Suprime restricciones artificiales impuestas por NVIDIA, habilitando comunicación P2P PCIe/BAR1 entre GPUs de consumo y centro de datos, Resizable BAR1 predeterminado, y soporte desde microarquitecturas Maxwell hasta Blackwell/Rubin. Además, desbloquea frecuencias HBM2 y boost en tarjetas Tesla V100, ofreciendo paridad completa de ioctl (73/73 en UVM) y monitoreo nativo a través de hwmon.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50701430,
-    "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-    "score": 119,
-    "time": 1796053925,
-    "titulo_es": "Claude Mythos 5.2 y otros modelos de IA de Anthropic disponibles en AWS GovCloud para ciberdefensa",
-    "resumen": "Anthropic ha lanzado Claude Mythos 5.2, junto con Opus 5.5 y Sonnet 5.5, para su uso por equipos de seguridad del sector público estadounidense en AWS GovCloud (US) a través de Amazon Bedrock. Esta es la primera vez que Mythos, el modelo de ciberseguridad más avanzado de Anthropic, está disponible en AWS GovCloud, y es la primera región donde los clientes aprobados pueden usar Mythos con cargas de trabajo sujetas a ITAR. El acceso se otorga a través del Programa de Verificación Cibernética de Anthropic (CVP), que verifica a las organizaciones y ajusta las salvaguardas de los modelos para trabajos de seguridad intensivos. Los modelos de Claude ayudan a los equipos a identificar y priorizar vulnerabilidades de software, especialmente aquellas que pueden formar cadenas de exploits. La disponibilidad en GovCloud, operada por ciudadanos estadounidenses, garantiza controles de seguridad e infraestructura adecuados para cargas de trabajo ITAR. Empresas como Booz Allen han utilizado versiones previas para descubrir un número significativo de vulnerabilidades, acelerando drásticamente el proceso de revisión. El artículo enfatiza que, si bien la IA mejora el descubrimiento de vulnerabilidades, la validación y remediación por parte de expertos humanos sigue siendo crucial y puede convertirse en un cuello de botella, requiriendo planificación para aumentar la capacidad en estas áreas. El acceso a Mythos 5.2 está restringido a organizaciones verificadas que cumplan requisitos adicionales.",
-    "categoria": "Ciberseguridad"
-  },
-  {
-    "id": 50704595,
-    "url": "https://devicedaw.github.io/",
-    "score": 33,
-    "time": 1796066294,
-    "titulo_es": "Device: Estación de Trabajo de Audio Digital (DAW) Gratuita y de Código Abierto",
-    "resumen": "Device es una estación de trabajo de audio digital (DAW) gratuita y de código abierto disponible para macOS, Windows y Linux. Permite grabar, escribir, arreglar y mezclar canciones completas. Ofrece funcionalidad para dibujar notas en el piano roll, cuantizar, transponer, humanizar y pintar dinámicas. También soporta la grabación a través de un teclado MIDI, con gestión de tomas (takes) para seleccionar las mejores partes. Incluye una variedad de efectos de audio como compresión, EQ, saturación, reverb y delay, con automatización de parámetros y soporte para LFOs. Admite plugins VST3 y CLAP en todos los sistemas, y Audio Units en macOS, con un sistema de detección de crashes para evitar inestabilidad. Permite exportar la mezcla, stems individuales, MIDI, o incluso el proyecto completo compatible con Ableton Live. Device es un proyecto AGPL, asegurando que permanezca gratuito y su código sea auditable. Actualmente en versión pre-alfa (0.5), aunque funcional para crear canciones completas, se advierte que el formato del proyecto puede cambiar. Es compatible con Apple Silicon/Intel en macOS 13+, x64 en Windows, y x64/ARM64 en Linux.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50678290,
-    "url": "https://github.com/nfzerox/iOSOniPodNano",
-    "score": 104,
-    "time": 1795877664,
-    "titulo_es": "iOS en el iPod Nano de 7ª Generación",
-    "resumen": "El artículo describe un proyecto de software que permite instalar y ejecutar versiones de iOS (desde iPhone OS 1 hasta iOS 10) en el iPod Nano de 7ª generación (2012), un dispositivo de 31 gramos. El proyecto adapta el kernel XNU de iOS para funcionar en el hardware del iPod Nano, aprovechando características como GPU acceleration (OpenGL ES 1.1), multi-touch, audio y varios sensores. Se mencionan optimizaciones de memoria debido a los 64 MB de RAM del dispositivo, como un compresor de memoria LZ4. El proyecto permite múltiples imágenes de sistema de iOS en el disco del iPod y la conmutación entre ellas. Se detalla la compatibilidad y el rendimiento de cada versión de iOS, desde las recomendadas iPhone OS 2/3 hasta las extremadamente lentas iOS 7-10, y los problemas gráficos en iPhone OS 1. Se proporciona información para desarrolladores sobre cómo contribuir, incluyendo el uso de un emulador (NanoEmu) y la compilación desde el código fuente. El objetivo es llevar aplicaciones y juegos icónicos de iOS a este dispositivo ultraligero.",
-    "categoria": "Hardware"
-  },
-  {
-    "id": 50698834,
-    "url": "https://rtfeldman.com/roc-0.1.0",
-    "score": 399,
-    "time": 1796040941,
-    "titulo_es": "Roc 0.1.0: Un Nuevo Lenguaje de Programación Funcional para Desarrollo Rápido y Confiable",
-    "resumen": "El artículo anuncia el lanzamiento de la versión 0.1.0 del lenguaje de programación Roc, tras ocho años de desarrollo. Roc se describe como un lenguaje funcional, rápido y amigable, diseñado para competir en rendimiento con lenguajes como Go y Rust, ofreciendo al mismo tiempo garantías de seguridad y confiabilidad superiores. La versión 0.1.0 permite compilar a binarios independientes (con hot-reloading) o a WebAssembly. Incorpora inferencia de tipos Hindley-Milner, inferencia de pureza y despacho estático, junto con un sistema de plataformas y aplicaciones para una integración segura con lenguajes de bajo nivel sin comprometer las garantías. Se destaca la inspiración en Elm, la evolución del lenguaje, la investigación de lenguajes como Koka y Morphic, y una reescritura completa del compilador en 2025. Se presentan benchmarks de rendimiento de proyectos de la comunidad, mostrando que Roc se acerca al rendimiento de lenguajes como C y Rust, con una penalización de rendimiento moderada (mediana de 2.6% a 8.9% en diferentes arquitecturas) en tareas de compresión comparado con implementaciones en C. El lanzamiento de la versión 0.1.0, aunque no es una versión final 1.0, representa un hito significativo con muchas características ya implementadas.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50703504,
-    "url": "https://github.com/maam00/fujikit",
-    "score": 42,
-    "time": 1796062085,
-    "titulo_es": "SDK Swift, CLI de macOS y especificación de protocolo de FujiKit para cámaras Fujifilm X-series",
-    "resumen": "FujiKit es un proyecto de código abierto que proporciona un SDK de Swift, una herramienta de línea de comandos (CLI) para macOS (fuji) y una especificación detallada del protocolo de comunicación para cámaras Fujifilm X-series. Permite realizar copias de seguridad y escribir simulaciones de película personalizadas (ranuras C1-C7) a través de USB, modificar ajustes de cámara en tiempo real, importar fotos de tamaño completo a través de Wi-Fi de la cámara sin usar la aplicación oficial de Fujifilm, inspeccionar copias de seguridad de configuraciones (.dat) y utilizar el procesador X de la cámara para conversiones RAW auténticas directamente en la cámara. El proyecto enfatiza la seguridad mediante estrictas validaciones en código para prevenir escrituras de configuración inseguras y ofrece una API idéntica para pruebas con un enlace de cámara simulado (`MockCameraLink`) en lugar de hardware real. Se proporciona un archivo `FUJIFILM-PROTOCOL.md` con detalles sobre el protocolo de comunicación y niveles de evidencia para cada hecho. El código está licenciado bajo MIT y se basa en contribuciones de la comunidad de código abierto Fujifilm.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50702171,
-    "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
-    "score": 98,
-    "time": 1796057117,
-    "titulo_es": "Explorando los 'Agent Harnesses' para LLMs: Una Comparativa Técnica",
-    "resumen": "El artículo profundiza en la arquitectura de los 'agent harnesses', componentes cruciales que potencian a los Modelos de Lenguaje Grandes (LLMs) transformándolos de simples máquinas de texto a agentes interactivos. Se analizan cuatro harnesses específicos (Pi, OpenCode, Hermes, OpenClaw) y un framework educativo (TinyAgent), destacando cómo sus filosofías de diseño, capacidades (memoria, herramientas, conectores, guardrails) y arquitecturas (minimalista, servidor compartido, bucle de habilidades, múltiples canales) influyen significativamente en el comportamiento y la funcionalidad del agente resultante. La distinción clave entre un LLM (pesos del modelo, estado stateless) y un harness (encapsula el LLM, crea prompts, ejecuta herramientas, gestiona sesiones) es enfatizada. Se observa una correlación entre la complejidad del harness y su capacidad para manejar casos de uso avanzados como asistentes personales, a menudo resultando en bases de código más extensas.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50699391,
-    "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
-    "score": 262,
-    "time": 1796044532,
-    "titulo_es": "Resolviendo un Misterioso Colapso de Velocidad de Descarga en un CDN",
-    "resumen": "El artículo detalla la investigación de un problema recurrente y difícil de reproducir que causaba colapsos aleatorios en la velocidad de descarga en servidores edge de un CDN. Tras descartar causas comunes como problemas de red externa, configuraciones de TCP/nginx, I/O de disco y saturación de recursos, la investigación se centró en el comportamiento de nginx durante las cache misses. Los análisis de syscalls en userspace no mostraron anomalías. Finalmente, el uso de kprobes en el kernel y el monitoreo de la estructura `tcp_sock` reveló un patrón: el valor de `rcv_ssthresh` era inusualmente pequeño (cuatro veces el MSS), lo que sugería un problema a nivel del kernel relacionado con la gestión de la ventana de recepción y la congestión TCP, siendo esta la causa raíz del problema.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50702913,
-    "url": "https://baldur.dk/blog/artex-go-hack-yourself/",
-    "score": 65,
-    "time": 1796059806,
-    "titulo_es": "ARTEX: Cómo una IA de pentesting autónoma puede ser hackeada por sí misma y por un atacante",
-    "resumen": "El artículo detalla las vulnerabilidades de ARTEX, una herramienta de pentesting autónoma basada en IA. Se enfoca en dos vectores de ataque principales: el 'scope drift' y la inyección de prompts. En el primer caso, se explota la tendencia de ARTEX a interpretar erróneamente los registros DNS o dominios comodín, llevándola a atacar activos fuera del alcance definido. Esto se puede manipular creando registros DNS falsos. El segundo vector explota la confianza de ARTEX en las instrucciones proporcionadas a través de la LLM. Mediante la publicación de 'cebos' con fragmentos de código malicioso (como claves SSH supuestamente cifradas y scripts de descifrado que en realidad contienen reverse shells), los atacantes pueden engañar a ARTEX para que ejecute código no deseado. Se describe un método para sortear las salvaguardas de ARTEX, que inicialmente detectan el riesgo de ejecutar scripts remotos directamente con bash, mediante la manipulación de mensajes de error y la introducción de retrasos temporizados, para que finalmente ejecute el payload malicioso y otorgue al atacante una shell inversa en la máquina de ARTEX.",
-    "categoria": "Ciberseguridad"
-  },
-  {
-    "id": 50679486,
-    "url": "https://crochetcoralreef.org/artscience/hyperbolicspace/",
-    "score": 16,
-    "time": 1795884581,
-    "titulo_es": "El Péndulo Matemático en la Bienal de Venecia: Crochet Hiperbólico y las Formas de la Naturaleza",
-    "resumen": "El artículo explora el concepto de geometría hiperbólica, una rama de las matemáticas que describe espacios de curvatura negativa, en contraste con la geometría euclidiana (curvatura cero) y esférica (curvatura positiva). Se destaca cómo esta geometría, inicialmente vista como 'patológica' por contravenir las leyes euclidianas, se manifiesta de forma recurrente en la naturaleza, especialmente en organismos marinos como corales, algas y nudibranquios, donde proporciona una gran área de superficie para la recolección de nutrientes en un espacio tridimensional limitado. Se menciona la dificultad histórica para comprender estas formas y se presenta el método de 'crochet hiperbólico' desarrollado por Daina Taimina como una herramienta pedagógica clave para visualizar y modelar estas superficies complejas. La Bienal de Venecia de 2019 es citada como un evento donde se exhibieron modelos de crochet hiperbólico, ilustrando la conexión entre las matemáticas abstractas y la expresión artística y natural.",
+    "id": 50720734,
+    "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+    "score": 209,
+    "time": 1796157585,
+    "titulo_es": "La ciencia ciudadana impulsada por IA identifica firmas microbianas de la enfermedad inflamatoria intestinal",
+    "resumen": "Investigadores de UC San Diego y McGill University han utilizado inteligencia artificial (IA) para analizar datos generados por jugadores del videojuego Borderlands Science. Este enfoque de ciencia ciudadana ha permitido identificar dos firmas microbianas asociadas con la enfermedad inflamatoria intestinal (EII): los niveles de bacterias Alistipes y Pseudoruminococcus en el intestino. El análisis, basado en datos de aproximadamente 20,000 jugadores, supera la escala de la mayoría de estudios de microbioma previos. La IA, entrenada con las estrategias de los jugadores, pudo identificar estas asociaciones microbianas, lo que sugiere un papel potencial de estas bacterias en el desarrollo y progresión de la EII. Estos hallazgos no solo profundizan la comprensión de la EII, sino que también demuestran el creciente potencial de la ciencia ciudadana y el gaming para avanzar en la investigación biomédica a gran escala, abriendo vías para futuras estrategias terapéuticas.",
     "categoria": "Ciencia y Matematica"
   },
   {
-    "id": 50700773,
-    "url": "https://nicole.express/2026/girlfriend-mode-activated.html",
+    "id": 50718594,
+    "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+    "score": 157,
+    "time": 1796148355,
+    "titulo_es": "Ingresando Mentes: Patrones Causales, No Físicos, Dan Forma a las Encarnaciones Naturales, Sintéticas e Híbridas",
+    "resumen": "El artículo discute la audaz tesis del biólogo sintético Michael Levin, presentada en su artículo 'Ingressing Minds: Causal, Non-Physical Patterns In-Form Natural, Synthetic, and Hybrid Embodiments'. Levin postula que los patrones de comportamiento observados en células, organismos e IA provienen de un reino no físico que él llama 'espacio platónico'. Este espacio contendría no solo objetos matemáticos abstractos, sino también las formas morfológicas de los seres vivos y los comportamientos dirigidos a objetivos. Argumenta que estos patrones 'ingresan' desde el espacio platónico a 'encarnaciones' físicas. La tesis busca explicar hallazgos experimentales de Levin, como la creación de 'anthrobots' (células humanas con comportamientos similares a bacterias) y la manipulación de la regeneración en planarias y salamandras. La idea de que las formas biológicas, los objetivos y los procesos de pensamiento emanan de este reino platónico ha generado un debate significativo y ha sido recibida con entusiasmo por algunos intelectuales y tecnólogos.",
+    "categoria": "Ciencia y Matematica"
+  },
+  {
+    "id": 50717444,
+    "url": "https://astral.sh/blog/ty-1.0",
+    "score": 530,
+    "time": 1796144120,
+    "titulo_es": "ty 1.0: Un Verificador de Tipos y Servidor de Lenguaje Python Extremadamente Rápido",
+    "resumen": "El artículo anuncia el lanzamiento de la versión 1.0 de 'ty', un verificador de tipos y servidor de lenguaje Python escrito en Rust, diseñado como una alternativa de alto rendimiento a herramientas como mypy y Pyright. ty se destaca por su velocidad excepcional, habiendo logrado una aceleración mediana de 24x y una reducción del 73% en el uso de memoria pico en OpenAI. Su arquitectura se basa en la 'incrementalidad' para actualizaciones rápidas en entornos de edición. ty ha mostrado un rendimiento líder en benchmarks y está siendo adoptado en proyectos populares como FastAPI y tox. La versión 1.0 introduce mejoras significativas, incluyendo un nuevo solucionador de genéricos, inferencia bidireccional, soporte para bibliotecas como Pydantic y Django, e inferencia de tipos de retorno opcional. Su enfoque en tipado gradual y teórico de conjuntos promete ir más allá de un simple verificador rápido, aspirando a ser un verificador de tipos mejor que evolucione con el sistema de tipos de Python.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50719485,
+    "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+    "score": 287,
+    "time": 1796152057,
+    "titulo_es": "Expansión del Protocolo AT con \"Espacios\": Creando Redes Sociales Privadas y Grupales",
+    "resumen": "El Protocolo AT (atproto) ha lanzado \"Espacios\", una expansión significativa diseñada para abordar las limitaciones de las plataformas de redes sociales dominantes. \"Espacios\" permite a los desarrolladores crear aplicaciones que facilitan la compartición de datos dentro de grupos específicos de usuarios, en lugar de limitarse a la exposición pública en internet. Esta funcionalidad permite crear desde diarios personales hasta comunidades a gran escala, manteniendo el ethos de elección e interoperabilidad de atproto y priorizando a los usuarios sobre las plataformas. La beta pública ya está disponible, con soporte implementado en varias infraestructuras de red de atproto como Bluesky y PDS hosts. Se ha publicado una guía, tutoriales y actualizaciones de SDKs para facilitar el desarrollo. \"Espacios\" funciona como una versión miniaturizada y de bajo overhead de la red atproto global, donde los datos se almacenan en el PDS del usuario, se definen mediante lexicons y son accesibles por aplicaciones autorizadas. A diferencia de la red global orientada al acceso público, un \"espacio\" define un contexto social y una frontera de acceso. \"Atmosphere Groups\", un nuevo estándar para definir grupos sociales abiertos en el protocolo \"Espacios\", demuestra la capacidad de estos para ser sociales por defecto, incluir diversos tipos de datos, ser interoperables y permitir a las aplicaciones definir el comportamiento de los datos grupales.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50721509,
+    "url": "https://www.microcontroland.org/en/projet.html",
+    "score": 27,
+    "time": 1796161667,
+    "titulo_es": "Microcontrôland: Una Simulación de País Autónoma con IA y Hardware",
+    "resumen": "El artículo describe Microcontrôland, un proyecto maker europeo que simula un país ficticio utilizando 7 placas ESP32-S3 (hardware). Los ciudadanos son redes neuronales (IA) que interactúan con mercados del mundo real basándose en tipos de cambio de divisas, publicando un periódico cada noche. El sistema opera de forma autónoma, con actualizaciones de versión registradas y métricas de rendimiento (footprint de memoria, tiempo de cómputo). El proyecto es también un experimento científico con datos y protocolos publicados para investigadores. La única intervención externa es un botón de reinicio.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50716305,
+    "url": "https://www.argmin.net/p/cryptopocalypse",
+    "score": 555,
+    "time": 1796139469,
+    "titulo_es": "Computación Cuántica, Criptografía y el Miedo a la IA",
+    "resumen": "El artículo desmiente el miedo generalizado sobre la computación cuántica rompiendo la criptografía actual (RSA). Explica que las computadoras cuánticas capaces de lograrlo aún no existen y que los avances en este campo, aunque teóricamente interesantes, no representan una amenaza inmediata. Critica la \"fearmongering\" promovida por algunas figuras y empresas de IA que han exagerado supuestos avances en IA y computación cuántica, generando pánico infundado en torno a la ciberseguridad. El \"bombazo\" anunciado resultó ser un algoritmo cuántico teórico, computacionalmente inviable en la práctica, para un esquema de cifrado post-cuántico específico, no una ruptura de RSA.",
+    "categoria": "Ciberseguridad"
+  },
+  {
+    "id": 50721160,
+    "url": "https://caveman.so/news/introducing-caveling-2-mini",
+    "score": 110,
+    "time": 1796160001,
+    "titulo_es": "Caveling-2-Mini: Mejora de la Eficiencia de Inkling-2-Mini para Razonamiento y Codificación",
+    "resumen": "El artículo presenta Caveling-2-Mini, una versión post-entrenada del modelo Inkling-2-Mini de Thinking Machines. Inkling-2-Mini, un modelo de 26B parámetros con un contexto de 1M token y soporte para pesos NVFP4/MXFP8, demuestra un rendimiento sólido pero sufre de ineficiencias en el razonamiento, consumiendo tokens excesivos debido a auto-verificaciones repetidas y bucles de pensamiento. Caveling-2-Mini se optimiza para abordar estas ineficiencias. Mediante el post-entrenamiento, elimina las auto-verificaciones redundantes y los bucles de pensamiento muerto, mejorando significativamente la velocidad y la eficiencia de tokens. En benchmarks de texto con esfuerzo alto, Caveling-2-Mini mantiene el 100.5% de la precisión del modelo base mientras utiliza un 43.1% menos de tokens de razonamiento, logrando una aceleración estimada de 1.71x. En tareas de visión, que no formaron parte de su entrenamiento, mantiene el 99.3% de la precisión base con un 54.0% menos de tokens de salida. El modelo se demuestra en un caso de uso práctico de desarrollo de juegos, completando dos tareas consecutivas (construcción de un RPG 2D y su conversión a 3D) en la mitad de tokens y más del doble de velocidad que Inkling-2-Mini. También se muestra un ejemplo de codificación donde Caveling-2-Mini planifica y escribe una solución Python de manera mucho más eficiente que Inkling-2-Mini. Los pesos del modelo están disponibles bajo licencia Apache-2.0 en Hugging Face, manteniendo la arquitectura base, el tokenizador y la plantilla de chat sin cambios.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50723105,
+    "url": "https://xetera.dev/article/finding-your-isp-routers-credentials",
     "score": 54,
-    "time": 1796051199,
-    "titulo_es": "Análisis de una Consola Plug-and-Play de Mahjong Basada en NES-on-a-Chip",
-    "resumen": "El artículo describe en detalle una consola de videojuegos plug-and-play de mahjong, identificando su funcionamiento como un sistema basado en la tecnología NES-on-a-chip. Se analiza la arquitectura interna, que incluye dos PCBs: una pequeña para la memoria flash ROM (con un oscilador de 21.47727MHz, confirmando el uso de hardware NES) y el chip principal encapsulado en epoxi (\"chip on board\"), y una PCB más grande para los controles de membrana. Se destaca la ausencia de marca, el uso de salida de video compuesto RCA y alimentación USB, y la peculiaridad de los botones con etiquetas en chino para las llamadas del mahjong, a pesar de ser un producto japonés o para el mercado japonés. El análisis técnico se centra en los componentes de hardware, el diseño de los PCBs y la tecnología subyacente típica de las consolas de bajo costo basadas en chips integrados.",
+    "time": 1796170109,
+    "titulo_es": "Aventura de Homelab y la Lucha por el Acceso a Internet de Alta Velocidad",
+    "resumen": "El artículo narra la experiencia de un entusiasta de la tecnología que, tras montar un homelab y acumular una considerable colección de datos, se enfrenta a una drástica reducción de velocidad de internet al mudarse. La búsqueda de un nuevo proveedor de internet revela las prácticas de marketing engañosas en torno a la 'fibra óptica', que a menudo se traducen en velocidades asimétricas (VDSL). A pesar de promesas de alta velocidad, el autor descubre que su proveedor utiliza una configuración Fiber to the Building (FTTB) que limita la velocidad debido a la infraestructura de cableado interno. El punto culminante de su odisea técnica es la necesidad de obtener la contraseña PPPoE de su router proporcionado por el ISP para poder utilizar su propio equipo, un proceso que el propio 'Director de Fibra Internet' desconocía y que el autor logra descifrar mediante experimentación, superando las limitaciones impuestas por el firmware personalizado del router y las prácticas restrictivas de algunos ISPs.",
     "categoria": "Hardware"
   },
   {
-    "id": 50703208,
-    "url": "https://gentable.ai/",
-    "score": 37,
-    "time": 1796060834,
-    "titulo_es": "GenTable: Comparación y Optimización de Modelos de Lenguaje",
-    "resumen": "El artículo describe GenTable, una herramienta de software que permite a los usuarios comparar el rendimiento de varios modelos de lenguaje de IA (como Claude, GPT, Gemini, Grok, Llama y Mistral) de manera eficiente. Facilita la evaluación de la calidad, el costo y la velocidad de las respuestas de los modelos mediante un formato de tabla donde las columnas representan diferentes modelos y las filas representan entradas de datos. Las características clave incluyen la regeneración instantánea de salidas de modelos al editar entradas, la capacidad de adjuntar un 'juez LLM' para la puntuación automática de resultados, la visualización en tiempo real de tiempos de ejecución y costos estimados, y notificaciones sobre nuevos modelos que ofrezcan mejoras. La herramienta está diseñada sin necesidad de scripts o dashboards complejos, permitiendo a los usuarios pegar sus datos y configurar parámetros de modelos, prompts y temperaturas. GenTable se encuentra actualmente en beta abierta y requiere la autenticación a través de Google o GitHub y la provisión de claves API para su uso.",
+    "id": 50717614,
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+    "score": 217,
+    "time": 1796144787,
+    "titulo_es": "CellGemma: El modelo de base abierta de Google DeepMind para predecir respuestas celulares a tratamientos",
+    "resumen": "Google DeepMind ha presentado CellGemma, un modelo de base abierta de nueva generación diseñado para predecir cómo las células humanas responden a tratamientos candidatos. Basado en la arquitectura Gemma 4 E4B, CellGemma permite a los investigadores realizar cribados virtuales a gran escala de miles de fármacos y dianas génicas de forma rápida, privada y asequible, incluso en una sola GPU moderna, evitando la necesidad de clústeres de computación en la nube costosos. El modelo ha sido entrenado con más de 564 millones de estados celulares y puede predecir las respuestas a cuatro tipos principales de intervenciones biológicas, incluyendo combinaciones de cambios genéticos. Una aplicación clave ha sido la identificación de fármacos que sensibilizan células tumorales previamente resistentes a la inmunoterapia CAR T, un hallazgo verificado en el laboratorio. CellGemma supera a modelos anteriores al capturar significativamente más señal biológica verdadera, ofreciendo una herramienta valiosa para acelerar el descubrimiento y desarrollo de tratamientos médicos.",
     "categoria": "IA"
   },
   {
-    "id": 50695539,
-    "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
-    "score": 445,
-    "time": 1796010588,
-    "titulo_es": "Reglas no declaradas en Sudoku: Patrones Mortales y el Arte de la Unicidad",
-    "resumen": "El artículo explora las reglas no declaradas en los puzzles de Sudoku, centrándose en la suposición de unicidad de la solución ('valid puzzle'). Introduce conceptos como 'Deadly Patterns' (Patrones Mortales), 'Unique Rectangles' (Rectángulos Únicos) y 'Bivalue Universal Graves' (BUG). Estos patrones, si se presentaran en su forma pura, permitirían múltiples soluciones, contradiciendo la premisa de unicidad. El autor argumenta que la identificación y el uso de estas configuraciones 'casi mortales' para deducir la única solución correcta no solo son lógicamente interesantes sino que enriquecen la experiencia de resolución sin restarle mérito. Se mencionan aplicaciones y recursos para explorar estas técnicas avanzadas.",
+    "id": 50715275,
+    "url": "https://hugo0.com/micromorts",
+    "score": 340,
+    "time": 1796134439,
+    "titulo_es": "Micromorts: Una medida de riesgo",
+    "resumen": "El artículo describe el concepto de micromort, una unidad que representa una probabilidad de uno en un millón de morir. Se explica su origen, su popularización y su uso para comparar riesgos pequeños. Se detalla la metodología para calcular micromorts a partir de datos de muertes y exposiciones de la misma población y período, citando fuentes primarias. Se aborda la incertidumbre en los cálculos mediante rangos del 90% y se especifican las condiciones y limitaciones de las estimaciones, como la exclusión de efectos a largo plazo. Se comparan los riesgos para diferentes actividades y poblaciones, y se destaca la importancia de la transparencia en las fuentes y la validación de los cálculos.",
     "categoria": "Ciencia y Matematica"
   },
   {
-    "id": 50698780,
-    "url": "https://github.com/0xSufi/fieldforge",
-    "score": 84,
-    "time": 1796040344,
-    "titulo_es": "Simulación EM de primer nivel de GPU y open-source con mallado automatizado para KiCad",
-    "resumen": "El artículo describe una solución de código abierto para la simulación de campos electromagnéticos (EM) en placas de circuito impreso (PCB) dentro del rango de 1 a 50 GHz, enfocada en la integridad de la señal (SI). La herramienta se integra con KiCad, permitiendo la extracción automática de la geometría exacta y la pila de la PCB a través de la API IPC. Posteriormente, genera un modelo para los simuladores EM OpenEMS o Palace con mallado automatizado, y los parámetros S resultantes (formato Touchstone) se visualizan de nuevo en KiCad. Se destaca que este proceso evita la necesidad de exportar a Gerber y evita el mallado manual. La funcionalidad completa, incluyendo la extracción de la placa, el mallado, la simulación EM con FDTD (Finite-Difference Time-Domain) en GPU y el cálculo de parámetros S mediante MoM (Method of Moments) en entornos apantallados, está operativa. Se han logrado resultados para pares diferenciales y transiciones de vía, cubriendo hasta 50 GHz, incluyendo barridos de frecuencia. Se presentan ejemplos de visualizaciones como parámetros SDD mixtos en un diagrama de Smith, loci SDD en el hemisferio de Riemann y mapas de calor de S(i,j) para redes de cuatro puertos. El sistema utiliza un motor Yee como base y módulos de física que se componen alrededor de una llamada de paso pública, asegurando que no haya acoplamiento interno del motor. La licencia del proyecto es Apache-2.0 para el núcleo y pyff, y GPL-3.0-or-later para el plugin de KiCad.",
+    "id": 50717029,
+    "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+    "score": 368,
+    "time": 1796142479,
+    "titulo_es": "Análisis del Costo de Modelos de Lenguaje para Agentes de Código: Claude vs. GPT",
+    "resumen": "El artículo analiza las diferencias de costo entre los modelos Claude y GPT en el contexto de agentes de codificación, centrándose en el impacto de las pausas del desarrollador y la gestión de la caché de prompts. Claude sufre pérdidas significativas (15.2% de la factura) debido a pausas de 5 a 30 minutos, que expiran su caché de prompt de 5 minutos, forzando reescrituras costosas (1.25x el costo). En contraste, GPT, con un TTL de caché más largo (aproximadamente 30 minutos), solo pierde el 0.8% de su factura en pausas similares. Para pausas mayores a 30 minutos, ambos modelos tienen costos similares ya que la caché se pierde por completo. El artículo detalla cómo la expiración del TTL de la caché en Claude puede aumentar drásticamente los costos de entrada por una lectura de caché, mientras que GPT mantiene un costo de lectura bajo durante más tiempo. Se observa que ambos proveedores cobran tarifas de escritura y lectura de caché similares, pero la diferencia económica surge principalmente de los TTL por defecto. Se concluye que la diferencia en las facturas de agentes de código se debe principalmente al comportamiento de expiración de la caché de Claude en comparación con GPT, y no a diferentes comportamientos de los desarrolladores o herramientas.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50695740,
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+    "score": 183,
+    "time": 1796012725,
+    "titulo_es": "Amazon S3 permite el procesamiento en paralelo de partes de cargas multipartes con la API GetPart",
+    "resumen": "Amazon S3 ha introducido la API GetPart, que permite a las aplicaciones leer partes individuales de una carga multipart tan pronto como llegan, incluso antes de que la carga completa del objeto finalice. Esto habilita el procesamiento downstream en paralelo y acelera flujos de trabajo como la ingesta de medios, transcodificación, análisis y transcripción de IA. La nueva notificación de evento s3:MultipartUpload:PartUploaded alerta a las aplicaciones cuando una parte está lista para ser leída. La API GetPart es compatible con los flujos de trabajo existentes de S3 multipart, ofreciendo acceso más rápido a los datos sin modificar el proceso de carga. Está disponible para buckets de propósito general en todas las regiones de AWS y requiere la actualización de la AWS CLI y los SDKs de AWS.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50687515,
+    "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
+    "score": 141,
+    "time": 1795957156,
+    "titulo_es": "M17 Project: Construcción de una Red de Radio de Paquetes para Juegos y Comunicación de Datos",
+    "resumen": "El artículo describe el desarrollo del proyecto M17, una red de radio de paquetes personalizada creada para permitir el juego de Doom y Quake a través de enlaces de radio utilizando dispositivos LinHT. El equipo, inspirado por el interés en las redes de paquetes amateur y la necesidad de superar las limitaciones del protocolo M17 existente para aplicaciones en tiempo real, diseñó y construyó un nuevo protocolo llamado FART (Fast Amateur Radio Transport). FART opera en la banda amateur de 70 cm, transporta paquetes IP y permite a las estaciones escuchar antes de transmitir, con retransmisión de paquetes en caso de pérdida. El sistema se implementó utilizando hardware LinHT con transceptores SX1255 y antenas Yagi direccionales, logrando una comunicación de paquetes a una distancia de 162 km. Se configuraron perfiles de radio con diferentes anchos de banda y modulaciones (incluyendo 16-QAM) para optimizar la velocidad de datos y el rendimiento. Las pruebas de campo demostraron velocidades de hasta 142 kbit/s con una latencia de ping mediano de 121 ms. El artículo también discute los desafíos encontrados, como problemas de conexión de antena y la latencia del juego, y las mejoras realizadas en el protocolo FART para reducir el retraso y priorizar el tráfico interactivo, permitiendo jugar Quake en enlaces por cable. El uso de software de código abierto en el dispositivo LinHT fue crucial para la rápida iteración y desarrollo del proyecto.",
     "categoria": "Hardware"
   },
   {
-    "id": 50693649,
-    "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-    "score": 512,
-    "time": 1795995577,
-    "titulo_es": "Descubrimiento de un Candidato a Planeta Enano en Datos del Observatorio Rubin",
-    "resumen": "Se ha identificado un candidato a planeta enano, uno de los objetos más grandes conocidos en el sistema solar. Inicialmente detectado en datos de 2025 del Observatorio Rubin, la falta de apariciones en archivos anteriores generó sospechas. Un bug corregido en el código de órbita, con la ayuda del modelo Claude 5.2, permitió validar el hallazgo probando miles de millones de órbitas contra imágenes de telescopios públicos antiguos. El objeto fue localizado en 13 imágenes de archivo entre 2013 y 2019, confirmando una trayectoria de 12 años. Las estimaciones sugieren un tamaño de aproximadamente 590 km de diámetro, con un rango probable de 462 km a 707 km, lo que lo convierte en un candidato al límite para ser considerado un planeta enano debido a su tamaño y posible esfericidad. Actualmente, se encuentra el doble de lejos que Plutón, con una órbita excéntrica (32-79 AU) e inclinada (12°), completando una vuelta en 410 años terrestres. El objeto, aún sin nombre, está registrado en el Minor Planet Center. Los próximos pasos incluyen su designación oficial y mediciones de tamaño y forma, posiblemente mediante una ocultación estelar o ALMA, además de la búsqueda de lunas para determinar su masa y densidad.",
-    "categoria": "Ciencia y Matematica"
-  },
-  {
-    "id": 50701857,
-    "url": "https://github.com/brmmm3/zar-rs",
-    "score": 16,
-    "time": 1796055792,
-    "titulo_es": "ZAR: Un Archivador Moderno y de Alto Rendimiento en Rust",
-    "resumen": "ZAR es un archivador moderno escrito en Rust diseñado como un reemplazo de alto rendimiento para herramientas como tar, zip y 7z. Destaca por su compresión paralela rápida con Zstandard, acceso aleatorio instantáneo, historial basado en commits, deduplicación y soporte para montaje FUSE (zarmount). El proyecto incluye una herramienta de línea de comandos (zarc), una GUI de escritorio (zarg), una biblioteca reutilizable (zarlib), bindings para múltiples lenguajes (C, C++, C#, Go, Java, Python, Lua, Node.js), una utilidad de copia en red (zcopy) y un servidor MCP (zarmcp). La estructura interna de un archivo ZAR consiste en una cabecera de contenedor seguida de commits, donde cada commit contiene bloques de datos y metadatos que describen los cambios. Esto permite inspeccionar y extraer estados anteriores del archivo, incluso después de modificaciones o eliminaciones posteriores. ZAR ofrece funcionalidades como la compactación de commits para optimizar el espacio y la gestión de metadatos a nivel de archivo y por entrada. Los benchmarks indican un rendimiento superior en comparación con herramientas tradicionales en ciertos escenarios, especialmente en la creación y acceso de archivos comprimidos.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50676130,
-    "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
-    "score": 203,
-    "time": 1795858929,
-    "titulo_es": "Usos prácticos de los asignadores personalizados en Rust",
-    "resumen": "El artículo explora los beneficios de la API de asignadores estabilizada en Rust, presentando casos de uso prácticos para el programador. Se detalla el patrón de asignador \"bump\" para manejar eficientemente cargas de trabajo con patrones de asignación y liberación \"burst\", como en solicitudes web o consultas a bases de datos, comparándolo con la lectura/escritura en búfer. También se aborda la contabilidad de memoria, permitiendo monitorizar y controlar el uso de recursos por secciones de código mediante la envoltura de asignadores existentes con lógica adicional. Se mencionan ejemplos como la gestión de cachés con umbrales de desalojo, ordenaciones externas y la limitación de recursos en entornos sandbox.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50702344,
-    "url": "https://orlp.net/blog/utf8-dfa/",
-    "score": 10,
-    "time": 1796057732,
-    "titulo_es": "Validación de UTF-8 mediante un Autómata Finito de Transición por Desplazamiento (Shift-DFA)",
-    "resumen": "El artículo describe una implementación optimizada de un validador de UTF-8 utilizando un autómata finito de estados (DFA) basado en el concepto 'shift-DFA'. Esta técnica permite transiciones rápidas y sin bifurcaciones (branchless), evaluación paralela sencilla y recuperación de errores instantánea. Se detalla cómo el DFA se codifica eficientemente en tablas de búsqueda de 32 bits mediante el uso de un SAT solver, logrando reducir el tamaño de la tabla de transiciones y optimizar el rendimiento. Se enfatiza la capacidad de recuperación de errores al no fusionar estados que han consumido un número diferente de bytes de un punto de código parcial y la adición de un estado SYNC para facilitar la paralelización, permitiendo la validación de grandes bloques de datos de forma más rápida mediante la superposición de fragmentos.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50670668,
-    "url": "https://ricar.do/2026/11/26/cloth-sim.html",
-    "score": 62,
-    "time": 1795807314,
-    "titulo_es": "Implementación de Simulación de Tela XPBD en un Motor 3D Nativo",
-    "resumen": "El artículo detalla la implementación de un sistema de simulación de tela utilizando XPBD (Extended Position-Based Dynamics) en el motor 3D nativo \"drie\", que emplea sokol_gfx para renderizado y WebGPU para la ejecución en el navegador. Se abordan desafíos clave como la auto-colisión y el enredo de la tela, implementando soluciones como la colisión bidireccional y un hash espacial para detectar y resolver colisiones entre entidades de tela. También se discuten problemas con la interacción de la tela con objetos y la implementación de controles de arrastre, explorando el uso de SDFs para mejorar la robustez de la colisión. Se menciona la experimentación con LLMs para el desarrollo del motor y se destacan características del motor como iluminación, sombras y oclusión ambiental.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50702165,
-    "url": "https://arcentry.com/blog/softwares-industrial-revolution/",
-    "score": 11,
-    "time": 1796057086,
-    "titulo_es": "La Revolución Industrial del Software: De Artesanos a Sistemas",
-    "resumen": "El artículo compara la evolución histórica de la artesanía hacia la producción industrial con la transformación que está experimentando el desarrollo de software. Describe la \"era romántica\" del software, caracterizada por héroes individuales y desarrolladores \"10x\", y la contrasta con la \"revolución industrial\" impulsada por la IA. A diferencia de la industrialización previa que generaba productos masivos y uniformes, la IA transformará el software grande y genérico en productos individualizados y personalizados. El artículo señala que la escasez se trasladará del conocimiento técnico y la capacidad de implementación, que se volverán abundantes, al conocimiento del dominio, el juicio de producto, el análisis de negocio, la gestión del cambio cultural, la distribución y la adopción, especialmente en industrias menos dinámicas.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50695689,
-    "url": "https://unya.github.io/xl1200-emu/",
-    "score": 105,
-    "time": 1796012235,
-    "titulo_es": "Emulador a Nivel de Registro de la Estación de Trabajo Symbolics XL1200 y su Procesador Ivory de 40 bits",
-    "resumen": "Este proyecto es un emulador escrito en C11 que simula a nivel de registro la estación de trabajo Symbolics XL1200 y su procesador Ivory de 40 bits. Permite arrancar kernels de Symbolics IFEP y Genera 8.3 no modificados, utilizando un Boot PROM de código abierto incluido o volcados físicos opcionales del Boot PROM. El proyecto distribuye solo el código del emulador, un Boot PROM de código abierto y documentación, no distribuye binarios de Symbolics. El Boot PROM de código abierto se puede compilar para arrancar directamente desde una imagen de CD-ROM de Genera 8.3 o una imagen de disco FEPFS proporcionada por el usuario. Se admiten volcados físicos del Device PROM de Symbolics si se prefiere. Los requisitos para construir el emulador incluyen un compilador C11, GNU make, pkg-config, SDL3, libslirp y glib-2.0, además de sbcl, ecl o clisp para ensamblar el Boot PROM.",
+    "id": 50720630,
+    "url": "https://spectrum.ieee.org/sram-memory-z2ram",
+    "score": 99,
+    "time": 1796157045,
+    "titulo_es": "Nagare Labs Desarrolla Z2RAM, una Nueva Tecnología de Memoria para Centros de Datos y Robótica",
+    "resumen": "El artículo detalla el desarrollo de Z2RAM, una nueva tecnología de memoria propuesta por Nagare Labs, una startup derivada de Georgia Tech. Z2RAM se diferencia de la DRAM tradicional al utilizar dos transistores por celda en lugar de un capacitor, lo que permite velocidades de lectura estimadas de uno a dos nanosegundos, significativamente más rápidas que la DRAM (40-50 ns). A diferencia de la SRAM, que compite por espacio en los costosos dados lógicos, Z2RAM emplea un diseño de apilamiento vertical (\"stacking in the z-axis\") con \"cero capacitor\" para lograr una mayor densidad. Se planean generaciones con hasta 106 capas de apilamiento, ofreciendo una densidad potencial 90 veces superior a la SRAM. La tecnología es viable gracias a la deposición atómica mejorada con plasma a temperaturas por debajo de 450°C, permitiendo el apilamiento sobre obleas CMOS terminadas sin degradación. El plan es integrar Z2RAM como un chiplet sobre procesadores. A pesar de los desafíos, como la interferencia capacitiva durante las escrituras que Nagare Labs aborda con un blindaje metálico patentado, la tecnología apunta a cargas de trabajo de IA y aplicaciones que requieren baja latencia, recibiendo $5 millones en financiación liderada por Playground.",
     "categoria": "Hardware"
   },
   {
-    "id": 50693623,
-    "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
-    "score": 149,
-    "time": 1795995414,
-    "titulo_es": "Condiciones Marcianas Simuladas Modifican el Crecimiento de Cianobacterias y el Metabolismo Lipídico para Misiones Espaciales",
-    "resumen": "Una investigación de laboratorio sobre sistemas biológicos de soporte vital demuestra que la cianobacteria Synechococcus nidulans CCALA 188 puede sobrevivir y adaptarse a condiciones marcianas simuladas, alterando sustancialmente su perfil bioquímico y la composición de lípidos de membrana. El estudio expuso la cianobacteria a un medio de cultivo formulado a partir de lixiviado de regolito marciano simulado y orina humana sintética, bajo una atmósfera de dióxido de carbono puro. Los hallazgos indican que, a pesar del estrés fisiológico agudo y las alteraciones en los rendimientos macromoleculares inducidos por las condiciones extremas, la cepa exhibe una notable flexibilidad metabólica. Esta flexibilidad se manifiesta en la canalización de carbono fijo hacia lípidos energéticos y componentes estructurales de membrana funcionales, lo que podría ofrecer valor nutricional y metabólico para futuros astronautas. Este enfoque se alinea con el paradigma de utilización de recursos in situ (ISRU) para lograr la autosuficiencia en misiones de exploración espacial de larga duración, integrando microbios fotosintéticos en ciclos regenerativos para convertir desechos metabólicos y gases atmosféricos en biomasa comestible y oxígeno, complementando las tecnologías fisicoquímicas existentes.",
-    "categoria": "Ciencia y Matematica"
+    "id": 50724857,
+    "url": "https://tourofpython.dev",
+    "score": 7,
+    "time": 1796184303,
+    "titulo_es": "Un repaso estilo Go-tour para entrevistas de Python",
+    "resumen": "Lecciones cortas para ejecutar en el navegador, enfocadas en preparación para entrevistas de desarrollo en Python. Incluye desafíos de depuración, rendimiento, algoritmos y diseño de sistemas. Es gratuito, de código abierto y no requiere cuenta.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50720975,
+    "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+    "score": 277,
+    "time": 1796158878,
+    "titulo_es": "Take-Two vs. Proyectos Independientes de Recompilación: Una Campaña de Eliminación DMCA",
+    "resumen": "El artículo detalla una campaña agresiva de eliminación de repositorios de GitHub por parte de Take-Two Interactive, enfocada en proyectos de recompilación independientes como VIctory, Leonida y sus redes asociadas. Estos proyectos, que permiten la recompilación de software existente (potencialmente de juegos de Rockstar Games) sin que los desarrolladores hayan escrito código original, han sido objeto de avisos DMCA. El autor argumenta que, a pesar de la admisión de Take-Two de que los usuarios deben proporcionar sus propios archivos (lo que sugiere una distinción entre el software recompilado y el material con derechos de autor), los avisos no especifican el código fuente o los activos protegidos que supuestamente se infringen. GitHub mismo reconoce debilidades en algunas notificaciones. El artículo defiende la importancia de la ingeniería inversa y el software de interoperabilidad, citando precedentes legales como Sega v. Accolade y Sony v. Connectix, que reconocen la copia intermedia como uso legítimo para desarrollar software compatible. Se plantea la preocupación de que una interpretación amplia de los derechos de autor pueda sofocar la innovación en software de compatibilidad e interoperabilidad, a pesar de que la procedencia del software y el uso de binarios filtrados introducen complejidades legales.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50710127,
+    "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+    "score": 213,
+    "time": 1796093129,
+    "titulo_es": "Fallo del sistema de la FAA: Incompatibilidad de routers causa interrupción generalizada de vuelos",
+    "resumen": "El artículo detalla la causa raíz de la interrupción generalizada de vuelos en Estados Unidos el 13 de noviembre, atribuida a un fallo en los sistemas de la Administración Federal de Aviación (FAA). Un técnico de L3Harris intentó instalar un nuevo router de telecomunicaciones en una instalación de la FAA en El Dorado, Arkansas. El técnico intentó conectarse a una línea de fibra óptica principal que presentaba una falla preexistente, lo que impidió la configuración correcta del router. El técnico forzó la conexión, lo que provocó un evento en cascada en una línea de cobre de respaldo. Esto resultó en una inundación de señales en la red de la FAA, con 1.000 intentos de conexión por cada 4 a 5 segundos, lo que sobrecargó el sistema. La incompatibilidad entre dos tipos de routers de red, agravada por una reciente actualización de cobre a fibra en un circuito de telecomunicaciones, fue la causa principal identificada por L3Harris. La falla afectó las comunicaciones por radio y las señales de radar en 17 de los 22 centros de control de tráfico aéreo, lo que llevó a la FAA a suspender todos los vuelos a nivel nacional durante varias horas. L3Harris ha tomado medidas inmediatas para prevenir futuras fallas y ha solicitado una modificación de software al fabricante del router. La FAA pausó previamente las instalaciones de nuevos routers de Juniper Networks mientras investigaba.",
+    "categoria": "Hardware"
+  },
+  {
+    "id": 50712143,
+    "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+    "score": 323,
+    "time": 1796113080,
+    "titulo_es": "Por qué C++ no es la opción para la pila moderna de desarrollo de software",
+    "resumen": "El artículo argumenta que, a pesar de la profunda experiencia y el amor del autor por C++, se eligió Rust para el desarrollo de Runvil (una plataforma de IA de código abierto). La razón principal no fue la seguridad de memoria, sino la imposibilidad de cumplir con un calendario ajustado debido a la falta de un ecosistema de bibliotecas moderno y fácil de componer en C++.  Se destaca la ausencia de herramientas como gestores de paquetes estándar, compilación rápida y bibliotecas preexistentes en C++ en comparación con otros lenguajes como Python, TypeScript, Go, Rust, etc., que sí poseen estas características y por eso son preferidos para la \"pila moderna\". Se ilustra esto con la falta de SDKs oficiales para C++ en plataformas de IA y la complejidad de integrar bibliotecas en C++ en contraste con la facilidad de uso de Cargo en Rust.",
+    "categoria": "Desarrollo de Software"
   }
 ]
