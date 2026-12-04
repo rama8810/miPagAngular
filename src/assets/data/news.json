@@ -1,191 +1,281 @@
 [
   {
-    "id": 50739205,
-    "url": "https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/",
-    "score": 78,
-    "time": 1796260062,
-    "titulo_es": "La NSA insta a migrar a Criptografía Post-Cuántica ante los avances de la IA en Matemáticas",
-    "resumen": "El artículo discute la reciente advertencia de la NSA instando a los operadores de Sistemas de Seguridad Nacional a acelerar la transición a criptografía post-cuántica (PQC). Esta urgencia se atribuye al rápido avance de la Inteligencia Artificial (IA) en la resolución de problemas matemáticos complejos, lo que podría debilitar o romper los esquemas criptográficos actuales, especialmente las curvas elípticas de 256 bits como P-256 y Curve25519, según interpretaciones de advertencias técnicas. Si bien la migración a PQC está en marcha, la IA acelera la necesidad de completarla y de desarrollar sistemas que permitan futuras actualizaciones. Se menciona que empresas de IA han comunicado hallazgos que afectan a la criptografía actual, aunque los detalles son escasos. Organizaciones como el NCSC del Reino Unido mantienen plazos definidos para la migración, enfatizando la importancia de completarla a tiempo para proteger datos de alto valor y sistemas críticos. La conclusión es que la IA está mejorando en matemáticas, lo que representa una amenaza potencial para la criptografía existente, y se insta a la acción proactiva para mitigar riesgos antes de que los plazos de reparación se vean forzados por ataques.",
+    "id": 50762585,
+    "url": "https://an.dywa.ng/ecc.html",
+    "score": 193,
+    "time": 1796400011,
+    "titulo_es": "El anuncio de la NSA sobre vulnerabilidades en la criptografía de curvas elípticas",
+    "resumen": "El artículo analiza las implicaciones de un anuncio de la NSA sobre vulnerabilidades que afectan a la criptografía de curvas elípticas (ECC) de 256 bits, como Curve25519 y P-256, ampliamente utilizadas en navegadores y aplicaciones de mensajería cifrada. El autor argumenta que esta debilidad no es nueva, sino que la NSA la conocía desde al menos 2015 —evidenciado por sus históricas guías CNSA 1.0 que favorecían curvas mayores o el retorno temporal a RSA—, y que el reciente avance de modelos de IA capaces de redescubrirla ha obligado a hacerla pública, sugiriendo que agencias de inteligencia podrían haber estado descifrando selectivamente tráfico de red durante años.",
     "categoria": "Ciberseguridad"
   },
   {
-    "id": 50716882,
-    "url": "https://www.cmpnd.ai/blog/optimizing-decision-models-side-questions.html",
-    "score": 7,
-    "time": 1796141802,
-    "titulo_es": "SideQuestions: Optimizador para Modelos de Decisión que Identifica Preguntas Adicionales Útiles",
-    "resumen": "El artículo presenta SideQuestions, un nuevo optimizador diseñado para 'modelos de decisión' (también conocidos como modelos 'system one'). A diferencia de los LLMs, los modelos de decisión son rápidos, económicos y devuelven respuestas tipificadas como probabilidades, además de tener un comportamiento de caché diferente al compartir estado entre múltiples preguntas. SideQuestions aborda la limitación de estos modelos de no 'razonar' o explorar espacios de búsqueda, de manera similar a como lo hacen los LLMs. Funciona identificando preguntas adicionales que pueden informar y mejorar la respuesta del modelo de decisión. Se presenta un caso de uso para identificar reseñas de hoteles fraudulentas, donde la adición de diez preguntas secundarias aumentó la precisión del modelo Jev del 57% al 80%, con solo un aumento del doble en el costo por llamada y una latencia de solo el 7%. El optimizador utiliza un proceso evolutivo (GEPA) para generar y refinar listas de preguntas secundarias, seleccionando finalmente las más efectivas mediante un conjunto de verificación. SideQuestions es compatible con varios modelos de decisión y también puede funcionar con programas LLM dentro de DSPy. A pesar de ser un prototipo con algunas limitaciones (como optimizar solo programas con una única llamada Predict), demuestra resultados prometedores y se presenta como una alternativa o complemento a optimizadores como ReAnchor.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50733624,
-    "url": "https://codeberg.org/ziglang/zig/pulls/37793",
-    "score": 242,
-    "time": 1796236941,
-    "titulo_es": "Implementación de Algoritmos de Punto Flotante Optimizados",
-    "resumen": "Este artículo detalla una nueva implementación de algoritmos de punto flotante, denominada 'fp', que busca mejorar el rendimiento en operaciones de formateo y análisis de números de punto flotante, incluyendo tipos arbitrarios más allá de f64. La implementación utiliza dos motores subyacentes (uno de 64 bits para floats de hasta 64 bits y uno de 128 bits para los mayores) y presenta comparaciones de rendimiento con otras implementaciones populares como ryu, eisel-lemire y zmij, mostrando ser competitiva o superior. Se discuten optimizaciones como el uso de tablas compactas y una representación eficiente de la biblioteca de enteros grandes, además de la mejora del análisis de flotantes mayores a f64. Se abordan correcciones de errores específicos, la reescritura y mejora de casos de prueba, y se sugieren posibles mejoras de API y manejo de tipos de datos.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50740889,
-    "url": "https://github.com/dellarb/registreasy",
-    "score": 35,
-    "time": 1796273614,
-    "titulo_es": "Registro de Imágenes Docker Autohospedado y Ligero",
-    "resumen": "El artículo describe 'registreasy', una solución de registro de imágenes Docker autohospedada y ligera. Está construida sobre el registro de distribución de CNCF detrás de Nginx, funcionando en un solo contenedor. Soporta dos cuentas simples: una para push (con permisos de escritura y borrado) y otra para pull (con permisos de lectura opcionales, incluyendo vistas de inventario web y previsualización de borrado). La autenticación se realiza mediante `docker login`. Se detalla la configuración para acceso local y en red (LAN/VPN), incluyendo el uso de `BIND_ADDRESS` y `PORT`. Para el acceso HTTP sin autenticación en pull, se especifica dejar `PULL_PASSWORD` vacío, advirtiendo sobre su uso solo en redes confiables o detrás de HTTPS. La configuración de seguridad avanzada incluye el uso de un proxy TLS para HTTPS, configurando `REQUIRE_HTTPS=1` y `TRUSTED_PROXY`. También se abordan aspectos de mantenimiento como la recolección de basura y backups. El telemetría es opcional y pseudónimo. Se menciona la posibilidad de compilar desde fuente y la contribución al proyecto. Los requisitos de Docker para registros HTTP no seguros también se explican.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50735572,
-    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-    "score": 742,
-    "time": 1796243334,
-    "titulo_es": "Propuesta de un Periodo de Despliegue Público Obligatorio para Modelos de IA en Mejora Recursiva de Sí Mismo",
-    "resumen": "El artículo propone una enmienda a la idea de imponer un período de espera para el desarrollo de modelos de IA, sugiriendo que los modelos deben ser desplegados externamente al público durante este período. Específicamente, ningún modelo debería usarse para desarrollar un sucesor más capaz hasta que haya estado disponible para uso público durante al menos 90 días. El autor argumenta que esta política, aplicada a toda la industria de la IA, sería crucial para la iteración en la alineación de la IA, la concienciación pública y gubernamental, la prevención de la concentración de poder y la mitigación de dinámicas de carrera. Se aclara que no se exige la liberación inmediata de todos los modelos, sino que el despliegue público debe preceder a su uso interno para el desarrollo de IA recursiva de auto-mejora. Se aborda la preocupación sobre la seguridad de los modelos, argumentando que si son demasiado peligrosos para el público, son aún más peligrosos para la auto-mejora recursiva. La seguridad necesaria para el uso público es un subconjunto de la seguridad requerida para el desarrollo interno de modelos sucesores.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50733083,
-    "url": "https://github.com/laravel/go",
-    "score": 237,
-    "time": 1796235371,
-    "titulo_es": "Laravel Go: Un Framework Web Full-Stack para Aplicaciones Ambiciosas",
-    "resumen": "Laravel Go se presenta como un framework web full-stack diseñado para el desarrollo de aplicaciones ambiciosas. Busca ofrecer una experiencia productiva y gratificante desde el inicio, proporcionando herramientas esenciales para el desarrollo web moderno. Se destaca su accesibilidad, potencia y la inclusión de recursos necesarios para aplicaciones robustas y a gran escala. El framework cuenta con una documentación exhaustiva para facilitar su adopción y se adhiere a un Código de Conducta para una comunidad acogedora. Se enfatiza la gestión de vulnerabilidades de seguridad a través de un contacto directo, y el proyecto es de código abierto bajo la licencia MIT.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50705436,
-    "url": "https://www.smithsonianmag.com/smart-news/fairy-tales-could-be-older-ever-imagined-180957882/",
-    "score": 22,
-    "time": 1796069159,
-    "titulo_es": "Los Orígenes Prehistóricos de los Cuentos de Hadas Revelados por Análisis Filogenético",
-    "resumen": "Un estudio reciente aplica el análisis filogenético, una técnica biológica para rastrear la evolución de organismos, al estudio de cuentos de hadas. Al examinar 275 cuentos de hadas clasificados por el índice Aarne-Thompson-Uther y su presencia en 50 poblaciones de lenguas indoeuropeas, los investigadores han logrado rastrear la ascendencia de 76 cuentos. Los hallazgos sugieren que algunos cuentos, como 'Jack y las Habichuelas Mágicas', tienen orígenes que se remontan a más de 5.000 años, y 'El Herrero y el Diablo' podría tener más de 6.000 años. Esta metodología innovadora, adaptada de la biología evolutiva, permite reconstruir la historia oral de los cuentos mucho más allá de las fechas históricas tradicionales, validando teorías previas sobre un origen común indoeuropeo, aunque genera debate en la comunidad folclorista respecto a la datación precisa de ciertos cuentos.",
-    "categoria": "Ciencia y Matematica"
-  },
-  {
-    "id": 50733552,
-    "url": "https://8e9f.github.io/amber_eye/",
-    "score": 234,
-    "time": 1796236715,
-    "titulo_es": "Amber Eye: Un motor de IA para jugar Slay the Spire en Ironclad A20H",
-    "resumen": "El artículo describe Amber Eye, un motor de inteligencia artificial diseñado para jugar a Slay the Spire en la dificultad Ironclad A20H. Utilizando técnicas inspiradas en AlphaZero, Amber Eye aprende a través de millones de partidas simuladas, sin conocimiento previo del juego, para optimizar su estrategia. A pesar de cometer errores en la microgestión, el motor logra una alta tasa de victorias (90 de 100 partidas de muestra), demostrando una notable capacidad para forzar estrategias de 'looping' y adaptándose a diferentes condiciones. La investigación se centra en la estrategia 'ideal Spire', aislando los resultados aleatorios, y utiliza un presupuesto de búsqueda de 262k posiciones por movimiento. El motor también proporciona probabilidades de victoria para cada posición, permitiendo la clasificación objetiva de objetos y la medición del impacto de cada elección en la tasa de victorias.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50726740,
-    "url": "https://pankajpipada.com/posts/2026-11-30-stanislaw-lem-works/",
-    "score": 85,
-    "time": 1796201370,
-    "titulo_es": "Una guía para leer a Stanisław Lem",
-    "resumen": "El artículo es una guía práctica para adentrarse en la obra del escritor Stanisław Lem, centrándose en sus obras literarias. Describe las diferentes fases y ciclos de escritura de Lem, incluyendo sus novelas de primer contacto con inteligencias no humanas, sus relatos de robots inspirados en cuentos de hadas, las aventuras espaciales de Ijon Tichy y Pirx Słowacki, sus obras terrestres más oscuras y sus escritos filosóficos y de crítica de ciencia ficción. La guía organiza las obras por modo de lectura y ciclo de personajes, ordenadas cronológicamente por año de publicación original en polaco, y proporciona recomendaciones para puntos de entrada fiables y populares, destacando la profundidad temática de Lem que abarca la autoconflicción humana, la absurdidad institucional, los límites de la certeza, la naturaleza de la inteligencia, la libertad, la tiranía, la ética, la teoría de la información y la filosofía de la tecnología.",
-    "categoria": "Ciencia y Matematica"
-  },
-  {
-    "id": 50731512,
-    "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+    "id": 50759568,
+    "url": "https://www.gotpqc.com",
     "score": 204,
-    "time": 1796229322,
-    "titulo_es": "El FBI allana una casa vinculada a una presunta trama de trabajo remoto norcoreano en Canadá",
-    "resumen": "El artículo detalla una investigación del RCMP sobre una red de trabajadores de TI norcoreanos que operan de forma remota en Canadá, utilizando facilitadores locales para ocultar su origen y desviar fondos para financiar el régimen de Corea del Norte. Estos trabajadores se hacen pasar por freelancers legítimos, crean empresas ficticias y realizan trabajos en diversos sectores, incluyendo el sector privado y gubernamental. Se estima que miles de estos trabajadores están involucrados globalmente, con el objetivo de generar ingresos, adquirir habilidades y facilitar futuras actividades cibernéticas maliciosas. La trama, que puede financiar programas de armas de destrucción masiva y misiles balísticos, involucra el uso de 'granjas de portátiles' en hogares de facilitadores y transacciones de criptomonedas para eludir la detección. Un caso específico en Surrey, B.C., donde un residente cooperó con la investigación tras un allanamiento policial, ilustra cómo los facilitadores locales, a menudo sin saberlo, participan en estas actividades ilícitas.",
+    "time": 1796385020,
+    "titulo_es": "¿Tu dominio negocia el intercambio de claves poscuántico? Cómo habilitar la criptografía poscuántica y la terminación TLS con HAProxy",
+    "resumen": "Guía y herramienta técnica enfocada en evaluar si los dominios web negocian mecanismos de intercambio de claves basados en criptografía poscuántica (PQC). Además, detalla el procedimiento para configurar la terminación TLS en HAProxy habilitando algoritmos resistentes a computación cuántica, mitigando el riesgo de interceptación y descifrado retrospectivo.",
     "categoria": "Ciberseguridad"
   },
   {
-    "id": 50715922,
-    "url": "https://github.com/jordond/dfdu",
-    "score": 61,
-    "time": 1796137688,
-    "titulo_es": "Un navegador rápido de uso de disco para la terminal",
-    "resumen": "El artículo describe una herramienta de línea de comandos y de escritorio para explorar, ordenar y eliminar archivos basándose en su uso de disco. Destaca la visualización mediante treemaps, recomendaciones de limpieza y la identificación de espacios ocupados por cachés, salidas de compilación, emuladores y contenedores. Menciona la compatibilidad con Windows y Linux, la integración con un asistente de IA y la salida en formato JSON para scripts y CI. También compara la herramienta con otras similares y señala que las teclas de navegación siguen el estándar de `ncdu`.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50735795,
-    "url": "https://guitarist.tools",
-    "score": 140,
-    "time": 1796244038,
-    "titulo_es": "Guitarist.Tools: Un Estudio de Práctica de Guitarra Gratuito y de Código Abierto",
-    "resumen": "Guitarist.Tools es una aplicación de práctica de guitarra gratuita y de código abierto que permite a los usuarios separar canciones en pistas (voz, batería, bajo, guitarra), silenciar la guitarra para practicar, ralentizar secciones, bucear y usar un metrónomo inteligente que se adapta al tempo dinámico de la pista. Soporta la escritura de tablaturas multipista con atajos de teclado o importación de formatos comunes (PDF, Guitar Pro, MusicXML, ASCII), capturando diversos matices de interpretación como bends, vibrato, hammer-ons, pull-offs, slides, palm muting y ritmos. La reproducción de tablaturas se potencia con la integración de Neural Amp Modeler (NAM), permitiendo configurar tonos limpios, crunch o high-gain mediante capturas de amplificadores neuronales, respuestas a impulsos de gabinetes, pedales de overdrive y reverb. La aplicación ofrece funcionalidades de retroalimentación en vivo de tono y ritmo, afinador cromático, metrónomo independiente y formas CAGED interactivas. Está disponible como una aplicación web que funciona en el navegador y como una versión de escritorio para macOS, Windows y Linux, que desbloquea la extracción de pistas locales y audio nativo de baja latencia. Un aspecto clave es su enfoque en la privacidad y el control del usuario: no requiere cuentas, no utiliza telemetría y no tiene suscripciones, almacenando toda la información localmente. El proyecto se desarrolla abiertamente en GitHub, promoviendo la colaboración.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50733215,
-    "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-    "score": 166,
-    "time": 1796235752,
-    "titulo_es": "Proton en el punto de mira: el debate sobre la IA en el lugar de trabajo",
-    "resumen": "El artículo analiza la controversia generada por Proton, donde el CEO criticó duramente el escepticismo sobre la IA y la sugerencia de mantener pruebas manuales de seguridad. Este incidente, junto con otros casos como Meta y Goldman Sachs, subraya la tensión entre la adopción de la IA en las empresas y la resistencia interna. Se destaca que, a pesar de los desafíos y las historias de fracaso, la IA es una herramienta laboral que ha llegado para quedarse y las empresas deben adaptarse. El autor critica los enfoques de implementación de la IA basados en directivas 'top-down' y coercitivas, argumentando que chocan con la cultura de agencia y auto-suficiencia predominante en las empresas de software. Se sugiere que los problemas no radican tanto en la IA en sí, sino en la forma en que se implementa y en la falta de discreción, lo que puede generar ineficiencias y resentimiento.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50727922,
-    "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-    "score": 384,
-    "time": 1796212333,
-    "titulo_es": "La Lección Amarga de los Flujos de Trabajo de IA: La Obsolescencia Rápida Ante Modelos Más Avanzados",
-    "resumen": "El artículo argumenta que la mayoría de los flujos de trabajo y \"harnesses\" diseñados para interactuar con modelos de IA se vuelven rápidamente obsoletos. Esto se debe a la \"lección amarga\": los modelos de IA más grandes y avanzados superan inherentemente a las soluciones construidas sobre ellos, independientemente del conocimiento de dominio o las arquitecturas de flujo de trabajo. Se presentan ejemplos como la ingeniería de prompts, el desarrollo guiado por especificaciones y los agentes de prueba, que han sido superados por modelos más capaces que funcionan mejor con instrucciones directas y concisas. La velocidad de evolución de los modelos de IA significa que las metodologías y herramientas que buscan constreñir o estructurar su uso a menudo limitan su potencial. Se recomienda a los usuarios de modelos de vanguardia centrarse en la documentación directa de los laboratorios de IA en lugar de en cursos o libros que quedan desactualizados rápidamente. La relevancia de los flujos de trabajo y las guardas de seguridad puede persistir en modelos menos avanzados, pero para la vanguardia, la tendencia es hacia la simplicidad y la dependencia del propio modelo.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50712085,
-    "url": "https://jcoffey.dev/articles/open-source-theater/",
-    "score": 62,
-    "time": 1796112567,
-    "titulo_es": "Cómo construir una empresa de código abierto multinacional en un fin de semana",
-    "resumen": "El artículo describe un método para simular la creación de una empresa de código abierto internacional y exitosa con recursos mínimos. Detalla cómo establecer una presencia internacional legalmente (direcciones registradas en diferentes países), participar en foros de estandarización como el IETF con envíos individuales para dar una apariencia de influencia, y gestionar la percepción pública del proyecto mediante la historia de commits y la actividad en repositorios. La estrategia clave implica licenciar un proyecto bajo una licencia de código abierto para atraer a la comunidad, mientras que las funcionalidades esenciales para empresas (multitenancy, branding, telemetría, etc.) se incluyen en el mismo repositorio bajo una licencia diferente, activadas mediante claves de licencia. Esto permite vender acceso a funcionalidades específicas como un producto 'Enterprise', mientras que el código base 'open source' es accesible pero no directamente utilizable para fines comerciales sin licencia. El artículo también señala cómo los pequeños detalles y las 'letras pequeñas' en los términos de servicio o licencias, a menudo pasados por alto, son fundamentales para este modelo de negocio, y cómo la comunidad puede reaccionar (forking) ante estas prácticas.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50740863,
-    "url": "https://nand2mario.github.io/posts/2026/z86/",
-    "score": 17,
-    "time": 1796273310,
-    "titulo_es": "Experimentos de Retro Gaming y Computación con z86: Un Núcleo x86 Fuera de Orden de Código Abierto",
-    "resumen": "El artículo detalla la creación y el desarrollo de z86, un núcleo de CPU x86 superscalar fuera de orden, implementado en hardware (FPGA). A diferencia de sus predecesores enfocados en retro gaming y la preservación de sistemas más antiguos, z86 busca llenar un vacío en el ecosistema de código abierto al proporcionar una implementación IA-32 fuera de orden que pueda arrancar sistemas operativos modernos como Linux. El diseño aborda las complejidades inherentes a la ejecución fuera de orden en la arquitectura x86, como el manejo de dependencias falsas mediante renombrado de registros y el uso de buffers de reordenamiento (ROB) para mantener el orden de compromiso de instrucciones y la consistencia del estado. Se discuten los desafíos de ingeniería para llevar este diseño desde cero hasta la capacidad de ejecutar sistemas como MS-DOS, Windows 95/98/NT 4.0 y Linux en hardware FPGA, destacando la diferencia fundamental entre procesadores en orden y fuera de orden, y la ganancia de rendimiento lograda al explotar el paralelismo a nivel de instrucción (ILP). Se menciona la arquitectura de tres tuberías para decodificar instrucciones x86 variables en micro-operaciones (µops) internas de formato fijo, facilitando el motor fuera de orden. El proyecto tiene como objetivo servir como artefacto de enseñanza y base para futuros proyectos de hardware abierto.",
+    "id": 50746915,
+    "url": "https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html",
+    "score": 60,
+    "time": 1796310675,
+    "titulo_es": "Ingeniería inversa de circuitos integrados: El misterio del supuesto chip de RAM 74LS189",
+    "resumen": "El autor analiza la fotografía del silicio (die) de un circuito integrado etiquetado como la memoria RAM estática 74LS189 de la serie 7400 TTL. Al inspeccionar la disposición física de los pines de alimentación, la tecnología de transistores (CMOS en lugar de bipolares) y la ausencia de celdas de memoria esperadas, descarta que se trate de dicho chip. El análisis técnico revela la presencia de circuitería analógica-digital mixta, que incluye dos redes de resistencias R-2R para convertidores digital-analógico (DAC) de 4 bits y pequeñas matrices ROM cuyos patrones de direccionamiento sugieren el uso de registros de desplazamiento con retroalimentación lineal (LFSR).",
     "categoria": "Hardware"
   },
   {
-    "id": 50732761,
-    "url": "https://engineering.moab.com/posts/subminute-ci/",
-    "score": 157,
-    "time": 1796234046,
-    "titulo_es": "Monorrepo y Optimización de Tiempos de CI a Menos de un Minuto en Moab",
-    "resumen": "Moab, un proveedor de sistemas ERP para empresas de equipos, ha migrado exitosamente su codebase a un monorepo y reducido el tiempo de integración continua (CI) a menos de un minuto. Inicialmente, su CI era rápida, pero el crecimiento masivo de su código base (millones de líneas) y la creciente cantidad de pruebas ralentizaron drásticamente el proceso, llegando a tiempos de espera de más de 3 horas.  La optimización se centró en acortar el ciclo de iteración, mejorar la capacidad de respuesta a clientes y la entrega de funcionalidades.  La estrategia se basó en cuatro pilares: Paralelismo, Caching, Hardware y Eliminación.  Se optimizó el paralelismo distribuyendo unidades de prueba entre runners mediante métricas de ejecución previa y la heurística \"Longest Processing Time\", además de particionar hashes para pruebas sin métricas. Se minimizó la interdependencia de trabajos en el workflow de CI, ejecutando cada verificación como un trabajo separado y no secuencializando tareas no críticas. El caching se implementó persistiendo datos en volúmenes de almacenamiento para evitar recálculos y solicitudes de red, utilizando un mirror de Git local para evitar checkouts completos de GitHub y pre-cargando imágenes de Docker desde el disco. Se utiliza una snapshot de la base de datos de desarrollo en S3 para evitar la construcción de esquemas y la carga de fixtures, aplicando migraciones si es necesario.  Para el hardware, se utilizan runners de alto rendimiento de un proveedor, con 16 vCPUs y tiempos de arranque rápidos (8-12 segundos).  La optimización se realizó analizando cada capa del stack (AWS, Terraform, Python, Flask, SQLAlchemy, Postgres, React.js con TypeScript), incluso empleando LLMs para identificar oportunidades.  El resultado principal es mantener el tiempo de CI constante a pesar del aumento en el número de pruebas, lo que se considera un proxy de la cultura de ingeniería y alineación del equipo.",
+    "id": 50758542,
+    "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+    "score": 223,
+    "time": 1796376853,
+    "titulo_es": "El arte y la ciencia de la depuración: Decisiones de concurrencia en DbgOS",
+    "resumen": "El autor detalla la arquitectura de concurrencia de DbgOS, un sistema operativo experimental desarrollado desde cero en Rust. Con el objetivo de eliminar los errores de estado compartido y la necesidad de bloqueos (locks), adopta el modelo de actores bajo la premisa de que 'todo es un actor'. El diseño estructura los componentes en módulos ELF acompañados de metadatos de tipos generados automáticamente mediante macros de metaprogramación en Rust, lo que facilita el paso de mensajes aislado, el particionamiento estricto de datos y la capacidad de actualizar módulos en caliente sin perder estado.",
     "categoria": "Desarrollo de Software"
   },
   {
-    "id": 50729675,
-    "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-    "score": 229,
-    "time": 1796222885,
-    "titulo_es": "Directrices de Contribución de IA para GameMaker",
-    "resumen": "GameMaker está adoptando formalmente las directrices de contribución de IA del proyecto Godot Engine para equilibrar la asistencia de IA con la responsabilidad humana en el desarrollo de software. El objetivo es mantener la estabilidad y mantenibilidad del código base principal, asegurando que las contribuciones, la arquitectura y las correcciones de errores sean revisadas por humanos. Se reconoce el potencial de la IA para agilizar tareas y encontrar problemas, pero se enfatiza la necesidad de evitar la adopción ciega que pueda comprometer la calidad. Las directrices buscan proteger la calidad del motor, asegurar la responsabilidad humana y mantener la consistencia en la industria del desarrollo de juegos. Se espera que estas directrices evolucionen con la comunidad.",
+    "id": 50756729,
+    "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+    "score": 437,
+    "time": 1796361416,
+    "titulo_es": "Chrome dejará de confiar en claves de Autoridades de Certificación basadas en ECDSA P-256 en su avance hacia la Criptografía Postcuántica",
+    "resumen": "El equipo de seguridad de Chrome anunció que, a partir del 15 de marzo de 2027, el navegador dejará de confiar en las claves de Autoridades de Certificación (CA) que empleen la curva ECDSA P-256 (secp256r1), mostrando una advertencia a pantalla completa en los sitios web afectados. La medida forma parte de su aceleración hacia la Criptografía Postcuántica (PQC), recomendando la migración a certificados conformes con CNSA 1.0, la adopción del intercambio de claves híbrido ML-KEM (X25519MLKEM768) y la preparación para la autenticación postcuántica mediante Certificados de Árbol de Merkle (MTCs).",
+    "categoria": "Ciberseguridad"
+  },
+  {
+    "id": 50763084,
+    "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+    "score": 7,
+    "time": 1796402033,
+    "titulo_es": "El uso pragmático de la IA en la ingeniería de software y el espectro del 'vibe coding'",
+    "resumen": "El artículo analiza la polarización en la comunidad de desarrollo respecto al uso de modelos de lenguaje (LLM) y la programación asistida por IA ('vibe coding'). El autor propone un enfoque matizado dividiendo la interacción con la IA en distintos niveles de supervisión: recomienda delegar la escritura mecánica de código donde los modelos destacan por velocidad, pero enfatiza que la arquitectura, el diseño de abstracciones y la visión estratégica deben permanecer bajo estricto control humano para evitar la proliferación de deuda técnica y soluciones sobreingeniadas en sistemas de producción.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50760716,
+    "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+    "score": 130,
+    "time": 1796392324,
+    "titulo_es": "El creador de ChatGPT, bajo presión ante una posible salida a bolsa tras dificultades para aumentar sus ventas",
+    "resumen": "OpenAI no ha alcanzado sus objetivos internos de facturación para el cierre del año, situando sus ingresos anualizados en 50.000 millones de dólares, atribuido principalmente al discreto debut de su modelo GPT-6.2. Esta desaceleración ha generado preocupación en los mercados globales de valores tecnológicos y ha planteado dudas sobre el ritmo real de monetización del sector de la IA. Pese al estancamiento, la empresa reporta avances en publicidad integrada y expansión hacia la ciberseguridad, mientras líderes económicos europeos alertan sobre la necesidad de soberanía tecnológica e infraestructuras propias frente a la dependencia de modelos externos.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50762625,
+    "url": "https://github.com/weavon/weavon",
+    "score": 18,
+    "time": 1796400199,
+    "titulo_es": "Weavon: Un reemplazo rápido de Pandoc escrito en Rust",
+    "resumen": "El artículo describe Weavon, un reemplazo de alto rendimiento para Pandoc, escrito en Rust. Destaca su compatibilidad con Pandoc 3.13, soportando 129 formatos, Lua 5.4, citeproc, PDF 1.7 incrustado, RAG chunker, diff semántico, lint y WebAssembly. Se enfatiza su velocidad, siendo hasta 49.7 veces más rápido que Pandoc en entradas de 1 MB, y su binario compacto (9.26 MB). Weavon ofrece una instalación sencilla, modos de compatibilidad drop-in con Pandoc mediante enlaces simbólicos, y soporte para diversas plataformas y gestores de paquetes como Homebrew, Scoop y Cargo. También se menciona la integración con GitHub Actions y su uso en contenedores. La compatibilidad con los tests de Pandoc es alta (99.93%), con una lista documentada de diferencias. Se requiere Rust 1.99+ y un compilador C para la compilación desde el código fuente.",
     "categoria": "Desarrollo de Software"
   },
   {
-    "id": 50733838,
-    "url": "https://github.com/finiteloop/truss",
-    "score": 123,
-    "time": 1796237495,
-    "titulo_es": "Truss: Un lenguaje de programación para software escrito por agentes de IA",
-    "resumen": "Truss es un prototipo de lenguaje de programación diseñado específicamente para software generado por agentes de inteligencia artificial (IA). A diferencia de los lenguajes tradicionales optimizados para la escritura humana, Truss prioriza la verificación formal y la robustez en tiempo de autoría. Su unidad atómica es un 'contrato', que especifica estructuras de datos y funciones con sus comportamientos formalmente verificados (qué devuelven, qué memoria acceden, qué estado pueden modificar). Los 'proveedores' implementan estos contratos y deben presentar una 'prueba' de conformidad junto con su código fuente. El compilador de Truss utiliza estas pruebas para verificar la corrección del programa, permitiendo escalar la verificación formal a bases de código grandes al trasladar la mayor parte del esfuerzo a los autores de paquetes. El sistema genera pruebas de que un proveedor implementa un contrato y de que la compilación preserva el comportamiento observable, incluso después de enlazar con implementaciones conformes. Se propone que la mayoría del software existente, imperfecto, inseguro e lento, será reescrito utilizando este enfoque para producir software a gran escala, de complejidad sin precedentes, provablemente correcto, verificablemente seguro y extremadamente rápido, impulsado por agentes de IA.",
+    "id": 50757548,
+    "url": "https://tornikeo.com/avoiding-embarrassment/",
+    "score": 334,
+    "time": 1796369358,
+    "titulo_es": "La inteligencia y el valor del trabajo intelectual frente al riesgo de la IA",
+    "resumen": "El artículo reflexiona sobre cómo la inteligencia y las carreras de \"cuello blanco\" tradicionalmente han permitido a las personas evitar la confrontación, el riesgo financiero y la vergüenza pública, a diferencia de las ventas o los negocios. Históricamente, la educación se enfocó en obtener trabajos de escritorio bien definidos que recompensaban la habilidad intelectual, evitando así la exposición al rechazo y al fracaso. Sin embargo, con el avance de la IA, esta percepción de seguridad se está desmoronando. Se argumenta que el trabajo intelectual puro, especialmente aquel que se realiza a distancia y de forma aislada, podría ser devaluado o reducido por la IA. El artículo sugiere que las habilidades que realmente conservarán su valor son aquellas que las personas inteligentes han tendido a evitar: la interacción humana directa, la venta, la gestión de incentivos complejos, la asunción de riesgos financieros y la capacidad de manejar el fracaso y la crítica pública. Se plantea que la complacencia y la evitación de la vergüenza en carreras intelectuales conllevan ahora un riesgo significativo de desempleo, obligando a una reevaluación de la tolerancia al riesgo profesional en aras de la dignidad personal.",
     "categoria": "IA"
   },
   {
-    "id": 50731215,
-    "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-    "score": 132,
-    "time": 1796228423,
-    "titulo_es": "Cómo el uso de equipos de agentes y la verificación formal pueden mejorar los algoritmos cuánticos para modelar la energía de fusión, la química y las enzimas",
-    "resumen": "El artículo detalla cómo se utilizaron equipos de agentes (similares a IA) para optimizar algoritmos cuánticos, resultando en circuitos cuánticos más eficientes para simulaciones científicas complejas. Estas optimizaciones fueron verificadas formalmente utilizando Lean, un probador de teoremas, para garantizar su corrección matemática, especialmente importante dado que las simulaciones a gran escala aún superan las capacidades del hardware cuántico actual. El enfoque de equipos de agentes colaborativos y la verificación formal aceleran la investigación y el descubrimiento científico, con la biblioteca Lean de código abierto disponible en GitHub para fomentar la contribución comunitaria. La investigación se centró en aplicaciones de alto impacto como la energía de fusión y el diseño de fármacos, pero el método es generalizable a otras áreas.",
+    "id": 50748168,
+    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+    "score": 769,
+    "time": 1796314977,
+    "titulo_es": "Análisis del Retraso de los Modelos de IA de Peso Abierto Frente a la Frontera Propietaria",
+    "resumen": "El artículo analiza la brecha de rendimiento entre los modelos de inteligencia artificial de peso abierto y los modelos propietarios, utilizando el Índice de Progreso de Análisis Artificial v1 como métrica común. Se observa que, entre mayo de 2024 y diciembre de 2026, los lanzamientos de modelos de peso abierto han estado consistentemente rezagados respecto a la frontera propietaria, con lags que varían desde aproximadamente 2 hasta 6 meses en el momento de su lanzamiento público. Por ejemplo, Llama 3.1 405B tuvo un retraso de 71 días, DeepSeek-R1 de 130 días, Kimi K3 de 95 días y Amazon Ergo de 175 días. Al 3 de diciembre de 2026, el modelo propietario Claude Fable 5.2 lideraba con una puntuación de 368, y los líderes de peso abierto estaban aproximadamente 3 meses por detrás, aunque es posible que las empresas hayan alcanzado estas puntuaciones antes con modelos privados.",
     "categoria": "IA"
   },
   {
-    "id": 50730306,
-    "url": "https://pryzmera.com/",
-    "score": 150,
-    "time": 1796225235,
-    "titulo_es": "Pryzmera: Un Visor de PDF Ultrarrápido y Potente",
-    "resumen": "Pryzmera es un visor de PDF diseñado para un rendimiento excepcional en documentos complejos y de gran tamaño, ofreciendo velocidades de apertura y renderizado significativamente superiores a la media. Destaca por su búsqueda de texto casi instantánea, capacidades de visualización de imágenes de alta resolución, rotación arbitraria de documentos, modo oscuro personalizable, interfaz de usuario optimizada para el espacio, captura de pantalla avanzada y amplias opciones de personalización de atajos de teclado y configuración gráfica. Está enfocado en la eficiencia y la experiencia del usuario para el manejo de documentos digitales de gran envergadura.",
-    "categoria": "Frontend"
+    "id": 50749139,
+    "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+    "score": 1011,
+    "time": 1796318453,
+    "titulo_es": "Rex: Un Terminal Mágico y Multiplexor para Todo tu Trabajo",
+    "resumen": "Rex es un nuevo terminal multiplataforma que combina una interfaz de usuario nativa con un potente backend multiplexor. Está diseñado para mejorar la productividad al permitir a los usuarios gestionar múltiples procesos y sesiones de manera eficiente. Rex ofrece una experiencia nativa en macOS, con animaciones fluidas, integración profunda con el sistema y personalización. Permite la conexión a servidores Rex en Linux, Windows y FreeBSD, haciendo que las máquinas remotas se sientan locales. Las sesiones persisten incluso después de desconexiones o reinicios, restaurando el estado exacto. Utiliza un protocolo personalizado de baja latencia y soporta conexiones vía SSH, sockets de Unix o Tailscale, con capacidades de copia/pegado multiplataforma. Además, Rex es programable a través de una CLI y Lua, permitiendo a los scripts y agentes interactuar directamente con las sesiones de terminal, ofreciendo APIs en lugar de screen scraping. Es gratuito, de código abierto (auto-hospedable), sin telemetría ni seguimiento. Las versiones para Windows y Linux están en desarrollo activo.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50751970,
+    "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+    "score": 380,
+    "time": 1796329854,
+    "titulo_es": "Axel Engine: Demostración Pública y Construcción de un Agente de IA Privado",
+    "resumen": "El artículo describe la primera demostración pública del Axel Engine, centrándose en la ejecución privada del modelo DeepSeek 748B en una única máquina. Se detalla la configuración de hardware (RTX 4090, AMD EPYC) y el uso de memoria RAM del sistema (468.1 GiB) para servir el modelo a su precisión original. Se presentan dos pruebas de rendimiento: la generación de una animación SVG (6,862 tokens en 91.61 segundos, con 78.76 tokens/segundo de decodificación) y la extracción de información específica de un log de ingeniería (127,993 tokens de entrada, 183 tokens de salida en 199.95 segundos). El artículo también introduce Mynd, un modelo vivo del mundo de una persona, y Axel, un agente de IA diseñado para operar privadamente en hardware controlado por el usuario u organización. Los requisitos de este agente incluyen manejar cargas de trabajo concurrentes, acceder a historiales extensos y mantener el aprendizaje para decisiones futuras. La construcción de Axel involucra un harness de agente propio, modelos afinados, y una nueva forma de atención dispersa, destacando la importancia del Axel Engine para estas capacidades.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50744609,
+    "url": "https://blog.cloudflare.com/project-quantum-leap/",
+    "score": 897,
+    "time": 1796300798,
+    "titulo_es": "Cloudflare Acelera la Transición a la Criptografía Post-Cuántica Ante Nuevos Riesgos",
+    "resumen": "El artículo detalla la estrategia y el progreso de Cloudflare en la adopción de criptografía post-cuántica (PQC) para asegurar la infraestructura de Internet. Iniciado hace diez años con el objetivo de liderar la transición hacia una Internet post-cuántica, Cloudflare ha avanzado significativamente en la implementación de PQC en sus servicios. Originalmente planeaban alcanzar la completa adopción en 2029, han acelerado este objetivo a 2027. La motivación inicial fueron las computadoras cuánticas, pero la investigación acelerada por IA ha introducido un segundo factor de urgencia. Cloudflare ha priorizado la encriptación post-cuántica en las conexiones TLS (73% actualmente la utilizan para conexiones de navegador a Cloudflare), reconociendo la necesidad de proteger datos a largo plazo contra futuras capacidades de descifrado. La autenticación, a través de certificados, se está abordando ahora con mayor celeridad debido a la amenaza de IA, aunque romperla en el futuro no expone conversaciones pasadas como sí lo hace la encriptación. Cloudflare ha participado activamente en la estandarización de PQC, incluyendo el desarrollo de Certificados de Árbol de Merkle y la promoción de una autoridad de certificación post-cuántica. La decisión de acelerar la transición se basa también en análisis de riesgo internos y declaraciones conjuntas de agencias gubernamentales de EE. UU. que urgen a la industria a actualizar rápidamente la infraestructura digital. La migración implica reemplazar sistemas que dependen de criptografía clásica (RSA, curvas elípticas) por PQC.",
+    "categoria": "Ciberseguridad"
+  },
+  {
+    "id": 50756380,
+    "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+    "score": 138,
+    "time": 1796357826,
+    "titulo_es": "Memtest86+ v9.10 añade soporte NUMA, mejora información de controlador de memoria y corrige errores",
+    "resumen": "La versión 9.10 de Memtest86+ introduce soporte para arquitectura NUMA en servidores multi-socket/multi-nodo, prometiendo hasta el doble de rendimiento. También mejora la información del controlador de memoria en CPUs antiguas (pre-Zen, Intel primera generación, HEDT) y habilita el soporte ECC en CPUs AMD modernas. Los hilos SMT se deshabilitan por defecto. Se han corregido numerosos errores en ARM64 y en el código USB. El instalador de Windows ahora cuenta con una firma EV Authenticode, y el binario principal x86-64 está firmado, aunque requiere la inscripción del Certificado Raíz de Memtest86+ en la BIOS. Se ha progresado en la firma del shim de Microsoft.",
+    "categoria": "Hardware"
+  },
+  {
+    "id": 50756452,
+    "url": "https://plaintextaccounting.org/",
+    "score": 139,
+    "time": 1796358563,
+    "titulo_es": "Contabilidad en Texto Plano",
+    "resumen": "El artículo describe la contabilidad en texto plano (Plain Text Accounting - PTA) como un método de llevar registros financieros utilizando archivos de texto plano y software de línea de comandos como Ledger, hledger o Beancount. Detalla la comunidad de PTA, sus herramientas, documentación (incluyendo comparaciones de aplicaciones, conceptos básicos de contabilidad, guías y videos), y recursos de discusión (chats, foros, redes sociales). También menciona aspectos técnicos como la importación de datos, generación de datos, plugins de editor, formateo, facturación, obtención de precios, reportes, registro de tiempo y diferentes interfaces de usuario (terminal, GUI, web, móvil). Se enfoca en las aplicaciones y la infraestructura del ecosistema PTA.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50757517,
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "score": 328,
+    "time": 1796369084,
+    "titulo_es": "La Deuda Intelectual: Cuando la Eficacia Práctica Socava la Comprensión Profunda",
+    "resumen": "El artículo explora el concepto de 'deuda intelectual', extendiendo la analogía de la 'deuda técnica' en el desarrollo de software. Inicialmente, la deuda técnica se refería a código apresurado que acumulaba 'intereses' en forma de trabajo adicional para corregir errores. Ward Cunningham, inventor del wiki, acuñó el término y lo vinculó a la filosofía de desarrollo ágil, donde la 'deuda' era el entendimiento y el pago implicaba incorporar ese aprendizaje al código. Jonathan Zittrain amplió esta idea a la 'deuda intelectual', observando cómo las sociedades adoptan soluciones prácticas sin comprender plenamente sus mecanismos subyacentes, ejemplificado por fármacos con mecanismos desconocidos pero efectos útiles. Advirtió sobre las consecuencias imprevistas de aplicar inteligencia artificial (IA) en áreas críticas como la predicción médica, sin entender completamente cómo funcionan estos modelos. Un estudio del MIT Media Lab introduce el concepto de 'deuda cognitiva' al observar que el uso de asistentes de IA como ChatGPT en la redacción de ensayos reduce la conectividad cerebral, la memoria y el sentido de propiedad sobre el trabajo, incluso disminuyendo el compromiso cognitivo en tareas posteriores sin IA. El artículo concluye que la proliferación de IA generativa, especialmente tras el lanzamiento de ChatGPT, ha normalizado y amplificado la acumulación de deuda intelectual en el trabajo del conocimiento, afectando la producción y el consumo cultural al priorizar la eficacia práctica sobre la comprensión profunda.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50750276,
+    "url": "https://tailscale.com/blog/pqc-key-exchange",
+    "score": 489,
+    "time": 1796322542,
+    "titulo_es": "NSA insta a acelerar la transición a criptografía post-cuántica ante descubrimientos de IA",
+    "resumen": "El artículo detalla la recomendación de la NSA a los operadores de sistemas de seguridad nacional de EE. UU. para acelerar la transición a criptografía post-cuántica (PQC). Esta directiva se basa en descubrimientos recientes de laboratorios de IA sobre vulnerabilidades en sistemas criptográficos actuales, aunque no se especifican cuáles. La NSA refuerza una recomendación previa de migrar de RSA y criptografía de curva elíptica a PQC antes de 2030. Tailscale ha iniciado su transición a PQC con la versión 1.106 de su cliente, introduciendo un protocolo híbrido que protege el tráfico contra ataques de \"cosecha ahora, descifra después\". Este nuevo protocolo incorpora un paso de acuerdo de clave ML-KEM-768 junto a las operaciones estándar de WireGuard. Si ambos dispositivos usan la versión 1.106 o posterior, se establece un túnel con ambas protecciones; de lo contrario, se recurre al handshake estándar de WireGuard. El objetivo es asegurar el tráfico pasado y futuro, requiriendo que un atacante rompa tanto WireGuard como ML-KEM-768 para descifrar las claves. Este es el primer paso de la transición PQC de Tailscale, que continuará el próximo año.",
+    "categoria": "Ciberseguridad"
+  },
+  {
+    "id": 50754860,
+    "url": "https://drawsolve.com/blog/building-with-ai",
+    "score": 793,
+    "time": 1796345748,
+    "titulo_es": "Construyendo una Calculadora de Ingeniería con IA: Lecciones Aprendidas",
+    "resumen": "Un ingeniero de diseño de productos con 23 años de experiencia en hardware big tech, tras dejar su empleo, se propuso construir una ambiciosa calculadora de ingeniería utilizando agentes de IA. Durante cinco meses de trabajo intensivo (más de 100 horas semanales), generó más de 300,000 líneas de código para crear DrawSolve. El autor destaca que los agentes de IA son excepcionalmente buenos en tareas repetitivas y 'derivadas' (como desarrollo web, login, pagos, hosting), pero requieren una supervisión constante en la lógica central del programa para evitar la complejidad innecesaria y mantener el enfoque en la causa raíz. La IA proporciona un gran apalancamiento, pero la originalidad y las decisiones arquitectónicas críticas provienen del experto humano. A diferencia de trabajar con humanos, con IA es necesario establecer sistemas rígidos para mantenerla alineada con la visión, ya que su trabajo tiende a 'derivar' de manera desfavorable si no se controla. El artículo concluye que la IA no simplifica las partes difíciles, sino que las convierte en el único foco, haciendo que el conocimiento y la capacidad de definir problemas complejos (qué calcular) sean más valiosos que nunca. Las empresas exitosas se centrarán en lo que antes era inviable, no solo en hacer lo mismo más barato.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50747624,
+    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+    "score": 549,
+    "time": 1796313154,
+    "titulo_es": "MiniMax-M4: Un Modelo Multimodal Abierto con Eficiencia de Cómputo y Ventana de Contexto Extensa",
+    "resumen": "El artículo presenta MiniMax-M4, un modelo de Lenguaje Grande (LLM) de código abierto con pesos disponibles, que opera de forma nativa con multimodalidad utilizando una arquitectura de Mezcla de Expertos (MoE). Posee un total de 2.74 billones de parámetros, con 66 mil millones de parámetros activos por token, y soporta una ventana de contexto de hasta 1 millón de tokens. La investigación se enfoca en maximizar la eficiencia del cómputo a través del codesarrollo profundo entre modelo y sistema, optimizando la capacidad de cómputo utilizable en una variedad de aceleradores. Se logra alta utilización del cómputo al llevar las cargas de trabajo de entrenamiento e inferencia al límite de potencia del hardware. Para abordar las limitaciones de capacidad de la memoria HBM en hardware diverso, se introduce MiniMax Sparse Attention 2 (MSA2) junto con MFlashKV, permitiendo la descarga de cachés KV en tiempo de ejecución directamente a SSDs sin sacrificar latencia. La estrategia de escalado adoptada implica un 'scale-out-then-scale-in' para el cómputo dedicado al aprendizaje por refuerzo (RL): se escala hacia afuera a través de múltiples clústeres, colaborando con expertos de dominio para entrenar modelos especializados en paralelo, y luego se escala hacia adentro consolidando sus capacidades en un único modelo unificado mediante destilación on-policy multi-profesor (MOPD). Las evaluaciones demuestran que M4 avanza la frontera de inteligencia de los modelos de código abierto, mostrando un rendimiento competitivo en tareas de codificación de largo alcance y tareas agentivas. Al mismo tiempo, ofrece alta eficiencia de inferencia, logrando en el acelerador Ascend 950DT un rendimiento superior y menor latencia que muchos modelos de código abierto más pequeños ejecutándose en GB300.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50755448,
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "score": 908,
+    "time": 1796350332,
+    "titulo_es": "Avances en la Arquitectura Qwen4: Eficiencia y Capacidades de Agente de Largo Horizonte",
+    "resumen": "El artículo detalla los avances en la arquitectura Qwen4, destacando su diseño eficiente con atención lineal y dispersa, que permite una ventana de contexto nativa de 1 millón de tokens, reduciendo el uso de memoria y mejorando la velocidad de inferencia. Se enfatizan sus capacidades mejoradas para aplicaciones de agente de largo horizonte, enfocadas en flujos de trabajo de conocimiento y desarrollo profesional (frontend, modelado 3D, desarrollo de juegos). Qwen4 también optimiza la eficiencia de los tokens, reduciendo los costos de las tareas y el tiempo de ejecución. Se mencionan modelos específicos como Qwen4-35B-A3B y Qwen4-Max, y se recomienda el uso de APIs o frameworks de inferencia dedicados (SGLang, vLLM, TokenSpeed) para implementaciones de producción y alto rendimiento. La arquitectura es compatible con varios frameworks como Hugging Face Transformers, vLLM, SGLang, etc.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50748433,
+    "url": "https://github.com/pihedy/laravel-cobol",
+    "score": 468,
+    "time": 1796315864,
+    "titulo_es": "Laravel para COBOL: Un Framework Web Moderno y Satírico con un Toque de IA",
+    "resumen": "El artículo presenta Laravel para COBOL, un proyecto satírico que combina el popular framework web PHP Laravel con el lenguaje COBOL. A pesar de ser un proyecto no oficial y humorístico, destaca cómo la creciente capacidad de los agentes de IA para generar código podría reducir la relevancia del lenguaje de programación en sí. Propone que la verbosidad de COBOL, históricamente una desventaja, puede ser una ventaja para la IA al proporcionar más contexto. El proyecto implementa conceptos de Laravel como rutas, middleware y esquemas (usando copybooks) en COBOL, apuntando a una experiencia de desarrollo familiar pero con la robustez y longevidad de COBOL en transacciones financieras. Se enfoca en la infraestructura, la ejecución de código y el despliegue a través de Docker, simulando un entorno de desarrollo web moderno sobre una tecnología empresarial probada.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50755297,
+    "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+    "score": 156,
+    "time": 1796348941,
+    "titulo_es": "Soy un 'Googler' o un desarrollador?",
+    "resumen": "El artículo aborda la duda existencial de un joven desarrollador sobre si es un verdadero desarrollador o simplemente alguien que sabe buscar en Google. El autor, Scott Hanselman, reflexiona sobre esta pregunta, comparándola con la sensación de superar niveles difíciles en videojuegos. Ofrece consejos prácticos para el crecimiento profesional, incluyendo practicar código (Code Katas, Project Euler), intentar programar sin buscar en Google, estudiar profundamente algoritmos y patrones de diseño en lugar de copiar soluciones, y participar en comunidades tecnológicas. El mensaje principal es que el crecimiento ocurre fuera de la zona de confort y que la práctica deliberada y el aprendizaje profundo son clave para convertirse en un desarrollador competente, no solo en un buscador eficiente.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50757204,
+    "url": "https://bexx.io/post/future-of-software-is-open-source/",
+    "score": 189,
+    "time": 1796366096,
+    "titulo_es": "El Valor de la Transparencia en un Mundo de Código Abundante",
+    "resumen": "El artículo argumenta que la replicación de software se ha vuelto trivial gracias a las primitivas de código abierto maduras, herramientas de desarrollo especializadas y la generación de código asistida por IA. Esto ha invertido la economía del software, haciendo que el código en sí sea un bien abundante y colapsando el costo marginal de replicación hacia cero. En este nuevo paradigma, la propiedad intelectual basada en el secreto del código ya no protege contra la competencia, sino que oculta el producto a los usuarios. Los usuarios ahora priorizan la capacidad de inspeccionar el sustrato (código abierto) para generar confianza, en lugar de depender de afirmaciones de los proveedores. La competencia se traslada de la implementación a áreas donde la escasez persiste: confianza, distribución, excelencia operativa, fiabilidad a escala, arquitectura e integración, y gobernanza (stewardship). Invertir en código abierto ha pasado de ser una ideología a una necesidad económica para construir modelos de negocio sostenibles.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50736311,
+    "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+    "score": 245,
+    "time": 1796246108,
+    "titulo_es": "S3 Wormhole: Elimina los costos de transferencia de datos entre Zonas de Disponibilidad en AWS",
+    "resumen": "El artículo describe S3 Wormhole, una nueva solución de AWS diseñada para eliminar los costos de transferencia de datos entre Zonas de Disponibilidad (AZs) dentro de la misma Región de AWS. Esto permite a los clientes seguir las mejores prácticas del Well-Architected Framework de AWS, como la distribución de cargas de trabajo en múltiples AZs para mejorar la resiliencia, sin la preocupación de incurrir en cargos elevados por transferencia de datos. S3 Wormhole utiliza Amazon S3 como componente subyacente: el tráfico se enruta a un endpoint de S3 Wormhole en la AZ de origen, que escribe los datos en S3. Un endpoint en la AZ de destino recupera los datos de S3 y los reintroduce en la red EC2. Dado que la transferencia de datos entre EC2 y S3 dentro de la misma Región es gratuita, se evitan los costos de transferencia de datos entre AZs. El artículo también destaca el rendimiento de S3 Wormhole, mencionando mediciones de 10 Gbps de rendimiento TCP y 41.2 Gbps de rendimiento UDP, y aclara que los clientes pagan por la infraestructura EC2 y las solicitudes S3 utilizadas, pero el servicio S3 Wormhole en sí es gratuito.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50736151,
+    "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+    "score": 268,
+    "time": 1796245464,
+    "titulo_es": "Jeep de 1994 se actualiza con IA para controlar funciones e incorporar nuevas características",
+    "resumen": "Muhammad Zulali ha modificado su Jeep Cherokee de 1994 integrando un sistema de control basado en IA. Utilizando un microcontrolador ESP32 y placas de relés, ha conectado el sistema eléctrico del vehículo para permitir el control de funciones originales como ventanas, espejos, luces, ignición, climatización y control de crucero a través de su smartphone, integrado con Apple CarPlay. Además, ha añadido funcionalidades nuevas como automaciones basadas en proximidad (bloqueo de puertas) y arranque del motor al abrocharse el cinturón. La IA también se utilizó para resumir manuales de cableado y para un proyecto anterior que consistió en modificar el código del ordenador del vehículo para pasar una prueba de emisiones. Este proyecto demuestra las posibilidades de la IA para la personalización y mejora de hardware automotriz.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50751763,
+    "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+    "score": 181,
+    "time": 1796328919,
+    "titulo_es": "Recuperación ante un escenario de transición cuántica súbita en Ethereum",
+    "resumen": "El artículo aborda la vulnerabilidad de las claves privadas de Ethereum ante el advenimiento de computadoras cuánticas capaces de invertir las multiplicaciones de curvas elípticas, exponiendo las claves públicas y, consecuentemente, las claves privadas si se ha realizado una transacción previa. Propone una solución mediante un hard fork de la cadena, permitiendo a los usuarios migrar a esquemas de firma resistentes a la cuántica. Se destaca que la estructura de generación de claves de muchos usuarios (ej. BIP-32, brainwallets) se basa en funciones hash, lo que facilita la recuperación al permitir pruebas criptográficas como STARKs. Se menciona la posibilidad de construir la infraestructura para este hard fork de manera proactiva. Se discuten enfoques alternativos como la integración de claves post-cuánticas ocultas o el uso de firmas fail-stop, y se advierte contra el uso de algoritmos stateful, recomendando en su lugar el uso híbrido de algoritmos NIST estandarizados como Dilithium + ed25519, a pesar del impacto en el tamaño de los bloques. También se sugiere la implementación de un sistema de monitoreo ML para detectar transacciones sospechosas en nodos.",
+    "categoria": "Ciberseguridad"
+  },
+  {
+    "id": 50747426,
+    "url": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
+    "score": 158,
+    "time": 1796312453,
+    "titulo_es": "Identificación de jugadores de ajedrez mediante patrones de tiempo de movimiento y análisis de movimientos",
+    "resumen": "El artículo describe un proyecto de investigación que explora la posibilidad de identificar jugadores de ajedrez basándose en sus patrones de tiempo de movimiento y la forma en que ejecutan los movimientos en el tablero. Se utilizó un modelo de aprendizaje automático, análogo a la tecnología Face ID de Apple, para analizar datos de 1490 jugadores titulados de partidas de ajedrez de 3 minutos (3+0).  El sistema procesa los movimientos de ajedrez convirtiéndolos en representaciones numéricas. Para los tiempos de movimiento, se empleó ingeniería de características para crear una representación más rica y contextualizada a partir de cinco valores numéricos por movimiento. Para los movimientos en sí, se utilizaron 20 hechos adicionales y una tabla de búsqueda donde cada uno de los 6000 movimientos más comunes se representa mediante 128 números aprendidos. Estos vectores numéricos se inicializan aleatoriamente y se refinan durante el entrenamiento, permitiendo que el modelo capture la \"firma\" conductual de cada jugador asociada a movimientos específicos. Para pasar de movimientos individuales a una representación de partida, se empleó un modelo Transformer. Este modelo permite que cada movimiento \"mire\" a todos los demás en la secuencia de la partida, capturando el contexto de cada jugada. Finalmente, la información de todos los movimientos de una partida se agrega tomando el promedio y la varianza de los 128 valores de cada movimiento procesado por el Transformer, generando un único punto de datos que representa la partida. El objetivo principal es construir un sistema capaz de identificar a un jugador a partir de un conjunto de partidas, incluso reconociendo jugadores que no estaban en los datos de entrenamiento iniciales.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50713045,
+    "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
+    "score": 198,
+    "time": 1796120261,
+    "titulo_es": "La Extinción de la Vaca Marina de Steller: Una Lección Científica y Ecológica",
+    "resumen": "El artículo detalla la historia y eventual extinción de la vaca marina de Steller (Hydrodamalis gigas), un mamífero marino de gran tamaño que habitaba las aguas subárticas del Pacífico Norte. A pesar de su tamaño colosal, comparable al de algunas ballenas modernas, se sabe muy poco sobre su biología y comportamiento debido a la limitada investigación científica en su época. Los científicos deben inferir muchos aspectos de su vida comparándola con su pariente vivo más cercano, el dugongo. La extinción de la vaca marina, ocurrida en tan solo 27 años tras su descubrimiento formal en 1741 por Georg Wilhelm Steller, fue una consecuencia indirecta de la caza de nutrias marinas por parte de comerciantes de pieles europeos. Estas expediciones, que buscaban explotar el lucrativo comercio de pieles en América del Norte, utilizaban las islas donde habitaban las vacas marinas como ruta y fuente de alimento fresco. La falta de datos metodológicos y las escasas observaciones científicas vivas dificultan la reconstrucción precisa de su ecología y comportamiento, basándose principalmente en los relatos de Steller. El artículo subraya cómo la explotación insaciable de recursos naturales, incluso de especies no objetivo, puede llevar a la rápida desaparición de ecosistemas únicos.",
+    "categoria": "Ciencia y Matematica"
+  },
+  {
+    "id": 50750293,
+    "url": "https://bfl.ai/blog/flux-3-1",
+    "score": 176,
+    "time": 1796322620,
+    "titulo_es": "FLUX 3.1: El Modelo de Generación de Imágenes de IA Más Rápido del Mundo",
+    "resumen": "FLUX 3.1 Image es un modelo de generación y edición de imágenes de vanguardia diseñado para ofrecer velocidad y calidad excepcionales. Se destaca por su capacidad para generar imágenes de alta resolución (hasta 16 MP) en segundos, superando a modelos anteriores y a competidores como Nano Banana 2.1 en rankings de terceros. Está optimizado para operaciones a escala, manteniendo una alta fidelidad visual y consistencia, incluso al usar múltiples referencias. Ofrece dos modos de operación: 'fast' para alto volumen de generación y edición a $0.015/imagen (1 MP), y 'quality' para tareas que requieren detalle, tipografía o consistencia precisa a $0.030/imagen (1 MP). La edición se realiza mediante enmascaramiento intuitivo, permitiendo modificaciones específicas (recorte, cambio de color, adición de objetos) sin alterar el resto de la imagen. Soporta la integración de múltiples referencias para mantener la coherencia del sujeto en diferentes contextos, ideal para catálogos de productos o storyboards. Permite la manipulación de elementos como el clima, la estación, la iluminación o la dirección de la mirada, y soporta transferencia de estilo mediante una imagen de referencia. La tecnología mejora el renderizado de texturas para un aspecto más natural en piel, tela y pelaje. También es capaz de modificar, traducir o añadir texto en imágenes manteniendo el estilo original. FLUX 3.1 Image está disponible a través de Image Studio y la API BFL, soportando resoluciones de hasta 4K (16 MP).",
+    "categoria": "IA"
+  },
+  {
+    "id": 50706368,
+    "url": "https://playground.archlang.uk/",
+    "score": 261,
+    "time": 1796072894,
+    "titulo_es": "ArchLang: Planos como Código y Compilador de Arquitectura",
+    "resumen": "El artículo describe ArchLang, un lenguaje para definir planos arquitectónicos como código. Este sistema permite la creación de planos precisos y dimensionados mediante un compilador que valida la intención del diseño y evalúa su calidad. ArchLang automatiza la adición de elementos esenciales como papel, escala, dimensiones, bloques de título, horarios y leyendas, además de integrar metadatos como títulos y descripciones en las exportaciones SVG. El objetivo es tratar los planos arquitectónicos como código, donde un compilador interpreta la descripción en ArchLang para generar representaciones visuales y detectar errores.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50752861,
+    "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+    "score": 346,
+    "time": 1796334078,
+    "titulo_es": "macOS 27.3 introduce un nuevo y confuso flujo para permisos de accesibilidad",
+    "resumen": "macOS 27.3 renombra y modifica drásticamente el flujo de concesión del permiso anteriormente conocido como 'Accesibilidad', ahora llamado 'System & App Protection Override'. Este permiso es crucial para aplicaciones de productividad que interactúan con el sistema y otras aplicaciones (ej. gestión de ventanas, automatización, expansión de texto). El nuevo flujo es confuso y alarmante, utilizando un icono de advertencia rojo y un diálogo de consentimiento engañoso que sugiere acceso total a archivos, lo cual no es exacto. El diálogo requiere 9 clics y presenta escenarios de peor caso sin explicar claramente que el permiso permite principalmente el control del ratón y el teclado, y la interacción con otras apps. Esto dificulta que los usuarios comprendan la finalidad real del permiso, a diferencia del flujo anterior más sencillo.",
+    "categoria": "Desarrollo de Software"
   }
 ]
