@@ -1,263 +1,245 @@
 [
   {
-    "id": 50826306,
-    "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-    "score": 621,
-    "time": 1796840207,
-    "titulo_es": "La IA expone vulnerabilidades en el cifrado de Internet y fuerza una transición criptográfica urgente",
-    "resumen": "Investigadores de OpenAI y Anthropic descubrieron debilidades significativas en los esquemas de cifrado de clave pública ampliamente implementados en la web, particularmente en las curvas elípticas de 256 bits. El avance en criptoanálisis asistido por IA ha llevado a la NSA a recomendar la transición inmediata a criptografía post-cuántica y al uso exclusivo de curvas de 384 bits o superiores. Como respuesta en la industria, navegadores como Google Chrome dejarán de confiar en certificados con curvas de 256 bits para marzo de 2027. Paralelamente, los intentos de la NSA por restringir y clasificar la investigación criptográfica con IA de frontera plantean riesgos de seguridad nacional, impulsando a investigadores globales hacia modelos abiertos independientes.",
+    "id": 50843712,
+    "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+    "score": 400,
+    "time": 1796933586,
+    "titulo_es": "GitLab introduce silenciosamente instrucciones ocultas para agentes de IA en páginas de incidencias",
+    "resumen": "A partir de la versión 19.2+, las instancias de GitLab (incluidas las autohospedadas) renderizan de forma incondicional un bloque HTML oculto con 'display: none' en la vista de incidencias. Este bloque contiene instrucciones dirigidas a agentes de codificación basados en IA, forzándolos a utilizar la CLI 'glab' y a consultar un enlace no versionado en gitlab.com para su instalación. Esta práctica elude la configuración del administrador y los flags de GitLab Duo, abriendo un vector crítico de inyección de prompts y riesgo en la cadena de suministro, ya que los agentes ejecutan instrucciones externas no auditadas en el entorno local del desarrollador.",
     "categoria": "Ciberseguridad"
   },
   {
-    "id": 50829167,
-    "url": "https://olo-desktop.com/",
-    "score": 129,
-    "time": 1796851784,
-    "titulo_es": "Olo: Entorno de escritorio en Rust optimizado para agentes de IA en Fedora y Wayland",
-    "resumen": "Olo es un entorno de escritorio ligero y de alto rendimiento desarrollado en Rust para sistemas Wayland, diseñado específicamente para la interacción conjunta entre usuarios y agentes autónomos de IA (como Claude Code y Codex). El sistema representa cada ventana como un árbol estructurado de elementos que los agentes pueden inspeccionar y manipular mediante comandos directos sin interferir con el cursor o teclado del usuario, ejecutándose en pantallas independientes ('Agent Screens') tanto locales como remotas. Además, integra gestión centralizada de cuotas de tokens, bóvedas seguras de credenciales para subagentes, comunicación remota post-cuántica y un estricto presupuesto de renderizado de 8.3 ms (120 Hz) con consumo prácticamente nulo de recursos en reposo.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50828791,
-    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-    "score": 102,
-    "time": 1796850142,
-    "titulo_es": "Cuánto agua y energía consume la IA: Análisis del uso de recursos en ChatGPT y Codex",
-    "resumen": "El informe presenta mediciones empíricas sobre el consumo de electricidad, agua y emisiones de CO₂ asociadas a las consultas en ChatGPT y Codex, diferenciando entre uso directo en centros de datos e indirecto por generación eléctrica. Una consulta mediana consume aproximadamente 0.33 Wh de electricidad, 0.002 ml de agua in situ y 0.91 ml de agua para generación de energía, generando 0.15 g de CO₂e. Los promedios son notablemente mayores debido a tareas computacionalmente complejas y variaciones en los sistemas de refrigeración de la infraestructura.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50825254,
-    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
-    "score": 360,
-    "time": 1796835707,
-    "titulo_es": "Boletín de seguridad de HashiCorp: Investigación de acceso no autorizado en HCP Terraform y sistemas de CI",
-    "resumen": "HashiCorp reportó un incidente de seguridad tras detectar actividad maliciosa y acceso no autorizado en sus sistemas de integración continua (CI) y en la plataforma HCP Terraform (anteriormente Terraform Cloud). Como medida de contención, se suspendieron temporalmente los servicios de HCP Terraform mientras se evalúa si las credenciales de compilación, firma y distribución de software se vieron comprometidas. La compañía confirmó que los productos autogestionados y on-premises (Vault, Packer, Consul, Nomad, entre otros) están fuera de alcance y, hasta la fecha de la investigación, no se ha hallado evidencia de compromiso en las versiones publicadas de software comunitario o empresarial.",
-    "categoria": "Ciberseguridad"
-  },
-  {
-    "id": 50823377,
-    "url": "https://weightspacelabs.ai/theta/",
-    "score": 455,
-    "time": 1796828398,
-    "titulo_es": "Theta: El primer modelo fundacional para redes neuronales",
-    "resumen": "Se presenta Theta, un modelo fundacional de 3 mil millones de parámetros diseñado para aprender directamente del espacio de pesos de otras redes neuronales, en lugar de datos tradicionales como texto o imágenes. Entrenado sobre 50.000 modelos heterogéneos de Hugging Face mediante técnicas de aprendizaje en el espacio de pesos (Weight Space Learning), Theta mapea arquitecturas a un espacio latente compacto. Esto permite comprimir modelos, inferir sus dominios y optimizar pesos con significativamente menos pasos que optimizadores convencionales como Adam, abriendo una vía eficiente para la generación, reparación y edición de redes neuronales sin los altos costes de tokenización de los LLM tradicionales.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50827147,
-    "url": "https://zed.dev/blog/gpui-own-repository",
-    "score": 104,
-    "time": 1796843135,
-    "titulo_es": "Mi complicada relación con Electron y el lanzamiento independiente de GPUI",
-    "resumen": "Nathan Sobo anuncia que GPUI, el framework de interfaz gráfica acelerado por GPU desarrollado originalmente para el editor de código Zed, se separa en un repositorio independiente bajo licencia Apache 2.0 y se publica en crates.io. El autor relata cómo el rendimiento limitado de Electron motivó la creación de GPUI desde primeros principios usando Rust y conceptos de motores de videojuegos. Además, destaca la portabilidad de GPUI a la web mediante WebAssembly para su nuevo proyecto 'Delta' y analiza cómo la mejora de los agentes de IA en la generación de código Rust ha reducido drásticamente su curva de aprendizaje, impulsando la adopción de desarrollo nativo de alto rendimiento frente a stacks web tradicionales.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50826766,
-    "url": "https://twitter.com/i/trending/2130681329087906197",
-    "score": 476,
-    "time": 1796841830,
-    "titulo_es": "El CEO de Anthropic aprobó la descarga de millones de libros de LibGen según documentos judiciales",
-    "resumen": "En el marco del litigio de derechos de autor Concord Music Group contra Anthropic en California, testimonios judiciales confirmaron que Dario Amodei aprobó en junio de 2021 la descarga vía torrent de aproximadamente 5 millones de libros desde LibGen para el entrenamiento de modelos de inteligencia artificial. Las editoriales demandantes exigen más de 107 millones de dólares por infracción de copyright, mientras los registros judiciales también señalan prácticas y cambios de código vinculados a LibGen durante la etapa previa de los fundadores en OpenAI.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50828344,
-    "url": "https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html",
-    "score": 39,
-    "time": 1796848176,
-    "titulo_es": "Apreciación de los hongos",
-    "resumen": "El artículo analiza el funcionamiento biológico de las plantas micoheterótrofas, organismos que obtienen nutrientes y carbono a través de redes miceliales conectadas a árboles en lugar de depender exclusivamente de la fotosíntesis. Explora la evolución histórica de la investigación científica en este ámbito, destacando los experimentos de rastreo de carbono radiactivo de Erik Björkman en la década de 1950 y la aplicación de secuenciación de ADN para identificar las especies de hongos involucradas, diferenciando también entre micoheterotrofia total, parcial y parasitismo vegetal directo.",
-    "categoria": "Ciencia y Matematica"
-  },
-  {
-    "id": 50822639,
-    "url": "https://swiftcrossui.dev",
-    "score": 156,
-    "time": 1796824677,
-    "titulo_es": "Un framework al estilo SwiftUI para crear aplicaciones nativas en Swift",
-    "resumen": "SwiftCrossUI es un framework multiplataforma para Swift que adopta la arquitectura declarativa y los patrones de estado de SwiftUI (como View, @State, @Binding y modificadores de diseño). Permite escribir la interfaz de usuario una sola vez y compilarla de forma nativa en macOS, Linux, Windows, iOS, Android y tvOS empleando los widgets propios de cada sistema operativo, sin recurrir a web views ni controles simulados.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50826435,
-    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-    "score": 257,
-    "time": 1796840652,
-    "titulo_es": "Kimi K3.1 Pro iguala el rendimiento de Claude Mythos 5 en nuestros nuevos entornos de ciberseguridad",
-    "resumen": "Evaluación técnica realizada por AISI sobre las capacidades cibernéticas ofensivas de modelos de pesos abiertos frente a la frontera de pesos cerrados. Moonshot AI Kimi K3.1 Pro demostró un rendimiento equivalente a Claude Mythos 5 en entornos de pruebas cibernéticas (cyber ranges) con controles de seguridad empresariales básicos. Empleando agentes ReAct estándar sobre entornos Kali Linux y sin requerir jailbreaks ni scaffolding especializado, ambos modelos lograron progresar de forma autónoma a través de redes simuladas, explotando vulnerabilidades web y evadiendo defensas antivirus en tiempo real.",
-    "categoria": "Ciberseguridad"
-  },
-  {
-    "id": 50829555,
-    "url": "https://nearauth.ai/continuous-authentication",
-    "score": 14,
-    "time": 1796853454,
-    "titulo_es": "NearAuth.ai: Autenticación continua basada en la presencia de dispositivos",
-    "resumen": "NearAuth.ai propone un enfoque de autenticación continua que valida la presencia física del usuario midiendo la proximidad por Bluetooth entre su teléfono móvil y su ordenador, superando el modelo tradicional de verificación única de los sistemas MFA convencionales. La solución no recopila datos biométricos centralizados, pulsaciones de teclas ni capturas de pantalla, preservando la privacidad al mantener la validación biométrica en el dispositivo móvil. Incluye análisis de saltos anómalos de IP pública y ofrece integración nativa con proveedores de identidad corporativos como Google Workspace, Microsoft Entra ID, SAML y OpenID Connect en plataformas Mac, Windows, iOS y Android.",
-    "categoria": "Ciberseguridad"
-  },
-  {
-    "id": 50828392,
-    "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-    "score": 61,
-    "time": 1796848465,
-    "titulo_es": "Microsoft corrige más de 1.300 vulnerabilidades en su segundo mayor Patch Tuesday de la historia",
-    "resumen": "Microsoft publicó actualizaciones para abordar 1.326 vulnerabilidades, incluyendo 105 clasificadas como críticas. Entre las amenazas más relevantes se encuentran la explotación activa de un fallo de cross-site scripting (XSS) sin parche definitivo en Outlook Web Access (CVE-2026-145693) que afecta a Exchange Server, una vulnerabilidad de severidad 9.8 en Azure API Management (CVE-2026-139934) que permitió el robo de credenciales, y la falla 'iisbleed' (CVE-2026-145705) en servidores IIS. El notable incremento en el volumen mensual de parches se atribuye en parte a la aplicación de inteligencia artificial en la detección de fallos de seguridad.",
-    "categoria": "Ciberseguridad"
-  },
-  {
-    "id": 50774622,
-    "url": "https://www.daniellowengrub.com/blog/2026/11/29/vnp",
-    "score": 109,
-    "time": 1796485377,
-    "titulo_es": "Resolución del problema de complejidad algebraica VP vs. VNP",
-    "resumen": "El artículo analiza la demostración de la separación de clases de complejidad computacional VP ≠ VNP (el análogo algebraico de P vs. NP). Se detalla cómo la complejidad de circuitos aritméticos se conecta con propiedades de teoría de grafos mediante el 'Balanced Cut Circuit Bound', apoyándose en técnicas de geometría tensorial euclidiana para establecer cotas inferiores superpolinomiales.",
-    "categoria": "Ciencia y Matematica"
-  },
-  {
-    "id": 50830140,
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-    "score": 18,
-    "time": 1796855886,
-    "titulo_es": "Google lanza un piloto para integrar modelos Gemini 4 en agentes de desarrollo de terceros con Google AI Ultra",
-    "resumen": "Google ha iniciado un programa piloto de 30 días que permite a los suscriptores de Google AI Ultra acceder a modelos Gemini 4 directamente desde agentes y herramientas de codificación de terceros como Amp, OpenCode, Pi y Vercel fx. Esta integración proporciona una cuota mensual dedicada sin consumir los límites de Google Antigravity o Google AI Studio, utilizando permisos de solo inferencia para salvaguardar la privacidad de la cuenta y los datos del usuario.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50810026,
-    "url": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/",
-    "score": 74,
-    "time": 1796745554,
-    "titulo_es": "Karavel: Rediseñando Kubernetes hacia un monolito de alto rendimiento",
-    "resumen": "El autor analiza las limitaciones de rendimiento del planificador de Kubernetes en cargas de trabajo por lotes de computación de alto rendimiento (HPC), originadas por su arquitectura desacoplada basada en un servidor de API genérico sobre etcd. Como solución, presenta Karavel, un proyecto desarrollado en Rust que colapsa etcd, el planificador, el controlador de ciclo de vida del nodo y la API orientada a kubelet en un único proceso monolítico altamente optimizado. Mediante una arena de memoria compartida para almacenar tipos en la ruta rápida (Pod, Node, Lease) en formato Protobuf nativo y una réplica mediante Raft, Karavel permite que los kubelets interactúen directamente sin la sobrecarga del API server, manteniendo al mismo tiempo la compatibilidad con el ecosistema y manifiestos de Kubernetes.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50818064,
-    "url": "https://github.com/google/anneal",
-    "score": 740,
-    "time": 1796787024,
-    "titulo_es": "Verificación formal de programas Rust en Lean 4",
-    "resumen": "El artículo describe Anneal, un verificador formal para programas Rust diseñado para extender la garantía de corrección del código Rust seguro, más allá de la seguridad de memoria y hacia el código inseguro y otras propiedades de corrección definidas por el desarrollador. Anneal requiere el programa Rust, una especificación de su comportamiento deseado y una prueba de conformidad. El sistema valida estos componentes y genera un informe sobre la corrección probada, asumida y fallida. Se enfatiza la arquitectura de Anneal que minimiza la base de confianza (TCB) al separar la generación de pruebas de su verificación, utilizando Lean 4 como asistente de pruebas con un pequeño kernel de verificación. La seguridad se refuerza mediante la fundamentación de su modelo MIR de Rust en autoridades semánticas establecidas y la verificación continua de la \"significatividad\" de sus modelos. Se menciona que Anneal está en fase alfa, siendo útil para detectar errores más que como un oráculo de corrección completo, y se proveen comandos de ejemplo para interactuar con la herramienta.",
-    "categoria": "Ciberseguridad"
-  },
-  {
-    "id": 50825328,
-    "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-    "score": 200,
-    "time": 1796835981,
-    "titulo_es": "Anthropic Refuerza las Salvaguardas de IA Claude Contra el Abuso en Ciberseguridad",
-    "resumen": "Anthropic, un gigante de la IA, ha implementado nuevas medidas de seguridad para sus modelos Claude (incluyendo Claude Fable 5.2, Claude Opus 5.5 y Claude Mythos 5.2) con el fin de prevenir su uso indebido en el desarrollo de ataques contra sistemas de seguridad digital críticos. Esta acción responde a las crecientes preocupaciones de empresas como Anthropic y OpenAI sobre el potencial de la IA para explotar vulnerabilidades, particularmente en el campo de las matemáticas y la criptografía, que están evolucionando rápidamente.  Sam McCandlish, arquitecto jefe de Anthropic, enfatiza la necesidad de que las salvaguardas de IA evolucionen al mismo ritmo que sus capacidades, buscando dificultar el mal uso mientras se empodera a los defensores.  El anuncio ha sido bien recibido por el gobierno del Reino Unido, que insta a otras empresas de IA a tomar medidas similares.  La advertencia de la NSA sobre los hallazgos de las empresas de IA y las declaraciones de figuras como Brad Smith (Microsoft) sobre los riesgos existenciales de la IA subrayan la urgencia de la colaboración entre la industria y el gobierno para establecer estándares internacionales y mitigar amenazas potenciales, como ciberataques a infraestructuras críticas.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50818230,
-    "url": "https://essenceia.github.io/projects/expresso/",
-    "score": 225,
-    "time": 1796788794,
-    "titulo_es": "Tapeout de un switch Ethernet de 100Mbps de código abierto y diseño completo de chip en 4 días",
-    "resumen": "El artículo detalla el desafiante proceso de diseñar y lanzar un chip de switch Ethernet de 100Mbps totalmente de código abierto en tan solo cuatro días, utilizando los servicios de wafer.space. Se enfatiza la importancia del tamaño del chip (área) en el coste de fabricación y el rendimiento (yield), especialmente debido a la probabilidad de defectos de fabricación que aumenta con el área. El autor compara esta experiencia con esfuerzos de diseño anteriores, destacando la presión y complejidad del diseño de un ASIC completo en un plazo extremadamente corto. Se menciona una versión preliminar de tres puertos del switch que ha sido probada con éxito.",
-    "categoria": "Hardware"
-  },
-  {
-    "id": 50818663,
-    "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-    "score": 474,
-    "time": 1796792886,
-    "titulo_es": "Kodak regresa a la fabricación de microfilm como estrategia de preservación híbrida",
-    "resumen": "Eastman Kodak Company anuncia su regreso a la fabricación de microfilm para satisfacer la creciente demanda de estrategias de almacenamiento híbrido que combinan medios analógicos y digitales para la preservación de archivos críticos.  La nueva línea de productos de microfilm, que incluye películas para negativos de cámara, duplicación y archivo de documentos, estará disponible a nivel mundial a partir de 2027 a través de Genus, el distribuidor exclusivo de Kodak. Esta iniciativa se alinea con la estrategia a largo plazo de Kodak de expandir negocios industriales con altas barreras de entrada, aprovechando su experiencia centenaria en la fabricación de películas. El microfilm se presenta como una solución complementaria a los sistemas digitales, ofreciendo durabilidad (hasta 500 años bajo condiciones de archivo), inmutabilidad y resistencia a la obsolescencia tecnológica, sin requerir actualizaciones de software ni hardware.  Este regreso responde a la necesidad de preservar a largo plazo registros críticos frente a amenazas como ciberataques y pérdida de datos, especialmente ante la reciente salida del mercado del último gran proveedor de microfilm.",
-    "categoria": "Hardware"
-  },
-  {
-    "id": 50810966,
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-    "score": 1284,
-    "time": 1796749435,
-    "titulo_es": "Presentación de Nano Banana 3: el modelo de imagen más avanzado de Google",
-    "resumen": "Nano Banana 3 es un nuevo y avanzado modelo de imagen desarrollado por Google DeepMind, diseñado para ofrecer un control preciso y granular sobre la edición de imágenes. Permite a los usuarios aislar objetos individuales dentro de una escena, separarlos en capas editables (incluyendo fondo, objetos y texto) y realizar modificaciones detalladas sin afectar el resto de la composición. Sus capacidades incluyen la edición de elementos específicos, la manipulación de colores con códigos hexadecimales, el cambio de texto y fuentes, y la creación de fondos transparentes para generar stickers, iconos y logos. El modelo mantiene la consistencia de personajes, iluminación y diseño a lo largo de múltiples interacciones de edición. Nano Banana 3 se está integrando en diversas plataformas y herramientas, como la aplicación Gemini, Google AI Studio, Gemini API, Gemini para negocios, Google Flow, Adobe, Figma, Figma Weave, Comfy y Unreal Engine, buscando potenciar flujos de trabajo creativos en campos como arquitectura, moda, diseño de videojuegos y tipografía, amplificando la capacidad creativa humana.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50819142,
-    "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-    "score": 160,
-    "time": 1796797727,
-    "titulo_es": "Historia de los Logaritmos en el Coprocesador Matemático Intel 8087: De Briggs a la Ingeniería Inversa",
-    "resumen": "Este artículo explora en profundidad el microcódigo del coprocesador matemático Intel 8087, centrándose en la implementación de sus complejas instrucciones de logaritmo. Se detalla cómo el 8087 utilizaba un algoritmo híbrido, combinando la técnica CORDIC con aproximaciones de polinomios racionales para lograr alta precisión y velocidad. El texto rastrea el origen de este algoritmo hasta las tablas de logaritmos de Henry Briggs, calculadas manualmente en el siglo XVII utilizando el método de la radix. Además, se discute la ingeniería inversa realizada sobre el chip 8087 para examinar su microcódigo y datapath, identificando componentes clave como ROMs de microcódigo y constantes, la unidad de desplazamiento (shifter) y la unidad de suma (adder), así como los registros de pila y temporales. El artículo también aborda la historia de las tablas de logaritmos, incluyendo su cálculo por 'computadoras humanas' durante la Gran Depresión, y desmiente una afirmación sobre la invención del algoritmo por Richard Feynman en el Proyecto Manhattan.",
-    "categoria": "Hardware"
-  },
-  {
-    "id": 50825765,
-    "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
-    "score": 492,
-    "time": 1796837944,
-    "titulo_es": "La evolución de Solitario en Windows: de juego incluido a modelo de suscripción con anuncios",
-    "resumen": "El artículo detalla la transición de Microsoft Solitaire, un juego clásico preinstalado en Windows, a un modelo freemium. Originalmente un juego gratuito y sin publicidad, la colección de Solitaire ahora incluye anuncios en su versión gratuita, ofreciendo una suscripción premium opcional para eliminarlos. Esta suscripción, con precios mensuales y anuales, también promete beneficios adicionales como puntos de desafío diario duplicados y elementos estéticos exclusivos. Sin embargo, se menciona la posibilidad de que los anuncios sigan apareciendo incluso después de pagar por la versión premium, aunque esto no fue verificado por el autor. El modelo de negocio ha evolucionado desde las primeras versiones de Windows, donde Solitaire era una característica integrada, hasta la actualidad, donde se comercializa a través de la Microsoft Store con opciones de suscripción que afectan solo a la plataforma Windows. A pesar de la persistencia del juego y su gran base de usuarios, la implementación de publicidad y suscripciones refleja una tendencia más amplia en la monetización de software.",
-    "categoria": "Hardware"
-  },
-  {
-    "id": 50788503,
-    "url": "https://www.johndcook.com/blog/2026/12/06/ed448/",
-    "score": 140,
-    "time": 1796595911,
-    "titulo_es": "La curva \"Goldilocks\" Ed448 y la evolución de la criptografía de curva elíptica",
-    "resumen": "El artículo discute la evolución de la seguridad en criptografía de curva elíptica (ECC). Tradicionalmente, se creía que las curvas ECC sobre campos de 2^n elementos ofrecían n/2 bits de seguridad. Sin embargo, rumores recientes sugieren que la seguridad podría ser de solo n/3 bits. Esto ha llevado a una revisión de las curvas comúnmente usadas, como las de 256 bits (Curve25519, secp256k1), que podrían ofrecer solo alrededor de 85 bits de seguridad, un nivel potencialmente alcanzable con gran esfuerzo. La NSA recomienda migrar a la curva de 384 bits P-384, diseñada por ellos. A pesar de que algunos investigadores han intentado entender su diseño, persisten preocupaciones sobre posibles puertas traseras o debilidades desconocidas, así como dificultades en su implementación segura. Como alternativa, se propone la curva Ed448, aprobada por NIST (SP 800-186, FIPS 186-5). Ed448 utiliza claves de 448 bits y, a pesar de su tamaño mayor, ofrece un rendimiento superior a P-384 gracias a su implementación en curvas de Edwards y se considera una \"Curva Segura\". El nombre \"Goldilocks\" proviene de su primo p = 2^448 - 2^224 - 1, cuya forma está relacionada con el número áureo (phi). El autor, John D. Cook, destaca que los errores de implementación son un riesgo de seguridad mucho mayor que las debilidades matemáticas inherentes, citando el ejemplo de RSA.",
-    "categoria": "Ciberseguridad"
-  },
-  {
-    "id": 50825719,
-    "url": "https://tangled.org/kaeden.codes/airband",
-    "score": 14,
-    "time": 1796837765,
-    "titulo_es": "Airband: Mejora la calidad de audio y latencia del micrófono de tus AirPods en macOS",
-    "resumen": "Airband es una aplicación para macOS diseñada para mantener tus AirPods en modo estéreo de alta calidad (48 kHz High Stereo) incluso cuando el micrófono está activo. Normalmente, macOS reduce la calidad del audio a un modo de llamada mono cuando se accede al micrófono de los AirPods, lo que introduce latencia y degrada la experiencia de audio. Airband soluciona esto manteniendo el perfil Bluetooth del micrófono activo de forma casi instantánea (menos de 100 ms de retardo con 'Instant Mic' habilitado), evitando la reducción a modo de llamada y la pérdida de calidad. La aplicación ofrece varios modos, incluyendo la opción de volver automáticamente a audio normal para ahorrar batería cuando no se usa el micrófono o el Mac está inactivo/dormido. Está firmada y notarizada, opera dentro del sandbox de macOS sin permisos de red ni de grabación de audio, y las actualizaciones son opcionales y firmadas. Se inspira en una solución similar para Linux (Superwhisper Pods).",
-    "categoria": "Hardware"
-  },
-  {
-    "id": 50814250,
-    "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-    "score": 262,
-    "time": 1796762377,
-    "titulo_es": "Lanzamiento de Cloudflare CLI 1.0 y Actualizaciones de la Plataforma",
-    "resumen": "Cloudflare ha lanzado la versión 1.0 de su interfaz de línea de comandos (CLI), denominada 'cf'. Esta nueva versión se convierte en la herramienta predeterminada recomendada para todos los proyectos de Cloudflare, tanto nuevos como existentes, y permite acceder a la totalidad de la plataforma de Cloudflare a través de una interfaz unificada con más de 2,900 comandos generados directamente del esquema de la API de Cloudflare. La CLI produce salida JSON estructurada en stdout para los comandos de la API, mientras que los metadatos de progreso y paginación se envían a stderr, garantizando un comportamiento consistente en interacciones interactivas, pipelines de shell y agentes de codificación. Soporta la opción `--dry-run` para previsualizar las peticiones antes de ejecutarlas. Un cambio significativo es la migración de la configuración de `wrangler.jsonc` o `wrangler.toml` a `cloudflare.config.ts`, facilitada por el comando `cf migrate`. Este comando automatiza la conversión del archivo de configuración de Wrangler, preservando la configuración del Worker, y proporciona una guía para los pasos manuales restantes. Adicionalmente, se han actualizado la documentación de la API de Cloudflare, integrando la referencia de comandos `cf` correspondientes a cada endpoint. Para actualizar a `cf 1.0`, se recomienda `cf self-update` para quienes ya tengan una release candidate. Los requisitos para esta versión incluyen versiones LTS recientes de Node.js, `@cloudflare/vite-plugin` 2.0+ para proyectos Vite, y Wrangler 4.163.0+ para proyectos que usan Wrangler. Los usuarios pueden reportar errores o compartir feedback mediante `cf feedback send` o abriendo un issue en el repositorio de `cf`.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50818260,
-    "url": "https://daemonless.io/",
+    "id": 50823234,
+    "url": "https://thanosapollo.org/posts/romacs-intro/",
     "score": 114,
-    "time": 1796789102,
-    "titulo_es": "Plataforma de Contenedores Nativa para FreeBSD con OCI",
-    "resumen": "El artículo describe Daemonless, una plataforma de contenedores nativa de FreeBSD que permite ejecutar servicios y aplicaciones modernos utilizando herramientas OCI estándar como Podman y AppJail. Aprovecha la seguridad y el aislamiento de FreeBSD Jails sin la sobrecarga de máquinas virtuales Linux. Soporta imágenes OCI, flujos de trabajo estándar de contenedores, y ofrece características como aislamiento seguro, gestión de red avanzada (pf, cni-epair), integración con ZFS para almacenamiento, y pipelines CI/CD para actualizaciones automatizadas. Se recomienda el uso de `fjord` como gestor \"turnkey\" para simplificar la configuración y administración, aunque también se puede usar Podman o AppJail manualmente. La plataforma se enfoca en la seguridad, un diseño minimalista y la transparencia, con todo el código fuente abierto y construido sobre bases sólidas de FreeBSD.",
+    "time": 1796827734,
+    "titulo_es": "Romacs: Una máquina Emacs Lisp construida en Rust",
+    "resumen": "El autor presenta Romacs, una reimplementación arquitectónica del entorno GNU Emacs escrita en Rust para superar sus limitaciones de rendimiento y su modelo de ejecución monohilo. Romacs conserva Elisp para la interacción y comandos de usuario, pero traslada a Rust las operaciones críticas de estado de búfer (snapshots en tiempo O(1)), análisis sintáctico con árboles B y renderizado acelerado por GPU vía wgpu. Para evitar bloqueos de la interfaz, desacopla tareas pesadas en máquinas virtuales aisladas inspiradas en los modelos de Erlang y Racket. Asimismo, integra soporte nativo para CEF con aceleración DMA-BUF, terminal, lector de PDFs, cliente de correo optimizado, FFI directo y orquestación multiagente sin capas intermedias de serialización lenta.",
     "categoria": "Desarrollo de Software"
   },
   {
-    "id": 50809071,
-    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-    "score": 1077,
-    "time": 1796741333,
-    "titulo_es": "Claude y el Arte de la Programación Informática: La Perspectiva de Donald Knuth",
-    "resumen": "El artículo narra la reciente conferencia de Donald Knuth, \"Claude y El Arte de la Programación Informática\", donde reflexiona sobre su relación evolutiva con la Inteligencia Artificial (IA), particularmente con los Modelos de Lenguaje Grandes (LLMs). Inicialmente escéptico, Knuth comparte anécdotas de su interacción con LLMs, incluyendo una crítica a Stephen Wolfram por usar un programa generado por IA. Sin embargo, la conferencia toma un giro significativo al revelar cómo los LLMs han comenzado a encontrar errores en sus venerados \"The Art of Computer Programming\". Knuth, conocido por su programa de recompensas por errores (2.56 dólares por cada uno), ha visto un aumento masivo en los reportes de errores, obligándolo a suspender temporalmente el pago para poder enfocarse en corregirlos. El autor interpreta la reacción de Knuth como una mezcla de humor seco, reflexión sobre su legado y un atisbo de \"chagrin\" (pesar) al enfrentar la propia falibilidad y la inminente necesidad de actualizar su obra maestra ante los avances tecnológicos y la creciente detección de errores.",
+    "id": 50844197,
+    "url": "https://jetgirl.art/bring-back-netbooks-please/",
+    "score": 186,
+    "time": 1796935723,
+    "titulo_es": "Por qué deberían regresar los netbooks",
+    "resumen": "El autor analiza la falta de dispositivos ultraportátiles compactos enfocados en la productividad y escritura ligera con teclados físicos de calidad. Rememora la era de los netbooks como el Asus Eee PC frente a las limitaciones ergonómicas de iPads y smartphones actuales, evaluando la posibilidad de diseñar y construir un dispositivo portátil o cyberdeck propio utilizando una Raspberry Pi, chasis impreso en 3D y Linux para ejecutar herramientas locales como Obsidian.",
+    "categoria": "Hardware"
+  },
+  {
+    "id": 50841026,
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "score": 417,
+    "time": 1796923054,
+    "titulo_es": "Gemini Transcribe Live 1 y Gemini Transcribe 1 ofrecen reconocimiento de voz de mayor precisión para agentes de voz en tiempo real, audio de larga duración y productos cotidianos de Google",
+    "resumen": "Google ha presentado Gemini Transcribe Live 1 y Gemini Transcribe 1, dos nuevos modelos de voz a texto diseñados para streaming en tiempo real y transcripción por lotes de audios de hasta 8 horas. Con soporte para hasta 93 idiomas y mejoras sustanciales en la tasa de error de palabras (WER), destacan por su resistencia al ruido de fondo en llamadas telefónicas comprimidas (8kHz), detección automática de idioma y la posibilidad de añadir hasta 1.000 términos personalizados para capturar vocabulario especializado. Ambos modelos ya están disponibles a través de Google AI Studio y la API de Gemini.",
     "categoria": "IA"
   },
   {
-    "id": 50813672,
-    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-    "score": 492,
-    "time": 1796759850,
-    "titulo_es": "Un grito de corazón cifrado: por qué restringir el uso de LLM para la investigación criptográfica es perjudicial",
-    "resumen": "El artículo argumenta que las crecientes restricciones sobre el uso de Modelos de Lenguaje Grandes (LLM) para la investigación criptográfica, impulsadas por descubrimientos recientes de IA que afectan a sistemas de cifrado desplegados, son perjudiciales. A pesar de las preocupaciones legítimas de seguridad, el autor sostiene que estas restricciones, que incluyen la limitación del acceso a modelos avanzados y la posible reservación de ciertas capacidades para agencias gubernamentales, podrían estrangular la investigación criptográfica independiente y académica. Se describe una línea de tiempo de eventos que involucran al gobierno de EE. UU. (NSA, Casa Blanca, CISA), laboratorios de IA (OpenAI, Anthropic) y empresas de tecnología, quienes discuten la necesidad de migrar a criptografía post-cuántica y restringir la investigación en IA aplicada a la criptografía. El autor propone enfoques alternativos a las restricciones para permitir el progreso científico sin comprometer la seguridad.",
+    "id": 50846306,
+    "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+    "score": 53,
+    "time": 1796945555,
+    "titulo_es": "Filtración de claves privadas de HDCP 2.x en firmware de monitores y descifrado de vídeo HDMI",
+    "resumen": "A través de un análisis asistido por IA en actualizaciones públicas de firmware de monitores, se descubrieron certificados y claves privadas HDCP 2.x expuestas en 303 modelos de 31 marcas comerciales. Tras verificar que estos monitores empleaban las identidades filtradas en el protocolo de enlace y recuperar el secreto criptográfico LC128 explotando el entorno TEE de un dispositivo móvil, el investigador construyó un receptor en una placa FPGA AMD/Xilinx ZCU104 para descifrar exitosamente el flujo de vídeo protegido transmitido por HDMI.",
     "categoria": "Ciberseguridad"
   },
   {
-    "id": 50745221,
-    "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
-    "score": 210,
-    "time": 1796304069,
-    "titulo_es": "El problema C1B: Logrando mil millones de conexiones TCP en hardware de bajo costo",
-    "resumen": "El artículo aborda el problema de manejar un número masivo de conexiones TCP concurrentes (C1B), inspirándose en el desafío C10k y sus sucesores. El autor critica la ineficiencia del polling y aboga por modelos basados en push/interrupt. Se discute la evolución de la capacidad de servidores para manejar millones de conexiones, desde soluciones basadas en sockets no bloqueantes y APIs de eventos (epoll, kqueue) hasta arquitecturas que mueven la pila de red fuera del kernel. Se realiza un análisis de los requisitos de memoria para manejar mil millones de conexiones TCP utilizando el kernel Linux, estimando un costo de 4 KB por conexión en reposo, lo que asciende a 4 TB de RAM. El autor propone que para alcanzar la escala de mil millones de conexiones, es necesario evitar el kernel y reimplementar la pila TCP/IP de manera personalizada, lo cual es presentado como el principal desafío técnico.",
+    "id": 50846892,
+    "url": "https://github.com/BaaRai/ARTEX",
+    "score": 22,
+    "time": 1796949096,
+    "titulo_es": "ARTEX: Sistema autónomo de pruebas de penetración impulsado por IA",
+    "resumen": "ARTEX es una plataforma de pentesting autónoma y autoalojada basada en modelos LLM que opera mediante una arquitectura multi-agente. Un agente planificador desglosa objetivos en intenciones específicas mientras agentes trabajadores ejecutan herramientas reales de ciberseguridad, registrando hallazgos respaldados por evidencia directa como capturas de tráfico HTTP. El sistema modela el avance mediante dos grafos vinculados (conocimiento del objetivo y progreso del test), permite la rotación concurrente entre múltiples proveedores de LLM y garantiza el aislamiento de ejecución a través de contenedores Docker con reglas de alcance y aprobación.",
+    "categoria": "Ciberseguridad"
+  },
+  {
+    "id": 50843876,
+    "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+    "score": 145,
+    "time": 1796934297,
+    "titulo_es": "Superando la fatiga por texto de los LLM: Visualización de arquitectura y relaciones con Atlas",
+    "resumen": "El autor analiza la fatiga cognitiva provocada por las respuestas extensas en texto plano de los LLM al explicar código. Para resolver esto, evalúa Atlas, una extensión para Claude que genera visualizaciones de arquitectura basadas en contenedores y relaciones entre componentes. Al aplicarlo sobre el repositorio Pi, demuestra cómo mapear servicios, interfaces y dependencias, además de contextualizar cambios y commits recientes dentro de la arquitectura global, facilitando la revisión de código y la comprensión estructural en entornos de desarrollo asistidos por IA.",
     "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50837516,
+    "url": "https://github.com/QwenLM/Qwen-SVG",
+    "score": 657,
+    "time": 1796907021,
+    "titulo_es": "Qwen-SVG: Representación unificada de visión, lenguaje y audio mediante código SVG",
+    "resumen": "El artículo presenta Qwen-SVG, una propuesta de inteligencia multimodal que aborda la brecha semántica entre modalidades codificando imagen, video, texto y audio dentro de un único archivo SVG estructurado e interpretable. Utiliza CodeImage para gráficos vectoriales basados en rutas, CodeVideo para animaciones mediante CSS y transformaciones, CodeLanguage para tipografía y subtítulos, y CodeAudio para sintetizar sonido a través de coeficientes coseno cuantizados procesados mediante un decodificador JavaScript en el navegador.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50843120,
+    "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+    "score": 164,
+    "time": 1796931457,
+    "titulo_es": "Grafana O11y-1 Flash se ejecuta en tu propia infraestructura, permitiendo a los equipos controlar la IA detrás de su observabilidad",
+    "resumen": "Grafana Labs ha presentado dos modelos de IA especializados: Grafana O11y-1 Flash y Grafana Gavel-1. O11y-1 Flash es un modelo de pesos abiertos (licencia Apache 2.0) basado en Qwen3.8-27B, diseñado para ejecutarse en infraestructura local y asistir en la creación de dashboards, generación de consultas e investigación de incidentes a partir de telemetría sin depender de APIs de terceros. Por otro lado, Grafana Gavel-1 es una familia de modelos evaluadores destinados a auditar y juzgar si los agentes de IA ejecutaron correctamente las instrucciones de los usuarios.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50843623,
+    "url": "https://wiki.tcl-lang.org/page/MyTcl+2",
+    "score": 88,
+    "time": 1796933195,
+    "titulo_es": "MyTcl: Un IDE de Tcl/Tk para Windows y Linux",
+    "resumen": "MyTcl versión 2 es un entorno de desarrollo integrado (IDE) escrito en Tcl para Windows y Linux, diseñado como banco de pruebas del conjunto de paquetes de interfaz gráfica tkribbon. El IDE incluye un editor basado en Scintilla, depurador, soporte para Tcl/Tk 9 y versiones previas (8.5/8.6), diseñador de formularios para Tk/ttk compatible con sistemas de objetos como Snit, y empaquetador de ejecutables autónomos. Tras un periodo de prueba de 30 días, las funciones avanzadas requieren una licencia comercial gestionada a través de su comunidad de soporte.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50843159,
+    "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+    "score": 88,
+    "time": 1796931570,
+    "titulo_es": "ZAYA1.5-8B-Diffusion: Modelo de lenguaje de difusión auto-especulativo para tareas de agentes",
+    "resumen": "Presentación de ZAYA1.5-8B-Diffusion, un modelo de lenguaje de 8.8B de parámetros totales y 1.3B activos que implementa decodificación auto-especulativa mediante difusión enmascarada. Utiliza un único conjunto de pesos para generar borradores de bloques de tokens y verificarlos de forma autorregresiva en un único paso hacia adelante (forward pass), alcanzando velocidades hasta 2.1 veces mayores sin alterar la distribución de salida. Diseñado para cargas de trabajo basadas en agentes y flujos de trabajo masivos, logra un 61.1% en SWE-bench Verified y un rendimiento superior a 25,000 tokens por segundo en hardware NVIDIA B200 bajo 128 peticiones concurrentes. El modelo cuenta con licencia Apache 2.0 e integración directa con vLLM.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50836021,
+    "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+    "score": 1102,
+    "time": 1796897433,
+    "titulo_es": "Cloudflare suspenderá su resolver DNS público 1.1.1.1 en Bélgica debido a una orden judicial",
+    "resumen": "A partir del 2 de enero de 2027, Cloudflare dejará de ofrecer su servicio de resolución DNS público 1.1.1.1 en Bélgica tras una orden del Tribunal de Comercio francófono de Bruselas impuesta a petición de titulares de derechos de autor (DAZN y The 12th Player). La orden judicial exige a proveedores como Cloudflare, Google y Cisco bloquear dominios infractores bajo multas de 100.000 € diarios. Cloudflare argumenta que rediseñar su infraestructura de DNS público y privado para aplicar bloqueos a nivel de red resulta inviable técnicamente, ineficaz contra la piratería y perjudicial para la resiliencia y seguridad de Internet, por lo que opta por el geobloqueo del resolver en territorio belga mientras apela la decisión.",
+    "categoria": "Ciberseguridad"
+  },
+  {
+    "id": 50843169,
+    "url": "https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/",
+    "score": 78,
+    "time": 1796931609,
+    "titulo_es": "La nueva cara del estudio: Rediseñando la presencia web de un artista",
+    "resumen": "El artículo detalla la reconstrucción de un sitio web de un artista, contrastándolo con la naturaleza efímera y algorítmica de las redes sociales. El autor enfatiza la importancia de un sitio web propio como un 'hogar digital' para presentar la obra completa con detalles precisos (dimensiones, medio, certificado de autenticidad) y permitir una apreciación más fiel. La nueva versión aborda limitaciones de la anterior, como la representación de tamaños de obra inconsistentes y la falta de interacción con el espectador. Introduce características innovadoras como la visualización de obras en tamaño relativo, la comparación con objetos cotidianos para escala y una vista 'cara a cara' para apreciar el tamaño real mediante calibración con una tarjeta bancaria. El sitio también prioriza la privacidad al no utilizar cookies ni rastreadores. Se reflexiona sobre las limitaciones de las fotografías para capturar la esencia y la técnica de las obras de arte físico, y cómo el sitio web actúa como un 'intermediario' para fomentar el deseo de ver la obra original en persona. La reconstrucción se describe como un proceso intencional, en contraste con la urgencia de la versión anterior, destacando la evolución de las herramientas digitales para la presentación artística.",
+    "categoria": "Frontend"
+  },
+  {
+    "id": 50838361,
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "score": 275,
+    "time": 1796911456,
+    "titulo_es": "AlphaFold Kinome predice cómo las quinasas activan y desactivan proteínas para coordinar decisiones celulares",
+    "resumen": "El artículo presenta AlphaFold Kinome, un nuevo modelo basado en AlphaFold 3 que predice las interacciones entre quinasas (enzimas de señalización celular) y sus proteínas diana. Estas interacciones son cruciales para entender cómo las células responden a estímulos internos y externos y cómo las disfunciones en estas vías de señalización contribuyen a enfermedades como el cáncer. A diferencia de los métodos experimentales actuales, que son lentos y costosos, y de los modelos previos que se centraban en predicciones estructurales estáticas o en fragmentos cortos de proteínas, AlphaFold Kinome modela la quinasa, la proteína diana completa y cofactores químicos esenciales conjuntamente en 3D. Esto permite capturar interacciones físicas más complejas y predecir qué quinasa regula un sitio específico de fosforilación en una proteína, junto con una puntuación de confianza. El modelo ha sido evaluado en sitios humanos y supera a las técnicas de cribado de péptidos y a modelos basados en secuencias, reduciendo significativamente la lista de quinasas candidatas que los biólogos necesitan investigar. Se han liberado más de 150 millones de predicciones de señalización de quinasas en la AlphaFold Database para seis especies.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50822150,
+    "url": "https://www.growmesh.io/posts/balloon-camera-focus",
+    "score": 17,
+    "time": 1796821800,
+    "titulo_es": "Diseño de un Colimador Casero para Cámaras de Globo de Gran Altitud",
+    "resumen": "El artículo describe el diseño y construcción de un dispositivo casero para enfocar cámaras utilizadas en globos de gran altitud (30 km). Dado que el autofocus es inviable por restricciones de peso, espacio y energía, se busca simular una imagen en el infinito, lo que se traduce en la necesidad de generar rayos de luz paralelos. El dispositivo se basa en el principio de un autoclimador, utilizando un tablero digital, un blanco óptico, un divisor de haz, un doublet acromático y un espejo. El proceso de ajuste implica enfocar la cámara en la imagen directa del blanco y luego, al reintroducir el espejo inclinado, ajustar el doublet hasta que una segunda imagen reflejada en el blanco se vuelva nítida. Este punto de nitidez indica que los rayos de luz entre el doublet y el espejo son paralelos, logrando así la colimación deseada para simular una distancia infinita y obtener imágenes enfocadas de la superficie terrestre.",
+    "categoria": "Hardware"
+  },
+  {
+    "id": 50837118,
+    "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+    "score": 2910,
+    "time": 1796904695,
+    "titulo_es": "Problemas con las donaciones únicas en GitHub Sponsors afectan a OpenFreeMap",
+    "resumen": "El artículo detalla un grave problema descubierto en GitHub Sponsors relacionado con las donaciones únicas. El proyecto OpenFreeMap, que ha alcanzado 219 millones de visitantes mensuales sirviendo 2 PB de datos, dependía de GitHub Sponsors para su financiación. A pesar de que las donaciones mensuales funcionan correctamente, se descubrió que las donaciones únicas no se estaban acreditando adecuadamente. Específicamente, GitHub Sponsors estaba aplicando una tarifa del 6% a las donaciones únicas para organizaciones, pero en lugar de deducir el 6% del monto total y pagar el resto, intercambió los montos: cobró al donante el monto completo, le pagó al proyecto solo el 6% del monto original, y el 94% restante fue registrado como \"tarifa de GitHub\". Para donaciones personales únicas, la situación fue aún peor, ya que el proyecto recibió $0 mientras que las tarifas cobradas a los donantes ascendieron a $200. Esto resultó en que GitHub retuviera aproximadamente $5,400 de donaciones únicas destinadas a OpenFreeMap, calificándolo como un manejo erróneo de fondos y sugiriendo que otros proyectos de código abierto podrían estar afectados de manera similar. El autor especula sobre el origen del error, sugiriendo que podría ser un fallo en el sistema o incluso una recomendación de autocompletado de IA como GitHub Copilot.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50842243,
+    "url": "https://developer.chrome.com/blog/css-wrapped-2026",
+    "score": 71,
+    "time": 1796928158,
+    "titulo_es": "CSS Envuelto 2026: Las últimas novedades de CSS, HTML y UI",
+    "resumen": "El artículo 'CSS Wrapped 2026' resume 33 características nuevas y mejoradas en CSS, HTML y UI que se implementaron en Chrome durante 2026. Estas mejoras están diseñadas para crear experiencias web más ricas, rápidas y accesibles, abarcando desde componentes y animaciones CSS hasta nuevas formas de streaming y renderizado de HTML. Las características se agrupan en 5 categorías, y se proporciona un enlace a una experiencia interactiva completa con snippets de código, demos y artículos detallados. El contenido está licenciado bajo Creative Commons Attribution 4.0 y el código bajo Apache 2.0.",
+    "categoria": "Frontend"
+  },
+  {
+    "id": 50847154,
+    "url": "https://eskibars.github.io/eskibars/HN-50694644/",
+    "score": 7,
+    "time": 1796950830,
+    "titulo_es": "Una Mala Experiencia con las Peticiones No Solicitadas Después de un Post de Show HN",
+    "resumen": "El artículo narra la experiencia del autor tras publicar un proyecto llamado ZeroQuarry en Show HN. En los once días posteriores, recibió numerosas peticiones y correos de 'pitch' de diversas organizaciones y personas, muchas de ellas sin haber probado el producto y basándose únicamente en el título de la publicación. El autor detalla cómo categoriza y mide estas interacciones, criticando la falta de investigación y el esfuerzo no remunerado que estas peticiones no solicitadas implican para los fundadores. Se mencionan casos específicos de categorización de remitentes, tiempos de contacto y exclusiones por peticiones más relevantes. La conclusión enfatiza la importancia de que los remitentes prueben el producto y se esfuercen por captar la atención del fundador de manera más personalizada y fundamentada.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50818409,
+    "url": "https://www.linusakesson.net/programming/rp2350/dreq.php",
+    "score": 30,
+    "time": 1796790554,
+    "titulo_es": "Investigación del mecanismo de solicitud de datos (DREQ) del DMA en el microcontrolador RP2350",
+    "resumen": "Este artículo técnico explora en detalle el funcionamiento del controlador DMA del microcontrolador RP2350, centrándose en su mecanismo de solicitud de datos (DREQ). Se abordan las complejidades y aparentes contradicciones encontradas en la documentación oficial del chip, especialmente en lo que respecta a la gestión de datos entre periféricos y memoria. El autor investiga cómo el DMA maneja las esperas de datos de entrada y la disponibilidad de espacio para datos de salida en periféricos como los puertos seriales. Se destaca el uso de un esquema basado en créditos para la comunicación, donde los periféricos envían señales de 'go-ahead' en lugar de señales de 'stop' debido a la naturaleza pipelined del DMA. El artículo profundiza en las implicaciones de este diseño, como la gestión de FIFOs (colas FIFO) de periféricos y el comportamiento en casos extremos al mezclar accesos por CPU y DMA, el encadenamiento de canales DMA y la reconfiguración de FIFOs de PIO.",
+    "categoria": "Hardware"
+  },
+  {
+    "id": 50837498,
+    "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
+    "score": 174,
+    "time": 1796906931,
+    "titulo_es": "Principios Fundamentales para un Vehículo Funcional en tu Juego",
+    "resumen": "El artículo aborda los principios clave para implementar vehículos funcionales en videojuegos, enfatizando que el objetivo principal no es la simulación física exacta, sino la creación de una experiencia de juego deseada. Se discuten las diferencias entre simuladores realistas (iRacing, Assetto Corsa) y experiencias estilizadas (Mario Kart), destacando cómo la percepción del jugador se forma a través de la cultura popular y no solo de la experiencia directa. La implementación de vehículos requiere comprender tanto la experiencia deseada como la mecánica subyacente, permitiendo la manipulación de las reglas para servir a la visión del diseñador. Se mencionan componentes como el motor, la caja de cambios y el modelo de neumáticos (longitudinal y lateral) como elementos a considerar en la simulación, incluso cuando se prioriza la sensación sobre la precisión. El autor comparte su experiencia inicial con un modelo Newtoniano simple para un vehículo, que resultó insuficiente para transmitir una sensación auténtica.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50836606,
+    "url": "https://maccus.fr/en/theta-danish-social-network/",
+    "score": 875,
+    "time": 1796901294,
+    "titulo_es": "Theta: La Red Social Danesa que Supera las Expectativas de Usuarios",
+    "resumen": "Theta, una red social danesa de código abierto y sin fines de lucro, ha experimentado un crecimiento explosivo desde su lanzamiento beta el 7 de diciembre de 2026. En solo dos días, superó su objetivo de 50,000 usuarios para 2028, alcanzando 86,000 según Ritzau y 98,000 según AFP. Fundada por la cooperativa Os & Data y financiada por ocho fundaciones danesas, Theta se presenta como una alternativa a Facebook, centrada en grupos, eventos y mensajes privados. La plataforma implementa un proceso de verificación de identidad utilizando MitID o videollamada para mitigar bots y fraude, sin almacenar datos personales sensibles del usuario. Theta opera con un presupuesto inicial de 25 millones de coronas danesas, planea almacenar datos en Dinamarca y mantiene el código abierto para permitir su replicación en otros países. A diferencia de las plataformas comerciales, Theta no tiene publicidad y no cosecha datos de usuarios para publicidad dirigida, aunque contempla la posibilidad de anuncios éticos en el futuro, decididos en conjunto con sus usuarios y propietarios. El proyecto busca ser una alternativa democráticamente poseída y sin ánimo de lucro a las redes sociales globales, contando con el apoyo de universidades, ONGs y medios de comunicación daneses.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50837317,
+    "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+    "score": 196,
+    "time": 1796905936,
+    "titulo_es": "Vulnerabilidades críticas en orjson permiten ejecución de código y manipulación de datos",
+    "resumen": "El artículo detalla graves vulnerabilidades de seguridad descubiertas de forma independiente por Trail of Bits y OpenAI en la librería Python orjson. Estas fallas, presentes incluso en la versión más reciente (3.13.0) y versiones anteriores como 3.13.x, 3.12.x, 3.11.x y 3.10.6, permiten la ejecución arbitraria de código al serializar datos no confiables y la alteración de datos durante el parseo de JSON no confiable. Una vulnerabilidad específica de caché de deserialización, causada por una función hash débil, puede ser explotada para falsificar o reescribir payloads JSON, llevando a escenarios como la suplantación de tokens JWT de administrador. El problema es severo dado que orjson tiene una alta tasa de adopción (aproximadamente 3,000 dependencias directas y 17,000 indirectas, con 8 millones de descargas diarias). A pesar de los intentos repetidos de contacto por parte de múltiples organizaciones (Trail of Bits, OpenAI, CERT, Python Software Foundation), el mantenedor de orjson no ha respondido ni solucionado las vulnerabilidades, habiendo incluso lanzado nuevas versiones sin abordar los problemas. Se recomienda migrar a la librería `json` estándar de Python o a `pydantic_core`, considerando sus diferencias en rendimiento y API. Como solución temporal, se propone `meteorjson`, un fork mantenido por Trail of Bits que corrige estas vulnerabilidades y estará soportado hasta mayo de 2027.",
+    "categoria": "Ciberseguridad"
+  },
+  {
+    "id": 50792353,
+    "url": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
+    "score": 59,
+    "time": 1796629340,
+    "titulo_es": "A medida que las interconexiones se reducen por debajo del umbral de 10 nm, la física se vuelve extraña",
+    "resumen": "El artículo aborda el problema de la resistencia eléctrica creciente en las interconexiones de microchips a medida que se reducen a tamaños de 10 nanómetros o menos. Las interconexiones de cobre tradicionales sufren de dispersión en los límites, lo que aumenta la resistencia y limita el rendimiento. Se destaca el potencial de los conductores topológicos, como el fosfuro de niobio (NbP), que exhiben una conductividad mejorada a medida que se miniaturizan. La investigación de la Universidad de Stanford demuestra la fabricación de nanocables de NbP compatibles con procesos semiconductores, mostrando una resistividad decreciente a medida que se reduce su tamaño, incluso hasta los 6 nm. Estos materiales ofrecen una solución prometedora para superar las limitaciones físicas de las interconexiones convencionales y permitir el avance continuo en la miniaturización de chips.",
+    "categoria": "Hardware"
+  },
+  {
+    "id": 50797314,
+    "url": "https://github.com/nats-io/nats.net",
+    "score": 61,
+    "time": 1796661844,
+    "titulo_es": "Cliente .NET Asíncrono para NATS v3",
+    "resumen": "NATS .NET v3 es la versión más reciente del cliente .NET para NATS, un sistema de mensajería distribuido de alto rendimiento. Esta versión introduce soporte para OpenTelemetry (trazado y métricas), compatibilidad con .NET 10 y elimina el soporte para .NET 6.0. Las arquitecturas objetivo incluyen netstandard2.0, netstandard2.1, net8.0 y net10.0. La librería proporciona funcionalidades para publicación/suscripción (pub/sub), solicitud/respuesta (request/reply) a través de Core NATS. Además, soporta JetStream para mensajería con streaming y persistencia, Key-Value Store, Object Store y NATS Services. La arquitectura del cliente se divide en dos capas: el cliente central (NATS.Net) y Orbit, que ofrece utilidades de nivel superior y abstracciones más opinionadas. El cliente es compatible con .NET Framework 4.6.2+ y Unity 2018.1+. Se fomenta la contribución a través de reportes de bugs y solicitudes de características en GitHub, y se promueve la participación en la comunidad.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50847058,
+    "url": "https://godotengine.org/releases/4.8/",
+    "score": 12,
+    "time": 1796950244,
+    "titulo_es": "Godot 4.8: Nuevas características y mejoras para el desarrollo de videojuegos",
+    "resumen": "La versión 4.8 de Godot introduce mejoras significativas para desarrolladores de videojuegos. Destaca la inclusión del nodo Trail3D para efectos visuales de estela, la simplificación de la configuración de dependencias Android mediante el Android SDK Manager, y la exposición de la funcionalidad de búsqueda difusa (fuzzy search) para su uso programático. Adicionalmente, se ha unificado el sistema de docks del editor, permitiendo una mayor personalización y flexibilidad al convertir pantallas principales en docks flotantes o cerrables. Estas mejoras buscan enriquecer las necesidades de los desarrolladores y hacer el motor más estable y accesible, facilitando la creación de proyectos.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50842741,
+    "url": "https://steelmanlabs.com/blog/dexter-1-08b",
+    "score": 42,
+    "time": 1796930041,
+    "titulo_es": "Dexter-1: Un Modelo Visual-Motor para la Interacción con Computadoras",
+    "resumen": "El artículo presenta Dexter-1, un modelo de visión-lenguaje-acción (VLA) de 0.8B parámetros basado en la arquitectura Qwen 3.5. Este modelo está diseñado para interactuar directamente con interfaces gráficas de usuario simulando acciones del ratón (movimiento, clics, arrastrar y soltar, desplazamiento) a partir de instrucciones de alto nivel. Funciona procesando secuencias de fotogramas de pantalla y estados del ratón, prediciendo la siguiente acción. Se entrena mediante clonación de comportamiento y aprendizaje contrastivo sobre miles de horas de interacciones humanas y sintéticas. Dexter-1 se concibe como un 'Sistema 1' rápido para la manipulación visual, complementando a un 'Sistema 2' (un LLM planificador) para tareas de planificación y recuperación de errores. Se lanza con pesos abiertos, código de inferencia cliente/servidor y se enfoca en la ejecución local y asíncrona, demostrando la viabilidad de operar en entornos dinámicos usando píxeles crudos sin estado privilegiado. Sus limitaciones incluyen su idoneidad para uso asíncrono y su naturaleza de vista previa, no una solución de producción.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50842707,
+    "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+    "score": 332,
+    "time": 1796929905,
+    "titulo_es": "DeepSeek Busca una Valoración de $250 Mil Millones en su IPO en Shanghái",
+    "resumen": "El artículo detalla los planes de la compañía china de IA, DeepSeek, para una Oferta Pública Inicial (IPO) en la STAR Market de Shanghái, con el objetivo de alcanzar una valoración de aproximadamente $250 mil millones. La compañía busca presentar su solicitud de cotización antes del 6 de febrero de 2027, con la expectativa de comenzar a cotizar a mediados de 2027. Esta valoración representa un aumento significativo respecto a su ronda de financiación privada de octubre de 2026, que valoró la empresa en más de $90 mil millones, y una ronda anterior en junio de 2026 de alrededor de $52 mil millones. Se especula que el crecimiento en los ingresos se impulsará por aumentos de precios y una mayor adopción institucional de sus modelos de IA, como el recientemente lanzado V4 Pro. Los planes de ajuste de precios de API y el lanzamiento de nuevas versiones del modelo V4 están en curso. La decisión de cotizar en China continental, en lugar de en mercados internacionales, y la fecha tentativa coinciden con el Año Nuevo Lunar, sugiriendo una posible revisión regulatoria acelerada. Sin embargo, el artículo advierte que la valoración y el cronograma no son definitivos y están sujetos a las condiciones del mercado.",
+    "categoria": "IA"
   }
 ]
