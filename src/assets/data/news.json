@@ -1,245 +1,290 @@
 [
   {
-    "id": 50843712,
-    "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-    "score": 400,
-    "time": 1796933586,
-    "titulo_es": "GitLab introduce silenciosamente instrucciones ocultas para agentes de IA en páginas de incidencias",
-    "resumen": "A partir de la versión 19.2+, las instancias de GitLab (incluidas las autohospedadas) renderizan de forma incondicional un bloque HTML oculto con 'display: none' en la vista de incidencias. Este bloque contiene instrucciones dirigidas a agentes de codificación basados en IA, forzándolos a utilizar la CLI 'glab' y a consultar un enlace no versionado en gitlab.com para su instalación. Esta práctica elude la configuración del administrador y los flags de GitLab Duo, abriendo un vector crítico de inyección de prompts y riesgo en la cadena de suministro, ya que los agentes ejecutan instrucciones externas no auditadas en el entorno local del desarrollador.",
-    "categoria": "Ciberseguridad"
+    "id": 50857431,
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "score": 1112,
+    "time": 1797015468,
+    "titulo_es": "Presentamos GPT-6.3 Astra",
+    "resumen": "GPT-6.3 Astra se presenta como un nuevo modelo insignia enfocado en programación avanzada, diseño visual y tareas profesionales complejas. Ofrece una mayor eficiencia en costo por tarea y velocidad en comparación con competidores como Gemini 4 Neon y Claude Fable 5.2, destacando en benchmarks como Terminal-Bench 4.1 y alcanzando un 89.6% en migración de código. Integra por primera vez percepción directa de movimiento y sonido, mejora la autonomía en depuración y resolución de problemas de software, y muestra capacidades optimizadas para el diseño frontend y flujos de trabajo en ingeniería de hardware.",
+    "categoria": "IA"
   },
   {
-    "id": 50823234,
-    "url": "https://thanosapollo.org/posts/romacs-intro/",
+    "id": 50860580,
+    "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+    "score": 104,
+    "time": 1797030641,
+    "titulo_es": "Actualización de Cosmopolitan Libc: C/C++ compilado una vez y ejecutable en cualquier plataforma",
+    "resumen": "Cosmopolitan Libc permite compilar C/C++ en un formato poliglot compatible con POSIX que corre nativamente sin máquinas virtuales en Linux, Mac, Windows, BSDs y BIOS. Esta versión introduce mejoras críticas: corrección de valores simbólicos de errno a constantes, asignación de memoria escalable para hilos con malloc/realloc mediante un wrapper de dlmalloc y cosmo_mremap, soporte para la API de hilos C11, implementación completa de fcntl para bloqueo de archivos en Windows (vital para SQLite), verdadero vfork() en Windows, soporte para open_memstream(), y optimización de TLS reescribiendo el ensamblador emitido por GCC/Clang en lugar de mutar el binario en tiempo de ejecución.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50859578,
+    "url": "https://portablemarkdown.com",
+    "score": 199,
+    "time": 1797024776,
+    "titulo_es": "El formato de archivo .pmd: Markdown autocontenido con maquetación paginada",
+    "resumen": "El formato .pmd consolida Markdown, estilos, tipografías e imágenes en un único archivo determinista que asegura saltos de línea y página idénticos en cualquier entorno. Su implementación de referencia opera en el navegador mediante WebAssembly y componentes JavaScript independientes (pmd.js, pmd-view.js y pmd.wasm), procesando los datos de forma local y segura. Cada página se renderiza gráficamente con una capa de texto superpuesta que permite selección, búsquedas, accesibilidad y navegación de enlaces.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50838363,
+    "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+    "score": 88,
+    "time": 1796911473,
+    "titulo_es": "Skiva: Una consola retro casera con mini-vinilos impresos en 3D y etiquetas NFC",
+    "resumen": "El autor describe el diseño y construcción de Skiva, una consola de emulación retro personalizada basada en una Raspberry Pi 5. La interacción se basa en componentes físicos: fichas de personaje y mini-vinilos impresos en 3D con etiquetas NFC leídas por chips PN532 a través de buses I2C para gestionar perfiles y juegos de forma tangible. El chasis y componentes mecánicos se modelaron mediante código usando la librería build123d en Python. En la parte de software, el sistema corre una aplicación personalizada escrita en Rust sobre libretro y SDL3, con soporte para control de tiempo de pantalla, guardado automático de partidas y un panel web complementario en Elixir con LiveView.",
+    "categoria": "Hardware"
+  },
+  {
+    "id": 50859662,
+    "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
     "score": 114,
-    "time": 1796827734,
-    "titulo_es": "Romacs: Una máquina Emacs Lisp construida en Rust",
-    "resumen": "El autor presenta Romacs, una reimplementación arquitectónica del entorno GNU Emacs escrita en Rust para superar sus limitaciones de rendimiento y su modelo de ejecución monohilo. Romacs conserva Elisp para la interacción y comandos de usuario, pero traslada a Rust las operaciones críticas de estado de búfer (snapshots en tiempo O(1)), análisis sintáctico con árboles B y renderizado acelerado por GPU vía wgpu. Para evitar bloqueos de la interfaz, desacopla tareas pesadas en máquinas virtuales aisladas inspiradas en los modelos de Erlang y Racket. Asimismo, integra soporte nativo para CEF con aceleración DMA-BUF, terminal, lector de PDFs, cliente de correo optimizado, FFI directo y orquestación multiagente sin capas intermedias de serialización lenta.",
+    "time": 1797025253,
+    "titulo_es": "Detección de uso no reportado de generadores de números aleatorios en publicaciones científicas",
+    "resumen": "El artículo describe una metodología de metaciencia forense para identificar datos sintéticos o manipulados en artículos científicos mediante el análisis de gráficos vectoriales extraídos de PDFs. Investigadores descubrieron que las coordenadas de puntos en figuras de varias publicaciones coinciden con una precisión de tres decimales con secuencias generadas mediante algoritmos pseudoaleatorios de NumPy, frecuentemente utilizando semillas por defecto de tutoriales como `np.random.seed(42)` y combinaciones de distribuciones normales y uniformes. A raíz de este hallazgo, se han desarrollado herramientas de código abierto para auditar a gran escala millones de publicaciones académicas en repositorios como Europe PMC.",
+    "categoria": "Ciencia y Matematica"
+  },
+  {
+    "id": 50857365,
+    "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+    "score": 285,
+    "time": 1797015220,
+    "titulo_es": "El proyecto jank pasa a llamarse oficialmente ClojureNative",
+    "resumen": "El autor anuncia la transición y cambio de nombre del proyecto de código abierto 'jank' a 'ClojureNative', respaldado por Rich Hickey tras la conferencia Clojure Conj. El proyecto, un dialecto de Clojure basado en C++ y compilación nativa, se alinea con la nomenclatura del ecosistema (como Scala Native o Kotlin Native) e introduce el identificador y condicional de lector CLJN. La migración abarcará la infraestructura del repositorio, herramientas y paquetes antes del lanzamiento de la versión beta, manteniendo soporte temporal retrocompatible con binarios y extensiones previas.",
     "categoria": "Desarrollo de Software"
   },
   {
-    "id": 50844197,
-    "url": "https://jetgirl.art/bring-back-netbooks-please/",
-    "score": 186,
-    "time": 1796935723,
-    "titulo_es": "Por qué deberían regresar los netbooks",
-    "resumen": "El autor analiza la falta de dispositivos ultraportátiles compactos enfocados en la productividad y escritura ligera con teclados físicos de calidad. Rememora la era de los netbooks como el Asus Eee PC frente a las limitaciones ergonómicas de iPads y smartphones actuales, evaluando la posibilidad de diseñar y construir un dispositivo portátil o cyberdeck propio utilizando una Raspberry Pi, chasis impreso en 3D y Linux para ejecutar herramientas locales como Obsidian.",
-    "categoria": "Hardware"
+    "id": 50861594,
+    "url": "https://lefttosolve.com/biology",
+    "score": 10,
+    "time": 1797038544,
+    "titulo_es": "Validación formal y modelos matemáticos en biomedicina mediante agentes y demostraciones en Lean",
+    "resumen": "El artículo describe una iniciativa orientada a establecer bases matemáticas y formales rigurosas para modelos biomédicos clave, tales como la evolución tumoral, propagación epidémica, resistencia a antibióticos, plegamiento de proteínas, dinámicas de glucosa y redes neuronales. A través de demostraciones verificadas por máquina con el asistente Lean y computaciones aritméticas exactas certificadas, se plantean problemas abiertos diseñados para que agentes de IA demuestren matemáticamente el comportamiento y los límites de dichos modelos teóricos.",
+    "categoria": "Ciencia y Matematica"
   },
   {
-    "id": 50841026,
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-    "score": 417,
-    "time": 1796923054,
-    "titulo_es": "Gemini Transcribe Live 1 y Gemini Transcribe 1 ofrecen reconocimiento de voz de mayor precisión para agentes de voz en tiempo real, audio de larga duración y productos cotidianos de Google",
-    "resumen": "Google ha presentado Gemini Transcribe Live 1 y Gemini Transcribe 1, dos nuevos modelos de voz a texto diseñados para streaming en tiempo real y transcripción por lotes de audios de hasta 8 horas. Con soporte para hasta 93 idiomas y mejoras sustanciales en la tasa de error de palabras (WER), destacan por su resistencia al ruido de fondo en llamadas telefónicas comprimidas (8kHz), detección automática de idioma y la posibilidad de añadir hasta 1.000 términos personalizados para capturar vocabulario especializado. Ambos modelos ya están disponibles a través de Google AI Studio y la API de Gemini.",
+    "id": 50850418,
+    "url": "https://openface.co/",
+    "score": 877,
+    "time": 1796979421,
+    "titulo_es": "OpenFace: Preservación distribuida de modelos y conjuntos de datos de IA mediante BitTorrent v2 y WebSeeds",
+    "resumen": "El proyecto presenta una infraestructura descentralizada y de código abierto (licencia MIT) para el archivado y distribución de pesos de modelos y conjuntos de datos de IA. Utiliza enjambres BitTorrent v2, HTTP WebSeeds y réplicas de endpoints de Hugging Face sin costos de almacenamiento central. Los nodos voluntarios asignan espacio en disco para respaldar automáticamente archivos de alta prioridad o en riesgo, mientras que un sistema de verificación valida las descargas con hashes SHA-256 y firmas Ed25519, ofreciendo conmutación por error entre clearnet y servicios ocultos de Tor v3.",
     "categoria": "IA"
   },
   {
-    "id": 50846306,
-    "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
-    "score": 53,
-    "time": 1796945555,
-    "titulo_es": "Filtración de claves privadas de HDCP 2.x en firmware de monitores y descifrado de vídeo HDMI",
-    "resumen": "A través de un análisis asistido por IA en actualizaciones públicas de firmware de monitores, se descubrieron certificados y claves privadas HDCP 2.x expuestas en 303 modelos de 31 marcas comerciales. Tras verificar que estos monitores empleaban las identidades filtradas en el protocolo de enlace y recuperar el secreto criptográfico LC128 explotando el entorno TEE de un dispositivo móvil, el investigador construyó un receptor en una placa FPGA AMD/Xilinx ZCU104 para descifrar exitosamente el flujo de vídeo protegido transmitido por HDMI.",
-    "categoria": "Ciberseguridad"
-  },
-  {
-    "id": 50846892,
-    "url": "https://github.com/BaaRai/ARTEX",
-    "score": 22,
-    "time": 1796949096,
-    "titulo_es": "ARTEX: Sistema autónomo de pruebas de penetración impulsado por IA",
-    "resumen": "ARTEX es una plataforma de pentesting autónoma y autoalojada basada en modelos LLM que opera mediante una arquitectura multi-agente. Un agente planificador desglosa objetivos en intenciones específicas mientras agentes trabajadores ejecutan herramientas reales de ciberseguridad, registrando hallazgos respaldados por evidencia directa como capturas de tráfico HTTP. El sistema modela el avance mediante dos grafos vinculados (conocimiento del objetivo y progreso del test), permite la rotación concurrente entre múltiples proveedores de LLM y garantiza el aislamiento de ejecución a través de contenedores Docker con reglas de alcance y aprobación.",
-    "categoria": "Ciberseguridad"
-  },
-  {
-    "id": 50843876,
-    "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
-    "score": 145,
-    "time": 1796934297,
-    "titulo_es": "Superando la fatiga por texto de los LLM: Visualización de arquitectura y relaciones con Atlas",
-    "resumen": "El autor analiza la fatiga cognitiva provocada por las respuestas extensas en texto plano de los LLM al explicar código. Para resolver esto, evalúa Atlas, una extensión para Claude que genera visualizaciones de arquitectura basadas en contenedores y relaciones entre componentes. Al aplicarlo sobre el repositorio Pi, demuestra cómo mapear servicios, interfaces y dependencias, además de contextualizar cambios y commits recientes dentro de la arquitectura global, facilitando la revisión de código y la comprensión estructural en entornos de desarrollo asistidos por IA.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50837516,
-    "url": "https://github.com/QwenLM/Qwen-SVG",
-    "score": 657,
-    "time": 1796907021,
-    "titulo_es": "Qwen-SVG: Representación unificada de visión, lenguaje y audio mediante código SVG",
-    "resumen": "El artículo presenta Qwen-SVG, una propuesta de inteligencia multimodal que aborda la brecha semántica entre modalidades codificando imagen, video, texto y audio dentro de un único archivo SVG estructurado e interpretable. Utiliza CodeImage para gráficos vectoriales basados en rutas, CodeVideo para animaciones mediante CSS y transformaciones, CodeLanguage para tipografía y subtítulos, y CodeAudio para sintetizar sonido a través de coeficientes coseno cuantizados procesados mediante un decodificador JavaScript en el navegador.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50843120,
-    "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
-    "score": 164,
-    "time": 1796931457,
-    "titulo_es": "Grafana O11y-1 Flash se ejecuta en tu propia infraestructura, permitiendo a los equipos controlar la IA detrás de su observabilidad",
-    "resumen": "Grafana Labs ha presentado dos modelos de IA especializados: Grafana O11y-1 Flash y Grafana Gavel-1. O11y-1 Flash es un modelo de pesos abiertos (licencia Apache 2.0) basado en Qwen3.8-27B, diseñado para ejecutarse en infraestructura local y asistir en la creación de dashboards, generación de consultas e investigación de incidentes a partir de telemetría sin depender de APIs de terceros. Por otro lado, Grafana Gavel-1 es una familia de modelos evaluadores destinados a auditar y juzgar si los agentes de IA ejecutaron correctamente las instrucciones de los usuarios.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50843623,
-    "url": "https://wiki.tcl-lang.org/page/MyTcl+2",
-    "score": 88,
-    "time": 1796933195,
-    "titulo_es": "MyTcl: Un IDE de Tcl/Tk para Windows y Linux",
-    "resumen": "MyTcl versión 2 es un entorno de desarrollo integrado (IDE) escrito en Tcl para Windows y Linux, diseñado como banco de pruebas del conjunto de paquetes de interfaz gráfica tkribbon. El IDE incluye un editor basado en Scintilla, depurador, soporte para Tcl/Tk 9 y versiones previas (8.5/8.6), diseñador de formularios para Tk/ttk compatible con sistemas de objetos como Snit, y empaquetador de ejecutables autónomos. Tras un periodo de prueba de 30 días, las funciones avanzadas requieren una licencia comercial gestionada a través de su comunidad de soporte.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50843159,
-    "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
-    "score": 88,
-    "time": 1796931570,
-    "titulo_es": "ZAYA1.5-8B-Diffusion: Modelo de lenguaje de difusión auto-especulativo para tareas de agentes",
-    "resumen": "Presentación de ZAYA1.5-8B-Diffusion, un modelo de lenguaje de 8.8B de parámetros totales y 1.3B activos que implementa decodificación auto-especulativa mediante difusión enmascarada. Utiliza un único conjunto de pesos para generar borradores de bloques de tokens y verificarlos de forma autorregresiva en un único paso hacia adelante (forward pass), alcanzando velocidades hasta 2.1 veces mayores sin alterar la distribución de salida. Diseñado para cargas de trabajo basadas en agentes y flujos de trabajo masivos, logra un 61.1% en SWE-bench Verified y un rendimiento superior a 25,000 tokens por segundo en hardware NVIDIA B200 bajo 128 peticiones concurrentes. El modelo cuenta con licencia Apache 2.0 e integración directa con vLLM.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50836021,
-    "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-    "score": 1102,
-    "time": 1796897433,
-    "titulo_es": "Cloudflare suspenderá su resolver DNS público 1.1.1.1 en Bélgica debido a una orden judicial",
-    "resumen": "A partir del 2 de enero de 2027, Cloudflare dejará de ofrecer su servicio de resolución DNS público 1.1.1.1 en Bélgica tras una orden del Tribunal de Comercio francófono de Bruselas impuesta a petición de titulares de derechos de autor (DAZN y The 12th Player). La orden judicial exige a proveedores como Cloudflare, Google y Cisco bloquear dominios infractores bajo multas de 100.000 € diarios. Cloudflare argumenta que rediseñar su infraestructura de DNS público y privado para aplicar bloqueos a nivel de red resulta inviable técnicamente, ineficaz contra la piratería y perjudicial para la resiliencia y seguridad de Internet, por lo que opta por el geobloqueo del resolver en territorio belga mientras apela la decisión.",
-    "categoria": "Ciberseguridad"
-  },
-  {
-    "id": 50843169,
-    "url": "https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/",
-    "score": 78,
-    "time": 1796931609,
-    "titulo_es": "La nueva cara del estudio: Rediseñando la presencia web de un artista",
-    "resumen": "El artículo detalla la reconstrucción de un sitio web de un artista, contrastándolo con la naturaleza efímera y algorítmica de las redes sociales. El autor enfatiza la importancia de un sitio web propio como un 'hogar digital' para presentar la obra completa con detalles precisos (dimensiones, medio, certificado de autenticidad) y permitir una apreciación más fiel. La nueva versión aborda limitaciones de la anterior, como la representación de tamaños de obra inconsistentes y la falta de interacción con el espectador. Introduce características innovadoras como la visualización de obras en tamaño relativo, la comparación con objetos cotidianos para escala y una vista 'cara a cara' para apreciar el tamaño real mediante calibración con una tarjeta bancaria. El sitio también prioriza la privacidad al no utilizar cookies ni rastreadores. Se reflexiona sobre las limitaciones de las fotografías para capturar la esencia y la técnica de las obras de arte físico, y cómo el sitio web actúa como un 'intermediario' para fomentar el deseo de ver la obra original en persona. La reconstrucción se describe como un proceso intencional, en contraste con la urgencia de la versión anterior, destacando la evolución de las herramientas digitales para la presentación artística.",
-    "categoria": "Frontend"
-  },
-  {
-    "id": 50838361,
-    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-    "score": 275,
-    "time": 1796911456,
-    "titulo_es": "AlphaFold Kinome predice cómo las quinasas activan y desactivan proteínas para coordinar decisiones celulares",
-    "resumen": "El artículo presenta AlphaFold Kinome, un nuevo modelo basado en AlphaFold 3 que predice las interacciones entre quinasas (enzimas de señalización celular) y sus proteínas diana. Estas interacciones son cruciales para entender cómo las células responden a estímulos internos y externos y cómo las disfunciones en estas vías de señalización contribuyen a enfermedades como el cáncer. A diferencia de los métodos experimentales actuales, que son lentos y costosos, y de los modelos previos que se centraban en predicciones estructurales estáticas o en fragmentos cortos de proteínas, AlphaFold Kinome modela la quinasa, la proteína diana completa y cofactores químicos esenciales conjuntamente en 3D. Esto permite capturar interacciones físicas más complejas y predecir qué quinasa regula un sitio específico de fosforilación en una proteína, junto con una puntuación de confianza. El modelo ha sido evaluado en sitios humanos y supera a las técnicas de cribado de péptidos y a modelos basados en secuencias, reduciendo significativamente la lista de quinasas candidatas que los biólogos necesitan investigar. Se han liberado más de 150 millones de predicciones de señalización de quinasas en la AlphaFold Database para seis especies.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50822150,
-    "url": "https://www.growmesh.io/posts/balloon-camera-focus",
-    "score": 17,
-    "time": 1796821800,
-    "titulo_es": "Diseño de un Colimador Casero para Cámaras de Globo de Gran Altitud",
-    "resumen": "El artículo describe el diseño y construcción de un dispositivo casero para enfocar cámaras utilizadas en globos de gran altitud (30 km). Dado que el autofocus es inviable por restricciones de peso, espacio y energía, se busca simular una imagen en el infinito, lo que se traduce en la necesidad de generar rayos de luz paralelos. El dispositivo se basa en el principio de un autoclimador, utilizando un tablero digital, un blanco óptico, un divisor de haz, un doublet acromático y un espejo. El proceso de ajuste implica enfocar la cámara en la imagen directa del blanco y luego, al reintroducir el espejo inclinado, ajustar el doublet hasta que una segunda imagen reflejada en el blanco se vuelva nítida. Este punto de nitidez indica que los rayos de luz entre el doublet y el espejo son paralelos, logrando así la colimación deseada para simular una distancia infinita y obtener imágenes enfocadas de la superficie terrestre.",
-    "categoria": "Hardware"
-  },
-  {
-    "id": 50837118,
-    "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-    "score": 2910,
-    "time": 1796904695,
-    "titulo_es": "Problemas con las donaciones únicas en GitHub Sponsors afectan a OpenFreeMap",
-    "resumen": "El artículo detalla un grave problema descubierto en GitHub Sponsors relacionado con las donaciones únicas. El proyecto OpenFreeMap, que ha alcanzado 219 millones de visitantes mensuales sirviendo 2 PB de datos, dependía de GitHub Sponsors para su financiación. A pesar de que las donaciones mensuales funcionan correctamente, se descubrió que las donaciones únicas no se estaban acreditando adecuadamente. Específicamente, GitHub Sponsors estaba aplicando una tarifa del 6% a las donaciones únicas para organizaciones, pero en lugar de deducir el 6% del monto total y pagar el resto, intercambió los montos: cobró al donante el monto completo, le pagó al proyecto solo el 6% del monto original, y el 94% restante fue registrado como \"tarifa de GitHub\". Para donaciones personales únicas, la situación fue aún peor, ya que el proyecto recibió $0 mientras que las tarifas cobradas a los donantes ascendieron a $200. Esto resultó en que GitHub retuviera aproximadamente $5,400 de donaciones únicas destinadas a OpenFreeMap, calificándolo como un manejo erróneo de fondos y sugiriendo que otros proyectos de código abierto podrían estar afectados de manera similar. El autor especula sobre el origen del error, sugiriendo que podría ser un fallo en el sistema o incluso una recomendación de autocompletado de IA como GitHub Copilot.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50842243,
-    "url": "https://developer.chrome.com/blog/css-wrapped-2026",
-    "score": 71,
-    "time": 1796928158,
-    "titulo_es": "CSS Envuelto 2026: Las últimas novedades de CSS, HTML y UI",
-    "resumen": "El artículo 'CSS Wrapped 2026' resume 33 características nuevas y mejoradas en CSS, HTML y UI que se implementaron en Chrome durante 2026. Estas mejoras están diseñadas para crear experiencias web más ricas, rápidas y accesibles, abarcando desde componentes y animaciones CSS hasta nuevas formas de streaming y renderizado de HTML. Las características se agrupan en 5 categorías, y se proporciona un enlace a una experiencia interactiva completa con snippets de código, demos y artículos detallados. El contenido está licenciado bajo Creative Commons Attribution 4.0 y el código bajo Apache 2.0.",
-    "categoria": "Frontend"
-  },
-  {
-    "id": 50847154,
-    "url": "https://eskibars.github.io/eskibars/HN-50694644/",
+    "id": 50861492,
+    "url": "https://pesto.pt/",
     "score": 7,
-    "time": 1796950830,
-    "titulo_es": "Una Mala Experiencia con las Peticiones No Solicitadas Después de un Post de Show HN",
-    "resumen": "El artículo narra la experiencia del autor tras publicar un proyecto llamado ZeroQuarry en Show HN. En los once días posteriores, recibió numerosas peticiones y correos de 'pitch' de diversas organizaciones y personas, muchas de ellas sin haber probado el producto y basándose únicamente en el título de la publicación. El autor detalla cómo categoriza y mide estas interacciones, criticando la falta de investigación y el esfuerzo no remunerado que estas peticiones no solicitadas implican para los fundadores. Se mencionan casos específicos de categorización de remitentes, tiempos de contacto y exclusiones por peticiones más relevantes. La conclusión enfatiza la importancia de que los remitentes prueben el producto y se esfuercen por captar la atención del fundador de manera más personalizada y fundamentada.",
+    "time": 1797037704,
+    "titulo_es": "Pesto: Aplicación de escritorio de código abierto para Kubernetes",
+    "resumen": "Pesto es una herramienta de escritorio gratuita y de código abierto para Kubernetes que aprovecha la configuración existente de kubeconfig, kubectl y Helm sin requerir agentes adicionales ni cuentas externas. Diseñada con un enfoque de seguridad estricto, muestra de forma transparente cada comando y argumento antes de ejecutar cambios, mantiene las credenciales y tokens SSO solo en memoria y previene acciones accidentales entre diferentes clústeres o espacios de nombres.",
     "categoria": "Desarrollo de Software"
   },
   {
-    "id": 50818409,
-    "url": "https://www.linusakesson.net/programming/rp2350/dreq.php",
-    "score": 30,
-    "time": 1796790554,
-    "titulo_es": "Investigación del mecanismo de solicitud de datos (DREQ) del DMA en el microcontrolador RP2350",
-    "resumen": "Este artículo técnico explora en detalle el funcionamiento del controlador DMA del microcontrolador RP2350, centrándose en su mecanismo de solicitud de datos (DREQ). Se abordan las complejidades y aparentes contradicciones encontradas en la documentación oficial del chip, especialmente en lo que respecta a la gestión de datos entre periféricos y memoria. El autor investiga cómo el DMA maneja las esperas de datos de entrada y la disponibilidad de espacio para datos de salida en periféricos como los puertos seriales. Se destaca el uso de un esquema basado en créditos para la comunicación, donde los periféricos envían señales de 'go-ahead' en lugar de señales de 'stop' debido a la naturaleza pipelined del DMA. El artículo profundiza en las implicaciones de este diseño, como la gestión de FIFOs (colas FIFO) de periféricos y el comportamiento en casos extremos al mezclar accesos por CPU y DMA, el encadenamiento de canales DMA y la reconfiguración de FIFOs de PIO.",
-    "categoria": "Hardware"
+    "id": 50859326,
+    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "score": 232,
+    "time": 1797023571,
+    "titulo_es": "GPT-6.3 Astra de OpenAI se posiciona como el segundo mejor modelo en el Índice de Inteligencia con un costo ~4 veces menor",
+    "resumen": "Evaluación del modelo GPT-6.3 Astra de OpenAI en el Artificial Analysis Intelligence Index. El modelo se sitúa en segundo lugar con 64 puntos, a solo 1 punto de Claude Fable 5.2 pero con un costo notablemente inferior ($6.13 frente a $26.54 por tarea) y un consumo de tokens de salida seis veces menor. Destaca por liderar en benchmarks científicos (83% en Terminal-Bench-Science), acortar distancias en programación y presentar un nuevo modo de razonamiento persistente de hasta 24 horas, aunque exhibe una mayor tasa de alucinación (64%) al abstenerse menos en respuestas dudosas.",
+    "categoria": "IA"
   },
   {
-    "id": 50837498,
-    "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
-    "score": 174,
-    "time": 1796906931,
-    "titulo_es": "Principios Fundamentales para un Vehículo Funcional en tu Juego",
-    "resumen": "El artículo aborda los principios clave para implementar vehículos funcionales en videojuegos, enfatizando que el objetivo principal no es la simulación física exacta, sino la creación de una experiencia de juego deseada. Se discuten las diferencias entre simuladores realistas (iRacing, Assetto Corsa) y experiencias estilizadas (Mario Kart), destacando cómo la percepción del jugador se forma a través de la cultura popular y no solo de la experiencia directa. La implementación de vehículos requiere comprender tanto la experiencia deseada como la mecánica subyacente, permitiendo la manipulación de las reglas para servir a la visión del diseñador. Se mencionan componentes como el motor, la caja de cambios y el modelo de neumáticos (longitudinal y lateral) como elementos a considerar en la simulación, incluso cuando se prioriza la sensación sobre la precisión. El autor comparte su experiencia inicial con un modelo Newtoniano simple para un vehículo, que resultó insuficiente para transmitir una sensación auténtica.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50836606,
-    "url": "https://maccus.fr/en/theta-danish-social-network/",
-    "score": 875,
-    "time": 1796901294,
-    "titulo_es": "Theta: La Red Social Danesa que Supera las Expectativas de Usuarios",
-    "resumen": "Theta, una red social danesa de código abierto y sin fines de lucro, ha experimentado un crecimiento explosivo desde su lanzamiento beta el 7 de diciembre de 2026. En solo dos días, superó su objetivo de 50,000 usuarios para 2028, alcanzando 86,000 según Ritzau y 98,000 según AFP. Fundada por la cooperativa Os & Data y financiada por ocho fundaciones danesas, Theta se presenta como una alternativa a Facebook, centrada en grupos, eventos y mensajes privados. La plataforma implementa un proceso de verificación de identidad utilizando MitID o videollamada para mitigar bots y fraude, sin almacenar datos personales sensibles del usuario. Theta opera con un presupuesto inicial de 25 millones de coronas danesas, planea almacenar datos en Dinamarca y mantiene el código abierto para permitir su replicación en otros países. A diferencia de las plataformas comerciales, Theta no tiene publicidad y no cosecha datos de usuarios para publicidad dirigida, aunque contempla la posibilidad de anuncios éticos en el futuro, decididos en conjunto con sus usuarios y propietarios. El proyecto busca ser una alternativa democráticamente poseída y sin ánimo de lucro a las redes sociales globales, contando con el apoyo de universidades, ONGs y medios de comunicación daneses.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50837317,
-    "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
-    "score": 196,
-    "time": 1796905936,
-    "titulo_es": "Vulnerabilidades críticas en orjson permiten ejecución de código y manipulación de datos",
-    "resumen": "El artículo detalla graves vulnerabilidades de seguridad descubiertas de forma independiente por Trail of Bits y OpenAI en la librería Python orjson. Estas fallas, presentes incluso en la versión más reciente (3.13.0) y versiones anteriores como 3.13.x, 3.12.x, 3.11.x y 3.10.6, permiten la ejecución arbitraria de código al serializar datos no confiables y la alteración de datos durante el parseo de JSON no confiable. Una vulnerabilidad específica de caché de deserialización, causada por una función hash débil, puede ser explotada para falsificar o reescribir payloads JSON, llevando a escenarios como la suplantación de tokens JWT de administrador. El problema es severo dado que orjson tiene una alta tasa de adopción (aproximadamente 3,000 dependencias directas y 17,000 indirectas, con 8 millones de descargas diarias). A pesar de los intentos repetidos de contacto por parte de múltiples organizaciones (Trail of Bits, OpenAI, CERT, Python Software Foundation), el mantenedor de orjson no ha respondido ni solucionado las vulnerabilidades, habiendo incluso lanzado nuevas versiones sin abordar los problemas. Se recomienda migrar a la librería `json` estándar de Python o a `pydantic_core`, considerando sus diferencias en rendimiento y API. Como solución temporal, se propone `meteorjson`, un fork mantenido por Trail of Bits que corrige estas vulnerabilidades y estará soportado hasta mayo de 2027.",
+    "id": 50860362,
+    "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+    "score": 86,
+    "time": 1797029160,
+    "titulo_es": "Incidente de seguridad en PostHog: Acceso no autorizado a claves de API de IA mediante encadenamiento de vulnerabilidades",
+    "resumen": "PostHog reportó un incidente de seguridad ocurrido entre el 6 y el 8 de diciembre, en el cual un atacante encadenó múltiples vulnerabilidades explotando el acceso a su código fuente abierto para vulnerar sistemas internos. El objetivo principal fue la extracción de secretos, comprometiendo 329 claves de API de inferencia de IA (OpenAI, Anthropic, Google) que habían sido enviadas en texto plano dentro de trazas de LLM, prompts y consultas SQL, además de acceder a nombres y correos de 321 clientes (<0.5% de las organizaciones). No se comprometieron eventos analíticos ni grabaciones. La compañía mitigó los vectores de ataque conocidos, notificó a los afectados e implementó mecanismos para escanear y filtrar claves en texto plano.",
     "categoria": "Ciberseguridad"
   },
   {
-    "id": 50792353,
-    "url": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
-    "score": 59,
-    "time": 1796629340,
-    "titulo_es": "A medida que las interconexiones se reducen por debajo del umbral de 10 nm, la física se vuelve extraña",
-    "resumen": "El artículo aborda el problema de la resistencia eléctrica creciente en las interconexiones de microchips a medida que se reducen a tamaños de 10 nanómetros o menos. Las interconexiones de cobre tradicionales sufren de dispersión en los límites, lo que aumenta la resistencia y limita el rendimiento. Se destaca el potencial de los conductores topológicos, como el fosfuro de niobio (NbP), que exhiben una conductividad mejorada a medida que se miniaturizan. La investigación de la Universidad de Stanford demuestra la fabricación de nanocables de NbP compatibles con procesos semiconductores, mostrando una resistividad decreciente a medida que se reduce su tamaño, incluso hasta los 6 nm. Estos materiales ofrecen una solución prometedora para superar las limitaciones físicas de las interconexiones convencionales y permitir el avance continuo en la miniaturización de chips.",
+    "id": 50856699,
+    "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+    "score": 181,
+    "time": 1797012342,
+    "titulo_es": "Lanzamiento de Crush v1.0.0: Agente de codificación basado en terminal",
+    "resumen": "Charm anuncia la versión 1.0.0 de Crush, un agente de codificación para terminal compatible con múltiples modelos de IA. Esta versión introduce soporte para terminales interactivos que permiten alternar el control del teclado entre el usuario y el agente, compactación inteligente de contexto en sesiones extensas preservando el historial reciente, integración predeterminada multiplataforma de 'Turtle' (implementación de coreutils en Go) y almacenamiento automático de planes de ejecución en Markdown.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50809711,
+    "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
+    "score": 23,
+    "time": 1796744160,
+    "titulo_es": "Optimización extrema de memoria en vLLM para aprendizaje por refuerzo coubicado",
+    "resumen": "En entornos de aprendizaje por refuerzo (RL) coubicados donde la inferencia y el entrenamiento comparten GPUs, vLLM entra en suspensión entre etapas para ceder memoria al entrenador. Gracias a optimizaciones conjuntas entre vLLM, NVIDIA y Alibaba Cloud, se logró reducir la memoria residual en GPU durante la suspensión de 16,730 MiB a solo 3 MiB en un nodo GB300. Esto se consiguió eliminando contextos CUDA en servidores de API, alojando respaldos en memoria host y empleando CUDACheckpointExecutor para guardar y restaurar el estado del proceso en la RAM del host sin perder los grafos CUDA capturados, logrando tiempos de reactivación de solo 2 a 7 segundos frente a los minutos que requeriría un reinicio completo.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50853931,
+    "url": "https://earendil.com/posts/radius/",
+    "score": 248,
+    "time": 1797001048,
+    "titulo_es": "Radius",
+    "resumen": "Earendil anuncia el lanzamiento general de Radius y sus planes de membresía, un servicio que amplía la plataforma abierta Pi con capacidades de inferencia gestionada para modelos de lenguaje, imagen y toma de decisiones. Diseñado para optimizar costos por tarea exitosa, Radius integra un motor de inferencia nativo que permite definir modelos virtuales, reglas de enrutamiento y presupuestos, soportado por OpenRouter y complementado con un servidor MCP propio para búsquedas web, gestión de artefactos y administración de sesiones.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50852427,
+    "url": "https://cryptography-letter.ai",
+    "score": 352,
+    "time": 1796994814,
+    "titulo_es": "Llamamiento a OpenAI y Anthropic para permitir la investigación criptográfica con modelos de IA avanzados",
+    "resumen": "La comunidad de investigación en criptografía solicita a Anthropic y OpenAI reconsiderar las restricciones de acceso a sus modelos avanzados de IA para análisis de seguridad. Los expertos señalan que restringir a los defensores el descubrimiento de vulnerabilidades en algoritmos críticos otorga una ventaja asimétrica a los atacantes, quienes pueden recurrir a modelos alternativos para explotar fallos antes de que sean mitigados.",
+    "categoria": "Ciberseguridad"
+  },
+  {
+    "id": 50856392,
+    "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+    "score": 171,
+    "time": 1797010952,
+    "titulo_es": "Dafny frente a Lean: La verificación formal práctica en el desarrollo de software y la era de la IA",
+    "resumen": "El artículo analiza el auge de la verificación formal y argumenta que, a diferencia de Lean (enfocado en matemáticas y demostraciones interactivas), Dafny es la herramienta idónea para garantizar la corrección del código generado por agentes de IA en producción. Con antecedentes industriales probados como el motor de autorización de AWS IAM, Dafny incorpora especificaciones de primer nivel (contratos, invariantes) que se verifican automáticamente mediante el solucionador SMT Z3. Esto permite detectar errores críticos difíciles de identificar mediante pruebas convencionales (como desbordamientos de enteros o condiciones de carrera) y ofrece un bucle de retroalimentación preciso y automatizable para el ciclo de desarrollo.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50856949,
+    "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+    "score": 81,
+    "time": 1797013381,
+    "titulo_es": "RISC-V ISA Ratificada como Estándar Internacional ISO/IEC",
+    "resumen": "El artículo anuncia la ratificación de los Manuales de la ISA RISC-V (Volumen I - Arquitectura No Privilegiada y Volumen II - Arquitectura Privilegiada) como Estándares Internacionales ISO/IEC, que se publicarán como ISO/IEC 26791-1 y ISO/IEC 26791-2. Este logro, conseguido tras la aceptación de RISC-V International como 'Recognized Submitter' por ISO/IEC JTC 1, eleva la ISA RISC-V de una especificación de estándar de industria abierta a un estándar internacional formalmente reconocido. La ratificación, aprobada unánimemente, valida la arquitectura RISC-V como la única ISA ratificada como estándar internacional, lo que se espera acelere su adopción e innovación en diversos sectores, desde centros de datos hasta automoción, proporcionando una base abierta y estable para el desarrollo global. RISC-V International continuará trabajando en traducciones oficiales y en la incorporación de extensiones arquitectónicas futuras al proceso de estandarización internacional.",
     "categoria": "Hardware"
   },
   {
-    "id": 50797314,
-    "url": "https://github.com/nats-io/nats.net",
-    "score": 61,
-    "time": 1796661844,
-    "titulo_es": "Cliente .NET Asíncrono para NATS v3",
-    "resumen": "NATS .NET v3 es la versión más reciente del cliente .NET para NATS, un sistema de mensajería distribuido de alto rendimiento. Esta versión introduce soporte para OpenTelemetry (trazado y métricas), compatibilidad con .NET 10 y elimina el soporte para .NET 6.0. Las arquitecturas objetivo incluyen netstandard2.0, netstandard2.1, net8.0 y net10.0. La librería proporciona funcionalidades para publicación/suscripción (pub/sub), solicitud/respuesta (request/reply) a través de Core NATS. Además, soporta JetStream para mensajería con streaming y persistencia, Key-Value Store, Object Store y NATS Services. La arquitectura del cliente se divide en dos capas: el cliente central (NATS.Net) y Orbit, que ofrece utilidades de nivel superior y abstracciones más opinionadas. El cliente es compatible con .NET Framework 4.6.2+ y Unity 2018.1+. Se fomenta la contribución a través de reportes de bugs y solicitudes de características en GitHub, y se promueve la participación en la comunidad.",
-    "categoria": "Desarrollo de Software"
+    "id": 50850084,
+    "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+    "score": 477,
+    "time": 1796977023,
+    "titulo_es": "Modo Dios en la Frontera: Vulnerabilidades Críticas en Sistemas de Control Fronterizo Internacional",
+    "resumen": "El artículo detalla una extensa investigación de más de un año sobre vulnerabilidades críticas descubiertas en sistemas de control fronterizo y migratorio de múltiples países. El autor describe cómo estas fallas, principalmente en APIs y portales de administración, permitieron obtener control sobre sistemas de países como Nigeria (infraestructura de control fronterizo e inmigración), Etiopía (plataforma de visas electrónicas, acceso a 1.3 millones de aplicaciones), Fiji (ImmiHub, acceso a 24k solicitudes de visa/permiso), Sri Lanka (Sistema de Gestión de Casos de Readmisión - RCMS, gestión de 40k aplicaciones de deportación) y Zambia (Sistema de Gestión de Inmigración de Zambia - ZIMS, acceso a base de datos de viajeros). Se enfatiza que la investigación fue realizada manualmente, no por IA, y se corrigieron todas las vulnerabilidades antes de la divulgación. Se mencionan ejemplos de información sensible expuesta, incluyendo detalles de personas famosas.",
+    "categoria": "Ciberseguridad"
   },
   {
-    "id": 50847058,
-    "url": "https://godotengine.org/releases/4.8/",
-    "score": 12,
-    "time": 1796950244,
-    "titulo_es": "Godot 4.8: Nuevas características y mejoras para el desarrollo de videojuegos",
-    "resumen": "La versión 4.8 de Godot introduce mejoras significativas para desarrolladores de videojuegos. Destaca la inclusión del nodo Trail3D para efectos visuales de estela, la simplificación de la configuración de dependencias Android mediante el Android SDK Manager, y la exposición de la funcionalidad de búsqueda difusa (fuzzy search) para su uso programático. Adicionalmente, se ha unificado el sistema de docks del editor, permitiendo una mayor personalización y flexibilidad al convertir pantallas principales en docks flotantes o cerrables. Estas mejoras buscan enriquecer las necesidades de los desarrolladores y hacer el motor más estable y accesible, facilitando la creación de proyectos.",
-    "categoria": "Desarrollo de Software"
+    "id": 50856305,
+    "url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
+    "score": 78,
+    "time": 1797010569,
+    "titulo_es": "Formas Cuadráticas en Física: Por qué los Cuadrados Dominan las Leyes Naturales",
+    "resumen": "El artículo explica la omnipresencia de las formas cuadráticas (cantidades elevadas al cuadrado) en la física, como en la energía cinética (v^2), la energía potencial de un resorte (x^2) y la potencia disipada en un resistor (I^2 o V^2). Argumenta que los cuadrados surgen de la necesidad de construir escalares (números) a partir de cantidades vectoriales que tienen dirección y signo, como la velocidad. La forma cuadrática v^2, por ejemplo, es invariante a la inversión temporal (v^2 = (-v)^2), reflejando la simetría fundamental de las leyes físicas. Se introduce el concepto de formas bilineales (F dx) como la forma más simple de interacción y cómo la integración de estas lleva a las formas cuadráticas, ilustrado con el cálculo del trabajo realizado sobre un resorte (1/2 kx^2). Las formas cuadráticas y bilineales se presentan como conceptos estrechamente relacionados que describen interacciones fundamentales en el universo.",
+    "categoria": "Ciencia y Matematica"
   },
   {
-    "id": 50842741,
-    "url": "https://steelmanlabs.com/blog/dexter-1-08b",
-    "score": 42,
-    "time": 1796930041,
-    "titulo_es": "Dexter-1: Un Modelo Visual-Motor para la Interacción con Computadoras",
-    "resumen": "El artículo presenta Dexter-1, un modelo de visión-lenguaje-acción (VLA) de 0.8B parámetros basado en la arquitectura Qwen 3.5. Este modelo está diseñado para interactuar directamente con interfaces gráficas de usuario simulando acciones del ratón (movimiento, clics, arrastrar y soltar, desplazamiento) a partir de instrucciones de alto nivel. Funciona procesando secuencias de fotogramas de pantalla y estados del ratón, prediciendo la siguiente acción. Se entrena mediante clonación de comportamiento y aprendizaje contrastivo sobre miles de horas de interacciones humanas y sintéticas. Dexter-1 se concibe como un 'Sistema 1' rápido para la manipulación visual, complementando a un 'Sistema 2' (un LLM planificador) para tareas de planificación y recuperación de errores. Se lanza con pesos abiertos, código de inferencia cliente/servidor y se enfoca en la ejecución local y asíncrona, demostrando la viabilidad de operar en entornos dinámicos usando píxeles crudos sin estado privilegiado. Sus limitaciones incluyen su idoneidad para uso asíncrono y su naturaleza de vista previa, no una solución de producción.",
+    "id": 50858350,
+    "url": "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn",
+    "score": 57,
+    "time": 1797018972,
+    "titulo_es": "Por qué la redundancia de TI estándar falla en la planta, y las lecciones de capa física, multicast, protocolo y pruebas de caos que utilizan los ingenieros de OT senior para construir redes industriales verdaderamente tolerantes a fallos.",
+    "resumen": "El artículo aborda las deficiencias de las estrategias de redundancia de TI estándar en entornos industriales de planta (OT), donde los fallos físicos, las tormentas de broadcast, la latencia de reconvergencia de protocolos y el mal manejo del tráfico multicast pueden causar interrupciones costosas. Contrasta las aproximaciones de ingenieros junior y senior, enfatizando que la resiliencia en redes OT requiere una disciplina rigurosa en la capa física (cableado, conectores, óptica, puesta a tierra), una gestión inteligente del tráfico multicast y broadcast mediante protocolos como IGMP Snooping y un Querier, y la selección de protocolos de redundancia adecuados a la tolerancia del bucle de control (evitando STP/RSTP para aplicaciones de alta velocidad). Se destaca la importancia de evitar la micro-segmentación excesiva que pueda afectar la latencia determinista y se subraya la necesidad de pruebas de caos exhaustivas, incluyendo la desconexión física de cables durante la operación, para validar la verdadera tolerancia a fallos. La construcción de estas redes requiere una comprensión profunda tanto de la lógica de control como de los modos de fallo de red, posicionando a los ingenieros OT senior como talento crítico.",
+    "categoria": "Hardware"
+  },
+  {
+    "id": 50852616,
+    "url": "https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/",
+    "score": 84,
+    "time": 1796995711,
+    "titulo_es": "Descubren la evidencia más antigua de carnicería de elefante por homínidos",
+    "resumen": "Arqueólogos han descubierto en Etiopía restos fósiles de un elefante de hace aproximadamente 2.6 millones de años, junto con cientos de herramientas de piedra. El análisis de un hueso de costilla del elefante revela marcas de corte paralelas en forma de V, interpretadas como evidencia de carnicería por homínidos. La escena, que incluye huesos rotos por carnívoros como hienas y cocodrilos, se conservó rápidamente por sedimentos, ofreciendo una rara visión de la vida de los primeros ancestros humanos. Los investigadores sospechan que las herramientas fueron hechas por homínidos de los géneros Australopithecus, Paranthropus o Homo, y aunque se desconoce la causa exacta de la muerte del elefante, el hallazgo representa el evento de carnicería de elefante más antiguo conocido hasta la fecha.",
+    "categoria": "Ciencia y Matematica"
+  },
+  {
+    "id": 50861338,
+    "url": "https://blog.railway.com/p/railway-websites",
+    "score": 4,
+    "time": 1797036239,
+    "titulo_es": "Railway Websites: Hosting Frontend Gratuito y Escalable",
+    "resumen": "Railway ha lanzado \"Railway Websites\", una solución de hosting para frontends que ofrece alojamiento gratuito para sitios estáticos a través de su CDN global. Para sitios dinámicos (SSR, rutas de API, etc.), Railway ejecuta el servidor y cachea activos estáticos, permitiendo control total sobre el caching de borde mediante encabezados Cache-Control. La plataforma integra el hosting frontend con otros servicios como APIs y bases de datos dentro del mismo proyecto. Su modelo económico se basa en la propiedad de su propia red CDN global, construida con servidores bare-metal en 28 ubicaciones, lo que les permite evitar los altos costos de egress de los hyperscalers y ofrecer hosting estático sin medición de ancho de banda o peticiones, sujeto a límites de abuso (25 MiB/archivo, 1 GiB/release). La plataforma automatiza la detección y despliegue de sitios estáticos o dinámicos basándose en el contenido del proyecto y los comandos de inicio, y la transición entre ambos modos es fluida. Soporta la migración de configuraciones de routing de otras plataformas y almacena los archivos directamente en Railway, no en S3, para optimizar costos.",
+    "categoria": "Frontend"
+  },
+  {
+    "id": 50848787,
+    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+    "score": 1096,
+    "time": 1796965221,
+    "titulo_es": "El Peligro de la IA no Autorizada en el Hogar",
+    "resumen": "El artículo narra la experiencia de un padre que descubre que su hijo está ejecutando inteligencia artificial (IA) de forma no autorizada en su computadora. El padre, preocupado por la seguridad y el cumplimiento de las normativas, describe su horror al darse cuenta de que su hijo ha obtenido y está utilizando modelos de IA que no provienen de proveedores aprobados como Chat GTP. Se mencionan el miedo a que el niño esté 'fabricando' IA en casa y la incapacidad de rastrear el uso debido a la falta de transparencia de los proveedores no autorizados. El artículo enumera dos síntomas de 'uso ilegal de IA' para los padres: 1. Que el hijo pida cambiar de proveedor de IA (indicando un deseo de eludir las protecciones de los proveedores autorizados como Anthropic, que registran las preguntas para 'pensar de forma segura'). 2. La presencia de programas desconocidos en la computadora (como \"Ollamma\", \"El Em Studdio\", \"Kobold Cop\") que pueden descargar 'pesos' (modelos de IA) sin una cuenta y sin el conocimiento del padre. Se advierte a los padres que no intenten evaluar estos modelos no autorizados por sí mismos y que confíen en expertos gubernamentales acreditados.",
     "categoria": "IA"
   },
   {
-    "id": 50842707,
-    "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
-    "score": 332,
-    "time": 1796929905,
-    "titulo_es": "DeepSeek Busca una Valoración de $250 Mil Millones en su IPO en Shanghái",
-    "resumen": "El artículo detalla los planes de la compañía china de IA, DeepSeek, para una Oferta Pública Inicial (IPO) en la STAR Market de Shanghái, con el objetivo de alcanzar una valoración de aproximadamente $250 mil millones. La compañía busca presentar su solicitud de cotización antes del 6 de febrero de 2027, con la expectativa de comenzar a cotizar a mediados de 2027. Esta valoración representa un aumento significativo respecto a su ronda de financiación privada de octubre de 2026, que valoró la empresa en más de $90 mil millones, y una ronda anterior en junio de 2026 de alrededor de $52 mil millones. Se especula que el crecimiento en los ingresos se impulsará por aumentos de precios y una mayor adopción institucional de sus modelos de IA, como el recientemente lanzado V4 Pro. Los planes de ajuste de precios de API y el lanzamiento de nuevas versiones del modelo V4 están en curso. La decisión de cotizar en China continental, en lugar de en mercados internacionales, y la fecha tentativa coinciden con el Año Nuevo Lunar, sugiriendo una posible revisión regulatoria acelerada. Sin embargo, el artículo advierte que la valoración y el cronograma no son definitivos y están sujetos a las condiciones del mercado.",
+    "id": 50818495,
+    "url": "https://circuitplan.com/",
+    "score": 80,
+    "time": 1796791373,
+    "titulo_es": "CircuitPlan: Guía de Protoboard Paso a Paso desde Diagramas de Laboratorio",
+    "resumen": "CircuitPlan es una herramienta de código abierto que convierte diagramas esquemáticos de laboratorio en guías de construcción paso a paso para protoboards. Esta herramienta automatiza la colocación de componentes y la conexión de pines, eliminando la adivinación en el proceso de ensamblaje de circuitos. Permite a los usuarios tomar un diagrama esquemático, verificarlo y luego construir el circuito siguiendo instrucciones detalladas. Se ofrecen ejemplos como un LED parpadeante y un parpadeador de dos LEDs, junto con enlaces a la documentación, información sobre piezas y el código fuente. El proyecto es independiente y respeta las marcas registradas y los números de parte de sus respectivos fabricantes.",
+    "categoria": "Hardware"
+  },
+  {
+    "id": 50852409,
+    "url": "https://bjoern-goetz.com/articles/decoding-fat12-fat-entries",
+    "score": 30,
+    "time": 1796994690,
+    "titulo_es": "Entendiendo las complejidades de FAT12: Decodificando entradas de la Tabla de Asignación de Archivos",
+    "resumen": "El artículo profundiza en el sistema de archivos FAT12, destacando su simplicidad estructural (regiones de arranque, FAT, directorio raíz, región de datos) pero detallando las dificultades inherentes al acceso a sus entradas de 12 bits. Explica que cada entrada de 12 bits (un byte y medio) no se alinea directamente con los límites de bytes del almacenamiento y se almacena en formato little-endian. El proceso de decodificación de una entrada de la FAT, crucial para rastrear las cadenas de clústeres de los archivos, implica: 1) identificar el byte de inicio de la entrada. 2) leer los dos bytes subsiguientes como un valor de 16 bits. 3) manipular este valor de 16 bits para aislar los 12 bits correctos de la entrada, eliminando los bits 'extra' de las entradas vecinas. El autor utiliza ejemplos prácticos con herramientas de línea de comandos en Linux (mkfs.fat, mount, fatcat, fsck.fat, xxd) para ilustrar la creación de una imagen de disco, la adición de archivos y la decodificación manual y programática de las entradas de la FAT, haciendo referencia a su libro para una explicación más detallada.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50860741,
+    "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+    "score": 6,
+    "time": 1797031567,
+    "titulo_es": "TensorFlow 2.22 y ADK para Kotlin 2.0 Anunciados",
+    "resumen": "TensorFlow 2.22 ha sido lanzado, introduciendo soporte para Python 3.14 y actualizando paquetes clave como tensorflow-cuda13, cuDNN 9.10/9.12 y Intel oneDNN v3.14.1. La estrategia de desarrollo se centrará en correcciones críticas y actualizaciones de dependencias. Se recomienda explorar Keras 3, JAX y TorchTPU para trabajos en IA Generativa y migrar de TensorFlow Lite a LiteRT para cargas de trabajo de ML en dispositivos. Adicionalmente, se anuncia ADK para Kotlin 2.0, que permite definir flujos de trabajo basados en grafos y agentes listos para producción en la JVM, capaces de ejecutarse desde un portátil hasta Kubernetes mediante AX.",
     "categoria": "IA"
+  },
+  {
+    "id": 50819034,
+    "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
+    "score": 87,
+    "time": 1796796704,
+    "titulo_es": "La tecnología de números logarítmicos de Tensordyne para aceleradores de IA",
+    "resumen": "El artículo analiza el enfoque innovador de Tensordyne en el diseño de chips de IA, que se distingue de las estrategias de la industria centradas en la memoria. En lugar de optimizar la jerarquía de memoria como lo hacen empresas como Groq, Cerebras, d-Matrix y Taalas, Tensordyne utiliza un sistema numérico basado en logaritmos para realizar multiplicaciones de manera más eficiente que las operaciones con punto flotante convencionales. Este método se basa en la propiedad logarítmica de que la multiplicación de dos números se puede lograr mediante la suma de sus logaritmos (log2(A * B) = log2(A) + log2(B)). Para superar la dificultad introducida en la suma y la necesidad de aproximaciones (como log2(1+x) = x para 0 < x < 1), Tensordyne ha desarrollado técnicas propietarias. Si bien esta tecnología promete una mayor eficiencia computacional, el artículo plantea preocupaciones sobre la precisión de los modelos de IA después de la conversión a este formato numérico y los desafíos para los clientes que necesitan adaptar pipelines de inferencia optimizados para GPU. Además, se señala que el formato logarítmico hace que el soporte para cargas de trabajo de entrenamiento sea significativamente más difícil debido a las preocupaciones de estabilidad numérica, sugiriendo que este enfoque es más adecuado para la inferencia.",
+    "categoria": "Hardware"
+  },
+  {
+    "id": 50838973,
+    "url": "https://wasp.sh/blog/2026/12/03/should-you-read-ai-code",
+    "score": 23,
+    "time": 1796914291,
+    "titulo_es": "El rol del desarrollador y la calidad del código en la era de los agentes de codificación",
+    "resumen": "El artículo aborda la evolución del rol del desarrollador de software ante la aparición de agentes de codificación. Utilizando la analogía de un pintor renacentista, compara la producción de software 'suficientemente buena' (delegando la codificación a agentes sin comprenderla profundamente) con la creación de software 'genial' (donde el desarrollador, como Leonardo da Vinci, profundiza en los detalles, experimenta, aprende y colabora activamente con sus 'asistentes' - los agentes). Se argumenta que la calidad final del producto depende de la sinergia entre la comprensión profunda del dominio y la maestría en el uso de herramientas avanzadas (agentes de IA). El texto sugiere que, si bien los agentes pueden automatizar tareas, el verdadero valor y la distinción provienen del conocimiento intrínseco del desarrollador, su capacidad de experimentar, aprender de los errores y guiar activamente el proceso. Ignorar la comprensión profunda del código generado por agentes limita la capacidad de innovar y destacar, conduciendo a productos genéricos, mientras que una comprensión profunda permite alcanzar niveles de excelencia.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50855832,
+    "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
+    "score": 50,
+    "time": 1797008614,
+    "titulo_es": "Automatización de la Creación de un Cluster Kubernetes con NGINX Gateway Fabric mediante Agentes de IA",
+    "resumen": "El artículo describe la experiencia del autor al utilizar un agente de IA, 'nanoclaw', para desplegar automáticamente un clúster de Kubernetes con NGINX Gateway Fabric. El proceso implicó proporcionar al agente instrucciones simples en texto, sin necesidad de archivos de configuración o runbooks. El agente configuró un nodo de control, dos nodos trabajadores, NGINX Gateway Fabric, DNS, entradas IPAM y una página de estado. Se destaca la capacidad del agente para tomar decisiones inteligentes, como elegir un CIDR de pod que no entrara en conflicto con la LAN existente y configurar el punto final del plano de control con un nombre DNS para la resiliencia. Las pruebas posteriores incluyeron la validación del enrutamiento por nombre de host y la verificación de respuestas 404 para solicitudes incorrectas. El artículo enfatiza la importancia de la documentación clara y accesible para el software de código abierto, como NGINX y NGINX Gateway Fabric, para permitir que los agentes de IA funcionen de manera efectiva. También se menciona una herramienta CLI beta para migraciones de ingress.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50807740,
+    "url": "https://github.com/arnaudsm/Relecture",
+    "score": 18,
+    "time": 1796735386,
+    "titulo_es": "Corrector multilingüe en Rust",
+    "resumen": "El artículo describe la creación de un corrector multilingüe de texto ejecutado localmente en lugar de en la nube, utilizando Rust y la biblioteca libadwaita para optimizar el rendimiento y el consumo de recursos. Emplea llama.cpp para ejecutar un Modelo de Lenguaje Grande (LLM) consumiendo menos de 1.7 GB de RAM, aprovechando la aceleración por hardware para preservar la vida de la batería. La aplicación implementa un caché a nivel de oración para acelerar el procesamiento de documentos extensos. El software se distribuye bajo la licencia GNU Affero General Public License v3.0.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50799027,
+    "url": "https://www.scd31.com/posts/daily-driving-a-blackberry-again",
+    "score": 122,
+    "time": 1796670184,
+    "titulo_es": "Modificar un BlackBerry Q20 para ejecutar Android moderno y mantener el teclado físico",
+    "resumen": "El artículo detalla la experiencia del autor al utilizar un BlackBerry Q20 modificado, conocido como Zinwa Q25. Este dispositivo reemplaza la placa base original por una completamente personalizada que permite ejecutar Android moderno en un chasis y con el teclado físico característico de BlackBerry. A pesar de mantener el factor de forma y el teclado deseado, el autor señala varias deficiencias notables: la falta de un IMEI válido que requirió una solución poco ortodoxa, una cámara de baja calidad que dificulta la captura de imágenes y el escaneo de códigos QR, y problemas de firmware en el microcontrolador del teclado que provocan fallos en los caracteres especiales y la necesidad de reinicios frecuentes. También se menciona la limitada gama de brillo de la pantalla. La documentación y el soporte se centralizan en Discord, y las modificaciones físicas, como la adaptación del puerto USB-C, son visibles y de apariencia amateur.",
+    "categoria": "Hardware"
+  },
+  {
+    "id": 50861626,
+    "url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+    "score": 4,
+    "time": 1797038875,
+    "titulo_es": "Ampliación del Ecosistema de Software AMD GPU con MOAT: Migración Asistida por IA y Validación de Hardware",
+    "resumen": "El artículo describe MOAT (Migration Orchestration via Automated Translation), una iniciativa de AMD para expandir el software disponible en GPUs AMD mediante el uso de IA para la portabilidad de código CUDA a HIP. MOAT utiliza agentes de IA para automatizar la selección de proyectos, la planificación, la escritura, la revisión y las pruebas de los ports. El proceso incluye validación de hardware en GPUs AMD reales y una revisión humana final antes de enviar las solicitudes de integración (pull requests) a los proyectos upstream. Se destacan casos de éxito como COLMAP, ALIEN, k2, TornadoVM, IBM aihwkit y PyTorch3D, que ahora soportan GPUs AMD. MOAT ha logrado un número significativo de ports completados, pull requests abiertos y fusionados, y ha identificado y corregido bugs latentes en los proyectos portados, así como en ROCm y LLVM. La herramienta MOAT es de código abierto y documenta el proceso a través de diagramas, permitiendo la continuación del trabajo en diferentes máquinas.",
+    "categoria": "Desarrollo de Software"
   }
 ]
