@@ -1,236 +1,281 @@
 [
   {
-    "id": 50895419,
-    "url": "https://rfd.shared.oxide.computer/rfd/0801",
-    "score": 295,
-    "time": 1797276333,
-    "titulo_es": "Principios y filosofía del proceso de revisión en Oxide",
-    "resumen": "El artículo expone la filosofía de ingeniería de Oxide respecto a la revisión de artefactos técnicos (código, esquemáticos y arquitectura), defendiendo la primacía del artefacto humano incluso en la era de los LLM. Se establece que la revisión no es un simple mecanismo mecánico para detectar errores (rigor), sino una manifestación prioritaria de responsabilidad hacia los clientes y de trabajo en equipo. Mediante la autorrevisión inicial y la revisión por pares, se distribuye la carga cognitiva, se mejora la accesibilidad del sistema y se refuerzan las normas de ingeniería y mentoría en el equipo.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50896804,
-    "url": "https://github.com/ds-kimi/keytremor",
-    "score": 253,
-    "time": 1797281001,
-    "titulo_es": "Tu MacBook puede sentir lo que escribes: lee pulsaciones de teclas desde el sensor de movimiento integrado (acelerómetro y giroscopio)",
-    "resumen": "Se presenta 'keytremor', un ataque de canal lateral (side-channel) que permite inferir lo que un usuario escribe en una MacBook con Apple Silicon mediante la lectura del acelerómetro y giroscopio integrados. Dado que macOS permite leer estos sensores a 800 Hz sin requerir permisos ni mostrar indicadores de privacidad, una red neuronal residual (ResNet) combinada con modelos de lenguaje logra reconstruir hasta el 87.9% de los caracteres analizando las microvibraciones del chasis generadas por cada tecla, sin necesidad de usar micrófonos, cámaras ni permisos tradicionales de keylogger.",
+    "id": 50906571,
+    "url": "https://github.com/lostfnm/hotd0g",
+    "score": 1883,
+    "time": 1797350612,
+    "titulo_es": "Hotd0g: Escape de sandbox de día cero en iOS mediante siriactionsd y PhotosFileProvider",
+    "resumen": "Análisis técnico de 'Hotd0g', una vulnerabilidad de día cero para iOS que permite evadir el sandbox del sistema. El atacante aprovecha una falta de validación de permisos (VCAccessSpecifier) y de comprobación de integridad en el servicio mach 'siriactionsd' al resolver bookmarks arbitrarios. Al encadenar este fallo con una vulnerabilidad de salto de directorio (path traversal) en 'PhotosFileProvider' y la resolución de inodos en LocalStorage, es posible obtener capacidades de lectura y escritura sobre contenedores de datos de otras aplicaciones en el directorio mobile.",
     "categoria": "Ciberseguridad"
   },
   {
-    "id": 50899849,
-    "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
-    "score": 52,
-    "time": 1797298893,
-    "titulo_es": "Informe de desarrollo de Haiku: hrev60317 a hrev60523",
-    "resumen": "El informe detalla los cambios y correcciones de errores en Haiku OS entre las revisiones hrev60317 y hrev60523. Se destaca la postura del proyecto frente a las herramientas de IA: rechazan código o reportes redactados por LLM, aunque abordan manualmente los fallos señalados. En el apartado técnico, se introdujo una versión más segura de la API BMessage::Unflatten con verificación de límites de búfer para prevenir desbordamientos, se añadió soporte para atajos de teclado Unicode multibyte en menús, se corrigieron problemas de gestión de memoria (use-after-free y fugas) en componentes como Tracker, BMenuField y el complemento multimedia FFmpeg, además de mejorar el soporte de eventos de ratón en Terminal y la sincronización NTP con precisión de microsegundos.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50897197,
-    "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-    "score": 169,
-    "time": 1797282753,
-    "titulo_es": "Acceso ilegítimo al sistema de información de la Dirección General del Tesoro",
-    "resumen": "La Dirección General del Tesoro de Francia sufrió una intrusión en sus sistemas de información tras la explotación de una vulnerabilidad crítica reciente en un aplicativo de Microsoft. Los equipos técnicos activaron protocolos defensivos y desconectaron preventivamente diversos servicios para contener la amenaza y llevar a cabo investigaciones forenses junto con autoridades de seguridad ministerial.",
-    "categoria": "Ciberseguridad"
-  },
-  {
-    "id": 50893169,
-    "url": "https://gemini.google/overview/agent/",
-    "score": 482,
-    "time": 1797268351,
-    "titulo_es": "Personal, proactivo y potente: el nuevo agente Gemini en una conversación continua",
-    "resumen": "Google introduce las nuevas capacidades de su agente de IA Gemini, permitiendo gestionar flujos de trabajo continuos y asíncronos en una sola conversación. El sistema soporta entrada multimodal (cámara y pantalla), integración nativa con el ecosistema de Google (Gmail, Calendar, Drive) y ejecución de tareas en segundo plano con control supervisado (Human-in-the-Loop) para la confirmación de acciones sensibles como compras, pagos y modificaciones de agenda.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50894248,
-    "url": "https://ethanmarcotte.com/wrote/no-home/",
-    "score": 379,
-    "time": 1797272113,
-    "titulo_es": "La Experiencia del Usuario al Encontrarse con Funciones de Vigilancia No Solicitadas en Software",
-    "resumen": "El artículo narra la experiencia personal del autor al encontrarse inesperadamente con un indicador de micrófono activo dentro de una aplicación de diseño. Inicialmente, el autor experimenta confusión, diagnóstico de posibles errores de interfaz, y pánico ante la implicación de que su audio podría estar siendo grabado y utilizado sin su consentimiento explícito. Tras investigar, descubre que el icono activaba una solicitud de permisos de macOS. La reflexión principal del autor se centra en cómo esta característica, aparentemente trivial, revela las prioridades, decisiones de asignación de recursos y la cultura organizacional del equipo de desarrollo. Critica la tendencia de las aplicaciones a solicitar permisos excesivos y la carga que esto impone al usuario para comprender y gestionar la privacidad de sus datos. En esencia, el texto es una crítica a las características de vigilancia en el software moderno y a la fatiga del usuario resultante de la constante necesidad de auditar y proteger sus interacciones digitales.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50867333,
-    "url": "https://talks.antonz.org/",
-    "score": 17,
-    "time": 1797095887,
-    "titulo_es": "Charlas de conferencias de Go alrededor del mundo",
-    "resumen": "El artículo presenta una colección de charlas de conferencias de Go de diversas sedes como GopherCon EU, GopherCon UK y Gophercamp. Las charlas cubren una amplia gama de temas técnicos dentro del ecosistema de Go, incluyendo rendimiento, concurrencia, compiladores, runtime, lenguaje, arquitectura, seguridad, herramientas, IA/ML, web, aplicaciones, observabilidad, cloud y embebidos. Se detallan los ponentes, la duración de las charlas, las vistas y los temas específicos que abordan, proporcionando un recurso para explorar el conocimiento compartido en la comunidad Go.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50895210,
-    "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
-    "score": 240,
-    "time": 1797275690,
-    "titulo_es": "Mi clave de OpenAI fue robada de mi máquina local y tuve que endurecer mi entorno",
-    "resumen": "El artículo narra la experiencia de un desarrollador que sufrió el robo de su clave de API de OpenAI debido a una mala gestión de la seguridad en su entorno de desarrollo local. El incidente, que resultó en un cargo inesperado de $40 por uso excesivo de la API, se atribuye a la exposición de la clave en un archivo .env. El autor detalla cómo las herramientas de IA, como DeepSeek y LLM routers, al acceder a modelos de lenguaje, pudieron haber leído y expuesto credenciales sensibles. El texto enfatiza la negligencia en la protección de archivos .env, claves SSH, y la ejecución de scripts no verificados. La experiencia subraya la importancia crítica de endurecer los entornos de desarrollo, especialmente al trabajar con agentes de IA que tienen amplios permisos, y de implementar medidas de seguridad robustas para prevenir accesos no autorizados y prevenir el uso indebido de claves de API.",
-    "categoria": "Ciberseguridad"
-  },
-  {
-    "id": 50899093,
-    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-    "score": 69,
-    "time": 1797293128,
-    "titulo_es": "Comprobaciones Independientes de Proyectos Lean Frente a Declaraciones Publicadas",
-    "resumen": "Este artículo detalla los resultados de las comprobaciones independientes realizadas sobre 15 proyectos Lean recibidos el 12 de diciembre de 2026. Los proyectos, que comprenden un total de 100,327 módulos y 14,577,554 líneas de código Lean sobre Mathlib, fueron verificados contra 41 declaraciones publicadas el 7 de diciembre. Las comprobaciones se ejecutaron en entornos aislados (sandboxes) utilizando Claude Code, y los teoremas de cada proyecto se compararon con las declaraciones publicadas y se reconfirmaron por múltiples verificadores de pruebas independientes. Se incluyen enlaces a los resultados, registros y exportaciones, así como información relacionada con marcas de tiempo RFC 3161 para registros, entradas y hashes de exportación, y los archivos fuente Lean originales. El proceso de verificación se centra en la corrección formal de declaraciones matemáticas dentro del framework Lean.",
-    "categoria": "Ciencia y Matematica"
-  },
-  {
-    "id": 50889233,
-    "url": "https://status.hashicorp.com",
-    "score": 599,
-    "time": 1797253139,
-    "titulo_es": "Restauración del servicio HCP Terraform y medidas de seguridad tomadas",
-    "resumen": "Se ha restaurado completamente el servicio de HCP Terraform después de una suspensión. Como medida de precaución, se desactivó la aprobación automática en todas las ejecuciones y espacios de trabajo, requiriendo que los clientes la reactiven manualmente. Se ha ampliado la retención de los registros de auditoría hasta el 28 de diciembre de 2026 para clientes de los niveles Standard y Premium, permitiendo acceso a través de la API de auditoría. Las acciones tomadas incluyen la rotación de credenciales de acceso a la nube, credenciales internas de servicio a servicio, credenciales relacionadas con el control de código fuente y claves de cifrado internas. Se implementaron mejoras en la segmentación de red, políticas de acceso y confianza de servicios, y se reconstruyó la infraestructura de hosting y despliegue. Se eliminaron todos los bots de la organización GitHub de HashiCorp. La investigación concluyó que no hay evidencia de compromiso de las claves de firma, actividad no autorizada de firma de lanzamientos ni manipulación de repositorios o lanzamientos de software (incluyendo Vault, Terraform, Packer, Boundary, Consul, Nomad, Vagrant y sus proveedores asociados). Se verificó la integridad de los canales de lanzamiento oficiales de HashiCorp.",
-    "categoria": "Ciberseguridad"
-  },
-  {
-    "id": 50893962,
-    "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
-    "score": 312,
-    "time": 1797271233,
-    "titulo_es": "Análisis de los tiempos de carga de GTA Online: Un problema de rendimiento del código",
-    "resumen": "El artículo investiga los prolongados tiempos de carga de GTA Online, un problema persistente a pesar de los 7 años desde su lanzamiento. Tras descartar soluciones comunes y confirmar que el problema no se limita a configuraciones de hardware antiguas, el autor utiliza el Administrador de Tareas para identificar un cuello de botella: un solo núcleo de CPU alcanzando el 100% de uso durante 4 minutos mientras el disco y la red tienen poca actividad. Se sospecha de un código ineficiente, posiblemente un error, ya que el uso intensivo se centra únicamente en la CPU. Al carecer del código fuente, se propone el uso de 'stack sampling' con herramientas como Luke Stackwalker (aunque obsoleto) para perfilar el proceso cerrado y analizar las llamadas a funciones, revelando dos cuellos de botella principales. La investigación continúa con el uso de un desensamblador para analizar el código a nivel de máquina.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50893491,
-    "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
-    "score": 239,
-    "time": 1797269431,
-    "titulo_es": "Cómo una pequeña firma de ciberseguridad de Los Ángeles detuvo un ataque global de ransomware",
-    "resumen": "El artículo detalla cómo la firma de ciberseguridad Kryptos Logic, liderada por Salim Neino y con la ayuda del hacker Marcus Hutchins, descubrió un \"interruptor de apagado\" para detener la propagación del ransomware WannaCry en 2017. El incidente puso de manifiesto las vulnerabilidades críticas en la infraestructura informática y la existencia de una industria lucrativa y secreta en torno a las \"vulnerabilidades de día cero\" (zero-days). Estas vulnerabilidades, explotadas por hackers, se venden a agencias de inteligencia y compañías de vigilancia privadas, que las utilizan para crear software espía. A pesar de haber sido aclamado como un salvador de Internet, el artículo revela que Neino y Kryptos Logic se han convertido en proveedores clave en este mercado de exploits, a pesar de las advertencias sobre los peligros de que estas herramientas caigan en manos equivocadas. La investigación, basada en documentos judiciales y registros corporativos, expone cómo esta industria, aunque poco conocida, tiene profundas implicaciones globales, con la firma californiana jugando un papel central en el suministro de exploits de alto valor.",
-    "categoria": "Ciberseguridad"
-  },
-  {
-    "id": 50891904,
-    "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
-    "score": 83,
-    "time": 1797264078,
-    "titulo_es": "Estimación de Memoria de Inferencia para Modelos de IA y Cálculo de KV Cache",
-    "resumen": "El artículo detalla cómo estimar la memoria de GPU necesaria para la inferencia de modelos de lenguaje grandes (LLMs). Explica el cálculo de la memoria requerida para los pesos del modelo, considerando la precisión de los pesos (e.g., BF16, 4-bit) y la diferencia entre GB y GiB. También aborda la memoria del KV cache, que almacena las claves y valores de la atención para secuencias generadas. Se presenta una fórmula para calcular los bytes del KV cache, teniendo en cuenta los elementos cacheados por token, la longitud del contexto, el tamaño del batch y los bits por elemento del cache. Se ilustran ejemplos con modelos como Qwen3 8B y Qwen3 30B-A3B, explicando cómo la precisión del KV cache puede influir significativamente en el uso total de memoria, llegando a ser mayor que la de los pesos en algunas configuraciones de baja precisión. Se menciona la optimización del KV cache en modelos con Grouped-Query Attention (GQA) y cómo esto reduce el número de cabezas de KV.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50894458,
-    "url": "https://arm.jonpalmisc.com/?date=20261214",
-    "score": 752,
-    "time": 1797272929,
-    "titulo_es": "Sitio de documentación de la arquitectura Armv8-A y Armv9-A",
-    "resumen": "El artículo describe un sitio web comunitario que proporciona documentación para las arquitecturas Armv8-A y Armv9-A. Inicialmente amenazado por un aviso de eliminación, el sitio ha sido autorizado para continuar operando gracias al apoyo de la comunidad y la comunicación directa con Arm. El sitio ofrece funcionalidades de búsqueda rápida para instrucciones y registros del sistema, así como la posibilidad de navegación manual. Se menciona que la funcionalidad de búsqueda puede verse afectada si el navegador no soporta WebAssembly o si está deshabilitado.",
-    "categoria": "Hardware"
-  },
-  {
-    "id": 50894740,
-    "url": "https://peachsim.com/why",
-    "score": 184,
-    "time": 1797273956,
-    "titulo_es": "Peach: Un Simulador de iOS y Android de Código Limpio",
-    "resumen": "Peach es un simulador de iOS y Android desarrollado utilizando una metodología de código limpio. Compila aplicaciones no modificadas directamente desde su código fuente contra implementaciones propias de los frameworks de plataforma. Utiliza un motor C++ nativo para el renderizado en macOS, Linux e iOS, y también a través de WebAssembly y WebGPU en el navegador. A diferencia de los simuladores tradicionales que recompilan frameworks de iOS o arrancan imágenes completas de OS, Peach reemplaza la plataforma a nivel de framework. Implementa más de 130 frameworks de Apple (como UIKit, SwiftUI, Core Animation, Foundation) de forma limpia, basándose en documentación pública, bibliotecas de código abierto y comportamiento observado. El simulador está diseñado para ser agnóstico a la arquitectura (64-bit) y maneja la complejidad del dispatch dinámico típico en iOS. Soporta aplicaciones escritas en Swift, Kotlin y React Native (incluyendo módulos nativos), compilando el código fuente y ejecutándolo directamente sin transpilación ni interpretación. Si bien el soporte para iOS está más avanzado, también se está trabajando en la compatibilidad con Android, traduciendo el framework Android View. El objetivo es mantener la consistencia del comportamiento entre diferentes tipos de aplicaciones (Swift, React Native) al compartir la misma capa de framework.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50899739,
-    "url": "https://nu-mcp.nubank.com.br/?lang=en",
-    "score": 21,
-    "time": 1797297842,
-    "titulo_es": "Conecta tu IA al Nubank para Pagar y Organizar tus Finanzas",
-    "resumen": "El artículo describe la integración de la Inteligencia Artificial (IA) con servicios bancarios de Nubank, permitiendo a los usuarios consultar su cuenta y tarjeta, así como iniciar pagos a través de sus IAs autorizadas (como ChatGPT, Claude, Grok Bot, Instinct). El proceso requiere autorización explícita del usuario a través de la aplicación Nubank, donde se definen límites de gasto diario y por transacción. Cada pago iniciado por la IA debe ser aprobado por el usuario, garantizando la seguridad y el control. La IA puede realizar compras vía Pix en tiendas online, pero no puede efectuar transferencias a personas, pagos con tarjeta ni solicitar préstamos. La conexión se realiza mediante plugins o configuraciones de MCP (Modular Communication Protocol) en las herramientas de IA. La función está disponible para clientes Nubank persona física en Brasil y se espera su expansión.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50893397,
-    "url": "https://github.com/gradiated/grad",
-    "score": 181,
-    "time": 1797269106,
-    "titulo_es": "Stack de post-entrenamiento de código abierto para desarrolladores",
-    "resumen": "grad es una plataforma de código abierto diseñada para el post-entrenamiento de modelos de IA, permitiendo a los desarrolladores entrenar, evaluar y desplegar modelos específicos para tareas. Facilita el uso de modelos pequeños y eficientes (con 100M-27B parámetros) que pueden superar a modelos más grandes en tareas específicas con un costo y latencia significativamente menores (hasta 100-1000x más baratos). Esto los hace ideales para casos de uso en producción como enrutamiento de modelos, clasificadores de seguridad, modelos de decisión o generación de embeddings, donde los modelos de frontera serían prohibitivamente caros o lentos. grad ofrece una CLI para gestionar trabajos de entrenamiento y 'recipes' (recetas) predefinidas para aplicar a datos de producción, además de un SDK para automatizar el entrenamiento en CI o en trabajos en segundo plano. Soporta la importación de datos desde diversas fuentes como archivos JSONL/Parquet, Hugging Face, o fuentes de trazas en vivo (Langfuse, Braintrust, PostHog). Permite tanto el entrenamiento local como el auto-alojamiento en Kubernetes, manteniendo los datos y la propiedad de los modelos. La herramienta está en beta activa, con posibles cambios en APIs y flags.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50900996,
-    "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
-    "score": 5,
-    "time": 1797309244,
-    "titulo_es": "Protección Programable de Flujo (PFP) para Mitigación de DDoS en Protocolos Personalizados",
-    "resumen": "El artículo presenta la Protección Programable de Flujo (PFP), una nueva característica de Cloudflare Magic Transit que permite a los clientes protegerse contra ataques DDoS en protocolos personalizados. A diferencia de las soluciones genéricas que tienen visibilidad limitada sobre el tráfico de aplicaciones con protocolos no estándar (como juegos o streaming multimedia), PFP permite a los desarrolladores implementar lógica personalizada en C que se ejecuta en el borde de la red de Cloudflare. Esta lógica, compilada a eBPF, inspecciona cada paquete UDP y decide si debe ser pasado o descartado, basándose en el conocimiento específico del protocolo. La seguridad se garantiza mediante un proceso de verificación estática (PREVAIL) que asegura que el código no acceda a memoria no permitida, que los bucles terminen y que cada ruta de ejecución devuelva un veredicto conocido, junto con aislamiento estricto en tiempo de ejecución. PFP falla de forma abierta, asegurando la disponibilidad del servicio incluso si el programa no se ejecuta.",
-    "categoria": "Ciberseguridad"
-  },
-  {
-    "id": 50873073,
-    "url": "https://fpvsim.com/how-tos/betaflight-hil",
-    "score": 15,
-    "time": 1797139221,
-    "titulo_es": "Modo Hardware-in-the-Loop (HIL) para simulaciones de vuelo con Betaflight y FPVSIM",
-    "resumen": "El artículo detalla la configuración y el uso del modo Hardware-in-the-Loop (HIL) para simular vuelos de drones utilizando una placa controladora de vuelo Betaflight (específicamente STM32F722/F745) y el simulador FPVSIM. En este modo, la placa Betaflight se comunica con el simulador a través de USB, ejecutando sus propios filtros, tasas y PIDs, mientras que el simulador proporciona el entorno virtual (airframe, motores, colisiones). Se explican dos modos de operación: HIL donde la placa Betaflight vuela el quad virtual y actúa como controlador, y un modo donde la placa actúa como joystick para el controlador de vuelo de FPVSIM. Se enfatiza la importancia de respaldar el firmware original y la configuración de la placa antes de flashear el firmware HIL. Se proporcionan instrucciones paso a paso para flashear el firmware específico, configurar el puerto del receptor, verificar los movimientos de los canales y configurar el mixer y los modos de vuelo. También se abordan posibles problemas de conexión y solución de problemas, como el uso de drivers HID y la verificación de cables USB. El objetivo es lograr un bucle de vuelo HIL cerrado donde la placa procesa datos del giroscopio y envía comandos de motor al simulador, midiendo la frecuencia de estos intercambios.",
-    "categoria": "Hardware"
-  },
-  {
-    "id": 50890140,
-    "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
-    "score": 215,
-    "time": 1797257076,
-    "titulo_es": "GPUI Kit 1.0.0: Primera versión estable del kit de interfaz gráfica con enfoque en la compatibilidad y nuevas funcionalidades",
-    "resumen": "GPUI Kit 1.0.0 marca la primera versión estable de este toolkit, introduciendo la compatibilidad con versionado semántico para su API pública a partir de la versión 1.x. Las actualizaciones de GPUI, que pueden modificar la API que GPUI Kit re-exporta, se realizarán en lanzamientos menores. Esta versión migra el backend por defecto de `gpui-pre` a los crates independientes de GPUI 0.3.0, manteniendo `gpui-pre` como un feature que selecciona estos últimos. El backend opcional GPUI Fast se actualiza a 0.1.23. Se añaden funcionalidades significativas como `gpui_kit::driver` para controlar ventanas de aplicaciones remotas, búsqueda de palabras completas, notificación de cambios en la selección de texto, estado de error para campos de formulario, estilos personalizados para botones al ser presionados, un feature para datos de iconos y soporte nativo para `loop()`, `frames()`, `spin()`, drag-and-drop y reporte de tamaño en scripts GPUI Shell. Se mejora la accesibilidad en muchos componentes (nombres, roles, estados, soporte de teclado) y se corrigen errores en el dock, input, renderizador Markdown y layouts RTL. Se incluyen nuevas traducciones al español, árabe, ucraniano, danés y francés. GPUI Kit, originado como la capa de componentes de Longbridge Pro, ahora incluye `gpui-base` (primitivas sin estilo), `gpui-component` (componentes con estilo tipo shadcn), `gpui-kit-assets`, `gpui-webview`, `gpui-fps`, la fachada `gpui-kit` y `gpui-shell`. La versión 1.0 consolida esta superficie de API. No es una actualización completamente libre de cambios desde 0.13, ya que cambia el backend por defecto y realiza correcciones finales en la API (p.ej., `IconName` pasa a ser `#[non_exhaustive]`, `Colorize::mix` pondera los colores consistentemente). Se recomienda revisar los 'Breaking Changes' antes de actualizar. La compatibilidad de la API del Kit depende de GPUI (aún en 0.x), que es re-exportado por `gpui_kit::*` (App, Window, etc.). GPUI Fast es un backend opcional para aplicaciones de alto rendimiento, actualizado a 0.1.23, y es compatible con el Kit, que abstrae las diferencias internas entre backends. Se mencionan a numerosos colaboradores del proyecto.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50899414,
-    "url": "https://hexagonmath.org/2612.01919v1",
-    "score": 25,
-    "time": 1797295337,
-    "titulo_es": "Refutación de la conjetura de Vaught en lógica de primer orden",
-    "resumen": "Este artículo presenta un argumento generado por ChatGPT que demuestra la falsedad de la conjetura de Vaught en lógica de primer orden. Se utiliza un teorema de transferencia de lógica infinitaria para trasladar una contraejemplo existente en ese ámbito a la lógica de primer orden. Se menciona la disponibilidad de una formalización en Lean para quienes deseen verificar los detalles técnicos. El documento original es de difícil lectura, con planes de una versión más accesible.",
-    "categoria": "Ciencia y Matematica"
-  },
-  {
-    "id": 50896194,
-    "url": "https://antcolonysimulation.com/",
-    "score": 136,
-    "time": 1797278688,
-    "titulo_es": "Una colonia de hormigas viva",
-    "resumen": "El artículo describe un sistema simulado de colonia de hormigas donde cada hormiga opera con reglas simples e independientes. El crecimiento y la estructura del nido (habitaciones y senderos) emergen de las interacciones de las hormigas. Se destaca la capacidad de las hormigas para aprender y enseñar habilidades, como pavimentar un suelo, y cómo se visualiza esta transmisión de conocimiento. La interfaz de usuario permite la interacción directa con las hormigas, la observación de sus comportamientos, el control de la velocidad de simulación, la navegación espacial (zoom y paneo) y la selección de elementos. Se mencionan características como el dibujo detallado de las hormigas en niveles de zoom altos y la diferencia con la representación simplificada ('old plain ants'). También se detallan los controles de la interfaz, tanto táctiles como por teclado, para pausar, cambiar la velocidad, enfocar, ver capas de información y navegar. Se incluye un canal de contacto para reportar errores o ideas.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50892409,
-    "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
-    "score": 467,
-    "time": 1797265937,
-    "titulo_es": "Proyecto de Ley TRACE: Propuesta de Identificación para Descarga de Modelos de IA Cubiertos",
-    "resumen": "El artículo discute el proyecto de ley H.R. 11301, conocido como TRACE Act, introducido el 9 de diciembre de 2026. Esta ley propone que los sitios que alojan ciertos modelos de IA (especialmente aquellos de entidades extranjeras consideradas de preocupación y sus derivados) exijan a los usuarios proporcionar datos personales detallados (nombre, país, afiliación, email y teléfono verificados) antes de permitir la descarga. Además, los individuos que suban modelos cubiertos deberán presentar una identificación gubernamental. El proyecto de ley también abarca modelos modificados por fine-tuning, merging o cuantización. Los sitios deberán mantener registros de descargas, incluyendo fecha, hora y dirección IP. Aunque se limitan los usos de estos datos, la propuesta podría dificultar la investigación anónima y el estudio de modelos abiertos. La crítica principal es que, si bien las preocupaciones de seguridad sobre modelos de IA extranjeros son válidas, la identificación generalizada de los usuarios no es la solución adecuada, ya que debería enfocarse en conductas dañinas y proteger el desarrollo y estudio abierto de modelos. Se insta a contactar a los representantes para oponerse al proyecto tal como está redactado y a requisitos similares en otras legislaciones.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50884634,
-    "url": "https://jnkr.tech/blog/unboxed-multiple-returns",
+    "id": 50914441,
+    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
     "score": 24,
-    "time": 1797218029,
-    "titulo_es": "Evitar el Boxing de Múltiples Valores de Retorno con Estilo de Paso de Continuación",
-    "resumen": "El artículo explora una técnica para optimizar el rendimiento en lenguajes que no soportan la devolución directa de múltiples valores. Tradicionalmente, esto requiere 'empaquetar' los valores en una estructura de datos, generando objetos que son posteriormente recolectados por el recolector de basura. La técnica propuesta, aplicable bajo circunstancias específicas donde la función invocada depende de estado local mutable, utiliza el estilo de paso de continuación (CPS) para permitir que la función pasada modifique directamente el estado local de la función contenedora. En lugar de devolver explícitamente múltiples valores, la función pasada recibe continuaciones (funciones) que representan las acciones a realizar con los valores. Esto evita la creación de objetos intermedios en cada invocación, pagando un costo constante por una mejora lineal en el rendimiento, especialmente notable con grandes colecciones. La seguridad del tipo se garantiza mediante genéricos que fuerzan la invocación de al menos una continuación.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50867840,
-    "url": "https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html",
-    "score": 54,
-    "time": 1797098890,
-    "titulo_es": "Creación de un Diodo de Datos Físico con QR-Codes para Transferencia Segura y Desconectada",
-    "resumen": "El artículo detalla un proyecto personal sobre la creación de un diodo de datos físico para transferir información a un ordenador aislado de la red. Utilizando libcimbar para generar códigos QR animados en una pantalla y una webcam en el otro extremo para leerlos, se logró una velocidad de transferencia de aproximadamente 30 kB/s. Este método proporciona una fuerte garantía de que los datos fluyen en una sola dirección, mejorando la seguridad al mantener el ordenador offline y sin dispositivos de almacenamiento externos. El proyecto, aunque sin uso práctico inmediato para la autora, sirvió como un ejercicio de aprendizaje y exploración técnica, evocando la experiencia de computación previa a la era de la conectividad constante. Como aplicación de prueba, se desplegó MonicaHQ en contenedores para gestionar información de contactos en el sistema aislado.",
+    "time": 1797391599,
+    "titulo_es": "Plataformas de ciberataques impulsadas por IA desatan una ola de brechas aprovechando la deuda técnica",
+    "resumen": "Herramientas de penetración autónomas basadas en IA, como ARTEX y sus variantes derivadas, están permitiendo a actores de amenazas ejecutar intrusiones a gran escala sin requerir alta sofisticación técnica ni vulnerabilidades de día cero. Estas plataformas emplean agentes y modelos de lenguaje (LLM) para automatizar el descubrimiento y encadenamiento de malas configuraciones, filtración de credenciales y debilidades en sistemas periféricos o heredados, capitalizando la deuda técnica y la falsa sensación de seguridad de las organizaciones.",
     "categoria": "Ciberseguridad"
   },
   {
-    "id": 50897446,
-    "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
-    "score": 19,
-    "time": 1797283910,
-    "titulo_es": "Cloudflare firma acuerdo de $8.6 mil millones con una empresa de IA para infraestructura de cómputo y servicios en la nube",
-    "resumen": "Cloudflare anuncia un acuerdo estratégico de siete años por más de $8.6 mil millones con una importante empresa de IA de EE. UU. El contrato incluye $7.9 mil millones para infraestructura de cómputo con CPU, esenciales para escalar flujos de trabajo de IA, y una expansión de $750 millones en servicios en la nube. Cloudflare destaca su experiencia en la provisión de infraestructura global a escala, la eficiencia de sus primitivas de cómputo (como Cloudflare Workers) y su arquitectura de seguridad como factores clave para soportar las crecientes necesidades de cómputo de la IA, proyectando que los agentes de IA superarán a los humanos en línea en los próximos cinco años. La compañía estima que el valor anual promedio del contrato será superior a $1.2 mil millones. Se espera que la implementación de la capacidad de cómputo inicial comience a fines del segundo trimestre fiscal de 2027, completándose para fin de año fiscal 2027. El gasto de capital incremental estimado es de $2.3 mil millones, financiado con efectivo y valores disponibles. Este acuerdo subraya la posición de Cloudflare para impulsar la infraestructura del futuro impulsada por IA, manteniendo sólidos unit economics y mejorando su modelo operativo a largo plazo.",
+    "id": 50909348,
+    "url": "https://blog.comma.ai/openpilot1.0/",
+    "score": 656,
+    "time": 1797362076,
+    "titulo_es": "openpilot 1.0: Lanzamiento del modelo de conducción end-to-end tras diez años de desarrollo",
+    "resumen": "openpilot alcanza su versión 1.0 unificando dirección, aceleración y frenado en un único modelo neuronal entrenado de extremo a extremo (end-to-end) con más de 10 millones de minutos de conducción humana real, prescindiendo de reglas explícitas programadas. Esta versión incorpora monitorización del conductor basada en visión por computador con detección permanente de somnolencia y soporte plug-and-play para 335 vehículos. Siendo un proyecto de código abierto, supera en rendimiento dentro de los benchmarks de NVIDIA a otros modelos de conducción punteros como NVIDIA Alpamayo y Qwen-Drive.",
     "categoria": "IA"
+  },
+  {
+    "id": 50911482,
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "score": 260,
+    "time": 1797372440,
+    "titulo_es": "Gemini Decision 2 lidera el Artificial Analysis Decision Index con soporte multimodal nativo",
+    "resumen": "Google DeepMind ha anunciado Gemini Decision 2, una evolución de su modelo de toma de decisiones optimizado para evaluar texto, imágenes, audio, video y PDFs en milisegundos. A diferencia de los modelos generativos tradicionales, procesa múltiples preguntas de opción múltiple, verdadero/falso o rúbricas devolviendo probabilidades en un único paso hacia adelante, con latencias de 120 a 170 ms y soporte para contextos de 256K tokens. Mantiene un coste de $0,10 por millón de tokens de entrada sin cargos por tokens de salida, facilitando tareas masivas de clasificación y auditoría de documentos a escala de producción.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50913048,
+    "url": "https://openintelligence.foundation/protect-open-models/",
+    "score": 443,
+    "time": 1797381417,
+    "titulo_es": "El conocimiento no es contrabando: Llamado a proteger la IA de código abierto",
+    "resumen": "Investigadores, ingenieros y organizaciones solicitan al Congreso de EE. UU. proteger la inteligencia artificial de código abierto y de pesos abiertos frente a recientes propuestas legislativas restrictivas, en particular la Ley TRACE (H.R. 11301). Dicha ley exigiría recopilar información de identificación personal a los usuarios que descarguen o alojen modelos extranjeros. El artículo defiende, apoyándose en precedentes constitucionales de la Primera Enmienda que reconocen al código fuente y a la información como libertad de expresión, que los modelos de IA son arquitecturas computacionales y representaciones matemáticas de conocimiento, por lo que una regulación desmedida amenazaría la innovación independiente, la investigación científica y la competitividad tecnológica.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50913660,
+    "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+    "score": 36,
+    "time": 1797385332,
+    "titulo_es": "ilogs: Compresión práctica de texto basada en modelos de lenguaje para logs de agentes",
+    "resumen": "El artículo presenta ilogs, un sistema de compresión de texto sin pérdida diseñado para abordar el crecimiento explosivo en el volumen de logs generados por agentes de IA. Mediante la co-optimización de un modelo podado derivado de Qwen3-0.6B-Base y un motor de compresión optimizado con técnicas de descompresión especulativa y paralelización, ilogs reduce el tiempo de inferencia de días o semanas a minutos por GB en una GPU, logrando ratios de compresión de 10x y superando de forma eficiente a baselines neuronales previos en logs de codificación.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50911359,
+    "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+    "score": 118,
+    "time": 1797371854,
+    "titulo_es": "OpenAI lanza Skydive: Análisis del modelo de precios y consumo de créditos de su nuevo asistente",
+    "resumen": "El artículo analiza el lanzamiento de Skydive por parte de OpenAI, un asistente de IA capaz de controlar un Mac en tiempo real. Se examina la transición económica de las suscripciones de coste fijo hacia modelos de consumo medido por créditos y tiempo de ejecución. OpenAI unificó los límites de uso entre tareas de razonamiento avanzado y Codex, lo que restringe el uso compartido. A máxima velocidad, el consumo de cómputo adicional puede alcanzar entre 18 y 20 dólares por minuto, evidenciando el elevado coste de despliegue y operación de agentes autónomos avanzados.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50905666,
+    "url": "https://go.dev/blog/llm-era",
+    "score": 356,
+    "time": 1797346427,
+    "titulo_es": "El equipo de Go: Los LLM, la sobrecarga de mantenimiento y la necesidad del juicio humano",
+    "resumen": "El equipo de Go reflexiona sobre el impacto de los modelos de lenguaje (LLM) y agentes de IA en el desarrollo de software. Si bien facilitan la generación de código, han desatado una sobrecarga masiva para los mantenedores de proyectos de código abierto debido a un aluvión de contribuciones superficiales con baja tasa de éxito. El artículo diferencia el 'vibe-coding' (útil en prototipos donde prima la velocidad) del software de infraestructura y misión crítica (como Go), donde la mantenibilidad a largo plazo, la simplicidad y la seguridad son indispensables. Concluye que la revisión humana y el juicio técnico son irreemplazables para balancear la arquitectura y evitar la degradación del código.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50906767,
+    "url": "https://jo3-l.dev/posts/chonky-sdk/",
+    "score": 175,
+    "time": 1797351564,
+    "titulo_es": "Por qué los SDKs de OpenAI y Anthropic inflan los binarios en Go",
+    "resumen": "El autor analiza las causas del tamaño desmesurado de los binarios compilados en Go (superando los 100 MB) al integrar los SDKs oficiales de OpenAI y Anthropic. Se identifican dos problemas técnicos principales: primero, una limitación en el enlazador de Go por la cual el uso de reflexión en tiempo de ejecución (introducido por bibliotecas estándar como 'html/template') deshabilita de forma conservadora la eliminación de código muerto (Dead Code Elimination o DCE) para métodos exportados; segundo, el diseño del código generado en los propios SDKs, que emplea funciones 'init()' para registrar variantes y discriminadores de tipos de unión en tiempo de ejecución, obligando al compilador a enlazar componentes innecesarios en el binario final.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50906148,
+    "url": "https://github.com/tenderlove/zruby",
+    "score": 216,
+    "time": 1797348665,
+    "titulo_es": "Una implementación de Ruby en Zig",
+    "resumen": "ZRuby es una implementación alternativa de Ruby (orientada a Ruby 4.1) escrita en Zig que utiliza el parser Prism y el recolector de basura MMTk. Diseñada con una máquina virtual basada en registros y un compilador optimizador, ZRuby busca ofrecer alto rendimiento en aplicaciones a gran escala mediante compilación AOT y JIT especulativo. Para lograrlo, adopta un enfoque pragmático que sacrifica la compatibilidad con características dinámicas infrecuentes (como alias de eval o binding) a cambio de optimizaciones agresivas en variables locales y generación de código nativo.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50907779,
+    "url": "https://github.com/rfgplk/fibmalloc",
+    "score": 152,
+    "time": 1797355583,
+    "titulo_es": "fibmalloc: un asignador de memoria de ultra baja latencia basado en árboles de Fibonacci",
+    "resumen": "fibmalloc es un asignador de memoria 'header-only' en C++23 diseñado para entornos de alto rendimiento como motores de videojuegos, servidores y nodos de computación. Basado en la biblioteca micron, reemplaza el esquema TLSF y buddy binario tradicional de abcmalloc por ejecuciones de clases de tamaño por worker para objetos pequeños y un algoritmo buddy de Fibonacci para asignaciones a nivel de página, ofreciendo soporte tanto para llamadas explícitas en C++ como para la sustitución de malloc y free en C.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50910904,
+    "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+    "score": 79,
+    "time": 1797369696,
+    "titulo_es": "Declaración de David Baker sobre anomalías en datos de microscopía e investigación de valores generados con NumPy",
+    "resumen": "El investigador David Baker aborda la detección de anomalías en los datos de distribución del tamaño de partículas por microscopía electrónica y de intensidad de fluorescencia en una publicación previa. Su equipo investiga cómo se introdujeron valores sintéticos generados mediante NumPy en el artículo original y presenta una actualización basada en remediciones manuales con ImageJ a partir de 67 micrografías electrónicas, poniendo los datos a disposición para revisión independiente.",
+    "categoria": "Ciencia y Matematica"
+  },
+  {
+    "id": 50873534,
+    "url": "https://blog.lx862.com/blog/2024-05-13-reverse-engineering-a-mouse/",
+    "score": 6,
+    "time": 1797145780,
+    "titulo_es": "Ingeniería inversa de un ratón USB para su configuración en Linux",
+    "resumen": "El autor describe el inicio de un proyecto personal para crear una aplicación de configuración de periféricos en Linux para su ratón gaming (AOC GM110 / Philips SPK9505). Ante la falta de controladores oficiales del fabricante para sistemas Linux, recurre a la captura e inspección de paquetes USB mediante Wireshark y USBPcap en Windows, con el objetivo de realizar ingeniería inversa al protocolo de comunicación del dispositivo y replicar sus funciones de configuración.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50908817,
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+    "score": 83,
+    "time": 1797359768,
+    "titulo_es": "Presentamos Lyria 4: Un Colaborador Musical con IA",
+    "resumen": "El artículo introduce Lyria 4, un nuevo modelo de música de IA diseñado para funcionar como un colaborador en el estudio. A diferencia de modelos anteriores que requerían regeneración completa ante cambios, Lyria 4 planifica la estructura de una canción antes de generarla, entendiendo el audio a nivel de secciones, instrumentos, tempo y letras. Permite a los usuarios construir canciones sobre grabaciones de audio propias, reescribir secciones específicas, intercambiar stems de instrumentos y cambiar el género de una pista sin empezar de cero. El modelo analiza el audio para crear un esquema estructurado y con marcas de tiempo de la canción (intro, verso, coro, etc.), lo que facilita la edición conversacional y la modificación de partes específicas. Soporta la importación de referencias de audio (stems, melodías tarareadas, clips de estilo) para anclar la generación y permite la manipulación de stems controlada por prompts para extraer, reemplazar o reorquestar instrumentos, incluso para crear versiones que conserven las voces originales. Lyria 4 estará disponible en Google Flow Music, Gemini API, Google AI Studio y la aplicación Gemini para suscriptores elegibles de Google AI Ultra.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50901760,
+    "url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
+    "score": 89,
+    "time": 1797317694,
+    "titulo_es": "El Aura de los Violines Stradivarius: Ciencia, Tiempo y Sonido",
+    "resumen": "El artículo explora el concepto de \"aura\" de Walter Benjamin aplicado a los violines Stradivarius, investigando por qué su sonido es tan difícil de reproducir. Se detalla cómo la investigación científica analiza los materiales (madera de abeto alpino de la Pequeña Edad de Hielo, afectada por el Mínimo de Maunder) y los procesos de fabricación (posible uso de químicos como bórax y salmuera para proteger contra gusanos, que accidentalmente mejoraron el sonido). La conclusión sugiere que la combinación única de factores históricos, ambientales y artesanales del siglo XVIII en Cremona, Italia, incluyendo las habilidades de Antonio Stradivari y su familia, hace que la duplicación perfecta del sonido sea prácticamente imposible, destacando la importancia del contexto temporal y espacial para la cualidad única del instrumento.",
+    "categoria": "Ciencia y Matematica"
+  },
+  {
+    "id": 50877143,
+    "url": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/",
+    "score": 72,
+    "time": 1797173876,
+    "titulo_es": "El Problema del Estanque Gaussiano: Longitud Máxima de Secuencia de Movimientos de Ajedrez con Primos Gaussianos",
+    "resumen": "El artículo detalla un avance en el problema del estanque gaussiano, que investiga secuencias de primos gaussianos conectados por pasos de igual distancia sin repetición. Se ha encontrado el ejemplo más largo conocido de una secuencia de 24 pasos utilizando movimientos de ajedrez (distancia \\u221A2) dentro de una distancia de 1.66 x 10^19 del origen. Este hallazgo se basa en investigaciones previas sobre la distribución local de primos gaussianos y formas teóricas como el \"Great Bird\". El autor utilizó código generado por IA (ChatGPT Astra Ultra) para realizar la búsqueda computacional, que se ejecutó eficientemente en hardware de consumo. El código y los detalles del proceso de búsqueda, incluyendo la verificación por un programa separado, están disponibles en GitHub. Se menciona que la secuencia de movimientos de ajedrez más larga teóricamente posible es de 40 movimientos, aunque aún no se ha encontrado un ejemplo real de esta longitud. El trabajo se inspira en el proyecto de fin de carrera del autor hace 48 años, replicando la búsqueda utilizando tecnología moderna y IA.",
+    "categoria": "Ciencia y Matematica"
+  },
+  {
+    "id": 50889673,
+    "url": "https://dhruvahuja.me/posts/python-function-inspection/",
+    "score": 7,
+    "time": 1797255122,
+    "titulo_es": "Análisis de código fuente para la seguridad de ejecución de funciones Python",
+    "resumen": "El artículo explora la creación de un verificador de políticas simple que analiza el código fuente de funciones Python para determinar si son seguras para su ejecución. Se enfoca en el uso de Abstract Syntax Trees (AST) para inspeccionar llamadas a funciones, incluyendo la resolución de nombres, importaciones y alias. El objetivo es identificar y bloquear llamadas a funciones restringidas, como las que interactúan con el sistema operativo (ej. os.listdir), incluso cuando se llaman indirectamente a través de otras funciones o mediante importaciones locales. Se discuten las limitaciones inherentes a este enfoque, como la modificación dinámica del código y la ejecución en tiempo de ejecución, y se aborda el desafío de rastrear llamadas recursivas y referencias a funciones externas.",
+    "categoria": "Ciberseguridad"
+  },
+  {
+    "id": 50906026,
+    "url": "https://github.com/cleett/amda",
+    "score": 117,
+    "time": 1797348110,
+    "titulo_es": "Pila de computación AMD GPU compatible con CUDA en Rust puro",
+    "resumen": "AMDA es un runtime de GPU escrito íntegramente en Rust, con un tamaño muy reducido (10.04 MiB) y dependencias mínimas (solo la biblioteca estándar de Rust). Permite ejecutar binarios CUDA no modificados directamente en GPUs AMD. Interactúa directamente con el driver de Linux /dev/kfd para gestionar colas HSA AQL y la comunicación PCIe P2P (xGMI), reemplazando las pesadas pilas de software como ROCm. Soporta la compatibilidad con las versiones 12/13.5 de CUDA, incluyendo bibliotecas como cuBLAS, cuBLASLt, NCCL (libnccl.so.2) y NVML. Está diseñado para funcionar en una amplia gama de arquitecturas de AMD, desde CDNA (gfx908, gfx90a, gfx942 - MI300X, MI325X) hasta RDNA2/3/3.5/4 (gfx1030, gfx1100–1103, gfx1150/1151, gfx1200/1201), sin listas de permitidos para GPUs específicas. El proyecto enfatiza la ausencia de dependencias externas, la facilidad de compilación cruzada y la ejecución de pruebas exhaustivas. Se destaca su capacidad para construir bibliotecas compartidas de C y ejecutar ejemplos como Mini-LLM, que involucran funciones de bajo nivel como cudaMallocHost, cublasSgemm_v2, NVML y compilación de PTX con nvcc. AMDA se presenta como un proyecto de código abierto independiente, con licencia Apache 2.0.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50905672,
+    "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+    "score": 118,
+    "time": 1797346442,
+    "titulo_es": "La Sorprendente Efectividad de Eliminar Pesos en LLMs Post-Entrenamiento",
+    "resumen": "El artículo discute una técnica de ajuste fino para Modelos de Lenguaje Grandes (LLMs) llamada 'Deletion Tuning', que consiste en eliminar selectivamente algunos pesos de las redes de retroalimentación (feed-forward networks) dentro de los bloques Transformer. A diferencia del ajuste fino completo (FFT) o LoRA, esta técnica aprende máscaras (o bits-masks) que, al ser aplicadas a los pesos de las capas de activación (gate weights), permiten modificar el comportamiento del modelo de manera eficiente y compacta. Sorprendentemente, esta eliminación de pesos, que puede ser tan escasa como el 0.05% de los pesos totales, demuestra ser efectiva para mejorar el rendimiento en tareas específicas, manteniendo al mismo tiempo la robustez del modelo base. La investigación sugiere que la eliminación de pesos actúa suprimiendo comportamientos indeseados sin afectar drásticamente la estructura general del modelo. Aunque la ubicación de los pesos a eliminar parece ser más crucial que los pesos exactos, la técnica ofrece una alternativa prometedora para la adaptación de LLMs.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50910359,
+    "url": "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
+    "score": 53,
+    "time": 1797366896,
+    "titulo_es": "Detector de Microscopio Electrónico Desarrollado en Cornell se Convierte en Producto Comercial",
+    "resumen": "El artículo describe la comercialización del EMPAD-G2, un detector de electrones de segunda generación desarrollado en Cornell. Este dispositivo, que funciona como una cámara de alta velocidad para electrones capturando 10,000 imágenes por segundo con sensibilidad de electrón único, permite obtener imágenes atómicas a resolución récord. Utiliza la técnica 4D-STEM para registrar la dispersión de electrones tras pasar por una muestra, reconstruyendo su estructura con gran precisión, limitada por la mecánica cuántica. Las mejoras clave del G2 incluyen una velocidad hasta 20 veces mayor y la capacidad de manejar señales mucho más intensas (6 mil millones de electrones por segundo frente a 10 millones del G1), además de capturar simultáneamente señales brillantes y débiles sin 'bloom'. Estas capacidades son cruciales para técnicas como la electron ptychography y para mitigar el movimiento de la muestra a escala atómica. El EMPAD-G2, resultado de la colaboración entre los grupos de David Muller y Sol M. Gruner, se ha licenciado a Thermo Fisher Scientific, evidenciando un avance significativo en hardware para microscopía electrónica con aplicaciones en biología e ingeniería.",
+    "categoria": "Hardware"
+  },
+  {
+    "id": 50857466,
+    "url": "https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings",
+    "score": 66,
+    "time": 1797015605,
+    "titulo_es": "La arquitectura del código para una traducción precisa",
+    "resumen": "El artículo destaca la importancia de estructurar el código de manera que no restrinja el flujo natural del lenguaje humano para lograr una traducción precisa. Argumenta que fragmentar el contenido en unidades pequeñas para la localización técnica, similar a la estructura del inglés, dificulta la labor de los traductores y compromete la exactitud. La solución propuesta es mantener las frases completas o unidades de significado coherentes dentro del código, permitiendo que los traductores las interpreten y traduzcan como unidades completas, asegurando así una mayor fidelidad y fluidez en las traducciones entre diferentes idiomas. Esto implica un cambio arquitectónico en la forma en que se manejan las cadenas de texto localizadas en el codebase.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50888524,
+    "url": "https://plus.maths.org/trisecting-angle-origami",
+    "score": 15,
+    "time": 1797248626,
+    "titulo_es": "La Trisectriz de Origami: Una Solución Geométrica al Problema de la Trisectriz del Ángulo",
+    "resumen": "El artículo aborda el problema clásico de la trisectriz del ángulo, un desafío matemático que se remonta a la antigua Grecia y que fue demostrado como imposible de resolver utilizando únicamente regla y compás por Pierre Wantzel en 1837. Se explica que la imposibilidad radica en la equivalencia del problema con la solución de ciertas ecuaciones cúbicas que no son constructibles con las herramientas euclidianas. Sin embargo, el artículo presenta una solución práctica a través de la origami (papiroflexia). Detalla un procedimiento paso a paso que utiliza pliegues de papel, inspirados en los axiomas de la origami, para lograr la trisectriz de un ángulo. Se describe cómo marcar el ángulo, realizar pliegues paralelos, ajustar puntos a líneas y finalmente crear un pliegue que permite dividir el ángulo en tres partes iguales, demostrando que la origami es una herramienta más potente que la regla y el compás para este problema específico.",
+    "categoria": "Ciencia y Matematica"
+  },
+  {
+    "id": 50903585,
+    "url": "https://jonathannen.com/principles-of-loop-engineering/",
+    "score": 541,
+    "time": 1797334541,
+    "titulo_es": "Ingeniería de Bucles para la Autonomía de la IA",
+    "resumen": "El artículo describe el concepto de 'Loop Engineering', un enfoque para permitir que la Inteligencia Artificial (IA) trabaje de forma autónoma mediante bucles de retroalimentación. Estos bucles implican que la IA evalúe sus propios resultados, realice correcciones y repita el proceso. Los principios clave para la implementación exitosa incluyen una comprensión clara del objetivo medible o observable, tolerancia a regresiones controladas y la capacidad de probar, controlar y revertir cambios. Se enfatiza la importancia de la adaptabilidad sobre la corrección estricta y la meta-estabilidad del sistema. La gestión práctica de estos bucles se aborda a través de la 'contrapresión' (backpressure) para evitar la sobrecarga de revisiones de código (PRs), estableciendo límites en las PRs abiertas por bucle para pausar la operación si se excede un umbral. Se introduce el concepto de 'automerge' como objetivo para aumentar el rendimiento (throughput), que se calcula en función de la capacidad de revisión humana y la tasa de automerge. Se discute que a medida que la tasa de automerge se acerca al 100%, otros cuellos de botella como la velocidad de CI/CD y la capacidad de absorción del usuario se vuelven limitantes. Se introduce la idea de mantener un 'flex' en el sistema, permitiendo la generación de un número significativo de PRs sin estar constantemente atado al sistema. Se aborda el problema de la oscilación y las dependencias cíclicas entre bucles, sugiriendo que los bucles se modelen como un grafo acíclico dirigido (DAG) donde las salidas fluyen de un agente a otro sin retroceder. Se presentan ejemplos como la investigación de palabras clave y se discuten las dificultades en la aplicación a la ingeniería de software, sugiriendo el uso de conflictos de fusión como indicador de problemas de propiedad y oscilación.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50909809,
+    "url": "https://rewind.haveibeenpwned.com/",
+    "score": 70,
+    "time": 1797364347,
+    "titulo_es": "Rewind: Línea de tiempo de brechas de datos de Have I Been Pwned usando fragmentos de URL",
+    "resumen": "El artículo describe Rewind, una herramienta que genera una línea de tiempo de brechas de datos públicas de Have I Been Pwned (HIBP). Utiliza fragmentos de URL codificados (los primeros 6 caracteres de un hash SHA-256 codificado en Base64URL de cada nombre de brecha) para representar las brechas incluidas. El navegador del usuario descarga el catálogo completo de brechas de HIBP y genera localmente los códigos para compararlos con los del fragmento de la URL, evitando solicitudes individuales de registros o logos. Es importante destacar que estos códigos no están encriptados y la combinación de ellos puede identificar las brechas a las que un usuario está asociado. El artículo también menciona el uso de GPT-6.3 Astra en GitHub Copilot para el desarrollo del sitio y Suno para la generación de música instrumental, indicando que estos modelos de IA no reciben datos del usuario. La herramienta no busca direcciones de correo electrónico y la presencia de un tipo de dato en una brecha no garantiza que estuviera en todos los registros.",
+    "categoria": "Ciberseguridad"
+  },
+  {
+    "id": 50865383,
+    "url": "https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly",
+    "score": 61,
+    "time": 1797081787,
+    "titulo_es": "La Controversia de la Detección de Escritura IA: Cómo Replicar Herramientas Como Pangram",
+    "resumen": "El artículo aborda la paradoja de la percepción pública y el uso de la escritura generada por IA, que genera tanto rechazo como popularidad. Se centra en la controversia en torno a la detección de IA, destacando la herramienta Pangram y explicando cómo replicarla. El proceso implica la creación de un conjunto de datos balanceado con texto humano (preferiblemente anterior a noviembre de 2022 para asegurar su origen) y texto generado por IA (creado mediante prompts basados en metadatos de texto humano). Posteriormente, se entrena un clasificador binario, como un modelo BERT fine-tuneado, para distinguir entre ambos tipos de texto. El autor detalla su propia experiencia replicando Pangram con un presupuesto limitado, creando 'Wizard Boxer', un modelo que demuestra altas tasas de detección con un modesto coste y recursos computacionales accesibles, aunque con una ligera diferencia en la tasa de falsos positivos comparada con Pangram.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50870561,
+    "url": "https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/",
+    "score": 54,
+    "time": 1797115076,
+    "titulo_es": "SoundSource 6.3: Adaptación a los cambios de permisos de macOS y mejora de funcionalidades",
+    "resumen": "El artículo detalla el lanzamiento de SoundSource 6.3, una actualización significativa centrada en la adaptación a los cambios recientes en el sistema de permisos de macOS 27.3. Específicamente, Apple ha modificado los permisos 'Full Disk Access' y 'Accessibility' con el objetivo de mejorar la seguridad. SoundSource dependía del framework de 'Accessibility' para sus funciones de AirPlay streaming y Super Volume Keys. Ante el diálogo de permiso de 'Accessibility' que Apple ha hecho más restrictivo y alarmante para el usuario, el equipo de SoundSource ha trabajado para eliminar la dependencia de este permiso. La función 'Super Volume Keys' ha sido rediseñada para no requerir ningún permiso especial, habilitándose automáticamente. Para la funcionalidad de AirPlay, se ha introducido una nueva aplicación auxiliar, 'AirPlay Helper', que requiere un permiso más específico y menos intrusivo para el usuario, evitando el diálogo de advertencia general. Aunque la concesión de este permiso para 'AirPlay Helper' sigue siendo un proceso algo engorroso, se proporciona una guía para facilitar la experiencia del usuario.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50906326,
+    "url": "https://arxiv.org/abs/2612.19018",
+    "score": 53,
+    "time": 1797349466,
+    "titulo_es": "arXivLabs: Colaboración y Desarrollo de Nuevas Funciones en arXiv",
+    "resumen": "El artículo describe arXivLabs, un marco de trabajo que permite a colaboradores externos desarrollar y compartir nuevas funcionalidades directamente en el sitio web de arXiv. Se enfatiza la adhesión de los colaboradores a los valores de arXiv de apertura, comunidad, excelencia y privacidad de datos del usuario. Se invita a individuos y organizaciones con ideas para mejorar la experiencia de la comunidad de arXiv a explorar más sobre arXivLabs.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50870960,
+    "url": "https://www.sarsen.org/2026/09/historic-englands-photos-didnt-vanish.html",
+    "score": 42,
+    "time": 1797117739,
+    "titulo_es": "La Guía Obsesiva de un Contrario sobre la Última Investigación de Stonehenge",
+    "resumen": "El artículo detalla cómo Historic England (HE) perdió el acceso público a un vasto archivo de imágenes, incluidas fotografías aéreas y de edificios catalogados, debido a la quiebra de su proveedor de servicios de visualización, SmartFrame Technologies Limited. SmartFrame ofrecía funciones de DRM como zoom, protección contra clics derechos y bloqueo de capturas de pantalla, lo que impidió el acceso a las imágenes cuando la empresa entró en administración. HE gastó más de 100,000 libras esterlinas en la licencia de SmartFrame durante varios años, y ahora se enfrenta a un largo proceso para restaurar el acceso, prometiendo inicialmente vistas previas de baja resolución mientras busca una solución a largo plazo. El artículo también menciona una interrupción similar con el cambio al nuevo Heritage Gateway, que rompió los enlaces URL estables anteriores. El problema central es la dependencia de un servicio de terceros para un archivo público nacional, lo que resultó en la pérdida de acceso cuando ese tercero falló. Además, el artículo critica la estrategia de HE al utilizar tecnología DRM en imágenes cuyo derecho de autor ya había expirado o pertenecía al dominio público, incurriendo en costos significativos sin un beneficio claro y, en cambio, creando una barrera para el público.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50893021,
+    "url": "https://dram.page/p/allkeysgenerator-weak/",
+    "score": 10,
+    "time": 1797267852,
+    "titulo_es": "Análisis de la generación y patrones de claves de cifrado débiles",
+    "resumen": "El artículo investiga un conjunto de claves de cifrado de 128 bits encontradas en Pastebin.com, las cuales exhiben una generación no aleatoria y patrones predecibles. Se observa que las claves se construyen utilizando un ciclo de 66 caracteres y operaciones aritméticas simples (suma de 34 o 35 en índices de caracteres dentro de este ciclo). Este patrón débil, lejos de la aleatoriedad criptográfica esperada, sugiere que las claves generadas por el sitio allkeysgenerator[.]com son inseguras y deben ser rotadas inmediatamente, asumiendo que ya están comprometidas. Se recomienda generar claves localmente y de forma segura.",
+    "categoria": "Ciberseguridad"
+  },
+  {
+    "id": 50899404,
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "score": 906,
+    "time": 1797295310,
+    "titulo_es": "GPT-6.3 Astra de OpenAI: Animación y Modelado 2D/3D mediante Generación de Código y Imágenes",
+    "resumen": "El artículo detalla las impresionantes capacidades de animación y modelado 2D/3D del modelo GPT-6.3 Astra de OpenAI. Astra genera animaciones combinando su modelo de generación de imágenes estáticas (probablemente ChatGPT Images 2.6) para crear imágenes de referencia con código personalizado. En un ejemplo específico, Astra utilizó el `image_gen` tool para producir imágenes basadas en prompts detallados y luego escribió un motor de animación en C++ para crear un video de 30 segundos. El proceso incluyó la generación de imágenes en formato tríptico, la animación de estas imágenes mediante código C++ (con módulos específicos para simulación de fluidos, generación de monedas y animación de ciclismo), la síntesis de voz utilizando CMU Flite y la composición musical con Python y FluidSynth. El modelo también demostró humor y la capacidad de integrar contexto de conversaciones previas de forma invisible a través de la función de memoria de ChatGPT, lo que le permitió personalizar la animación basándose en la afinidad del usuario por los \"pelícanos en bicicleta\".",
+    "categoria": "IA"
+  },
+  {
+    "id": 50907117,
+    "url": "https://kybersql.com/whitepaper",
+    "score": 54,
+    "time": 1797352920,
+    "titulo_es": "Diseño de una extensión de Postgres con invalidación de rango de índice, decodificación lógica en proceso y actualizaciones de fila única respaldadas por el ejecutor",
+    "resumen": "Kyber es una extensión de PostgreSQL para convertir consultas SELECT deterministas en consultas en vivo, incluyendo joins, agregados, CTEs y funciones de ventana. A diferencia de las soluciones tradicionales que implican polling o replicación externa, Kyber se instala como una extensión C dentro de una instancia de PostgreSQL sin modificar. Registra los rangos de índice y las claves de fila que una consulta lee, decodifica el WAL (Write-Ahead Log) en proceso para ignorar commits irrelevantes y transmite diferencias de fila a través de conexiones estándar, respetando las políticas de rol y RLS de cada suscriptor. Soporta suscripciones a través de conexiones PostgreSQL ordinarias, utilizando una cola de memoria compartida dinámica para la comunicación. Un worker de fondo dentro de PostgreSQL procesa las solicitudes de suscripción, ejecuta la consulta capturando sus patrones de escaneo y filas devueltas, y envía los resultados iniciales y las actualizaciones posteriores. Las actualizaciones de fila se basan en hashes y se comparan con el estado anterior para enviar cambios mínimos. Las consultas se reevalúan solo si las filas que leen se ven afectadas por un commit. Kyber maneja la consistencia de lectura a través de `live.awaitTxId(txid)` y `live.sync()`, y permite la recuperación automática tras reinicios o desconexiones. La extensión sobrescribe el hook `ExecutorStart_hook` para capturar de manera precisa y en tiempo de ejecución los patrones de acceso a datos de las consultas, superando las limitaciones del análisis estático de SQL o `EXPLAIN`.",
+    "categoria": "Desarrollo de Software"
   }
 ]
