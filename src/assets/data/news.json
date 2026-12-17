@@ -1,272 +1,227 @@
 [
   {
-    "id": 50921547,
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-    "score": 441,
-    "time": 1797437008,
-    "titulo_es": "Gemini Titanium: Nuestro modelo de ciberseguridad de frontera para la ciberdefensa",
-    "resumen": "Google DeepMind presenta Gemini Titanium, un modelo de inteligencia artificial especializado en ciberdefensa y diseñado para responder al aumento de ciberataques asistidos por agentes autónomos. Titanium cubre siete áreas clave: descubrimiento de vulnerabilidades, explotación controlada, pentesting, generación de parches, ingeniería inversa de malware, asistencia en operaciones de seguridad y red teaming de IA. Durante su fase preliminar de pruebas de 48 horas, investigadores descubrieron y reportaron más de 100 vulnerabilidades zero-day en sistemas críticos. Debido a su naturaleza de uso dual y alta criticidad, su acceso se gestiona de forma estricta mediante el nuevo nivel Fairwind Beacon para operadores de infraestructura crítica, entidades gubernamentales aliadas e investigadores de seguridad autorizados.",
+    "id": 50936130,
+    "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+    "score": 68,
+    "time": 1797517322,
+    "titulo_es": "Vulnerabilidad de inyección de comandos en PHP mediante el manejo de caracteres multibyte",
+    "resumen": "Se describe una vulnerabilidad en las funciones de escape de PHP (escapeshellcmd, escapeshellarg y el quinto argumento de mail()) donde los metacaracteres de la shell pueden ser emitidos sin escapar si coinciden con bytes válidos de secuencias multibyte según la configuración regional (LC_CTYPE), como GBK, Big5 o GB18030. La discrepancia entre cómo PHP y la shell receptora (o cmd.exe en Windows) decodifican los caracteres permite que bytes de escape (como barras invertidas o comillas) sean consumidos como bytes de cola, dejando expuestos operadores de comando y facilitando la ejecución remota de código arbitrario. La solución implementada desacopla la concordancia de codificaciones entre PHP y la shell mediante un escape byte a byte y la inserción de comillas vacías intermedias para evitar la absorción de caracteres delimitadores.",
     "categoria": "Ciberseguridad"
   },
   {
-    "id": 50921788,
-    "url": "https://www.allstate.com/serviceupdate",
-    "score": 252,
-    "time": 1797438123,
-    "titulo_es": "Declaración de Allstate sobre ciberataques continuos impulsados por IA e impacto en sus sistemas",
-    "resumen": "Allstate reportó haber sufrido ciberataques continuos mediante herramientas avanzadas de inteligencia artificial diseñadas para vulnerar y desactivar su infraestructura tecnológica. Como medida de contención y fortalecimiento de sus defensas, la compañía ejecutó interrupciones controladas y rotativas de sus sistemas operativos, afectando temporalmente la atención al cliente. Para mitigar el impacto, activaron planes de contingencia operativa, ofrecieron compensaciones económicas a los asegurados perjudicados y manifestaron su postura a favor de una regulación estricta del uso de la IA frente al incremento proyectado de amenazas cibernéticas.",
+    "id": 50936753,
+    "url": "https://opencode.ai/changelog/v2.6.0",
+    "score": 8,
+    "time": 1797519666,
+    "titulo_es": "OpenCode Desktop migra de Electron a Rust con Rune: hasta 100x más rápido, plugins sin compilación y mejoras en subagentes",
+    "resumen": "OpenCode Desktop ha sustituido su arquitectura basada en Electron y SolidJS por Rust sobre Rune, logrando un uso de memoria de hasta solo 40 MB de CPU y 90 MB de GPU, y un rendimiento sustancialmente superior. La versión introduce un sistema de extensiones en JavaScript nativo sin compilación, un panel renovado para gestionar y depurar automatizaciones en caliente, y compactación automática de contexto para modelos de ventana amplia como Claude y GPT. Asimismo, amplía las capacidades de IA permitiendo anidamiento de subagentes, integración predeterminada con servidores MCP y LiteLLM, navegación mediante pestañas desacoplables, un navegador web integrado en sandbox y actualizaciones mediante deltas binarios.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50926931,
+    "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+    "score": 677,
+    "time": 1797458748,
+    "titulo_es": "Windscribe abandona Canadá para preservar la privacidad de sus usuarios tras la aprobación del proyecto de ley C-22",
+    "resumen": "El proveedor de VPN Windscribe ha anunciado el traslado de su sede fuera de Canadá debido a la promulgación del proyecto de ley C-22 (Ley de Acceso Legal). Esta legislación faculta al gobierno canadiense a exigir a las empresas la retención de hasta seis meses de metadatos de los usuarios bajo órdenes de estricta confidencialidad (gag orders). Para evitar comprometer su política estricta de cero registros (no-logs) y proteger la confidencialidad de más de 115 millones de usuarios, la compañía ha decidido relocalizar sus operaciones legales e infraestructura principal a una jurisdicción con leyes de privacidad más robustas antes de que las directivas técnicas de la nueva ley entren en vigor.",
     "categoria": "Ciberseguridad"
   },
   {
-    "id": 50920167,
-    "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-    "score": 282,
-    "time": 1797431354,
-    "titulo_es": "Micron y Apple amplían su alianza con memoria fabricada en EE. UU.",
-    "resumen": "Micron Technology y Apple formalizaron acuerdos estratégicos que contemplan compromisos financieros directos de aproximadamente 8.500 millones de dólares para el suministro de memoria destinada a los módems celulares 5G propietarios de Apple. El componente se basará en la tecnología de proceso 1α (1-alfa) de Micron, marcando la primera producción nacional de DRAM LPDDR5X en Estados Unidos dentro de la planta de Manassas, Virginia, con un inicio de producción previsto para 2028.",
-    "categoria": "Hardware"
+    "id": 50900902,
+    "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+    "score": 203,
+    "time": 1797308448,
+    "titulo_es": "Notas de publicación de FreeBSD 15.2-RELEASE: Avisos de seguridad y erratas",
+    "resumen": "Compilación detallada de los avisos de seguridad y correcciones de erratas incorporados en FreeBSD 15.2-RELEASE desde la versión 15.1. El documento expone múltiples vulnerabilidades críticas en el núcleo y subsistemas clave, tales como fallos de tipo 'use-after-free' en llamadas al sistema de descriptores de archivos y la pila TCP RACK, desbordamientos de búfer y de pila en FUSE y libcasper, ejecución remota de código en el instalador vía escaneo Wi-Fi, escalada local de privilegios mediante condiciones de carrera en execve(2) y bypasses de protecciones como ASLR.",
+    "categoria": "Ciberseguridad"
   },
   {
-    "id": 50920909,
-    "url": "https://github.com/saadkamal/opensky",
-    "score": 249,
-    "time": 1797434346,
-    "titulo_es": "Opensky: La alternativa de código abierto a OpenAI Skydive para macOS, Windows y Linux",
-    "resumen": "Opensky es un agente de escritorio basado en inteligencia artificial, de código abierto y multiplataforma (macOS, Windows y Linux), capaz de controlar el sistema mediante comandos de voz o texto. Permite interactuar con la interfaz gráfica ejecutando acciones como clics, desplazamiento y apertura de aplicaciones. Admite integración con modelos en la nube como ChatGPT o Gemini Live, así como ejecución local y privada offline mediante Ollama y Whisper.",
-    "categoria": "IA"
+    "id": 50936494,
+    "url": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
+    "score": 11,
+    "time": 1797518710,
+    "titulo_es": "El proyecto de ley C-22 de Canadá y los riesgos de ciberseguridad por la retención obligatoria de metadatos",
+    "resumen": "La aprobación del proyecto de ley C-22 en Canadá establece un marco de acceso legal que faculta al gobierno para exigir a los proveedores la retención de hasta seis meses de metadatos de los usuarios, incluyendo información que actualmente no se almacena. Como consecuencia directa, el proveedor de VPN Windscribe anunció el traslado de su sede fuera del país para evitar órdenes secretas de recopilación. Expertos y evaluaciones del Centro Canadiense de Ciberseguridad advierten que concentrar este volumen de datos de señalización, geolocalización y dispositivos crea un objetivo de alto valor para actores de amenazas estatales (como el grupo chino Salt Typhoon), amplificando severamente el impacto y la superficie de ataque ante incidentes de seguridad e interceptaciones no autorizadas.",
+    "categoria": "Ciberseguridad"
+  },
+  {
+    "id": 50928992,
+    "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+    "score": 261,
+    "time": 1797469928,
+    "titulo_es": "Historial de versiones y notas de lanzamiento de PgBouncer",
+    "resumen": "Registro cronológico de lanzamientos del gestor de conexiones PgBouncer para PostgreSQL. Se destacan correcciones críticas de seguridad como CVE-2025-12819 (inyección SQL arbitraria mediante search_path durante la autenticación) y CVE-2021-3935 (inyección de comandos en conexiones TLS no autenticadas), además de la incorporación de soporte para LDAP, prepared statements y ajustes de comportamiento en server_reset_query para modos de pooling por transacción.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50901811,
+    "url": "https://plus.maths.org/topology-music-m-bius-strip",
+    "score": 53,
+    "time": 1797318110,
+    "titulo_es": "Topología de superficies en los cánones de Bach, I: La cinta de Möbius",
+    "resumen": "El artículo explora la intersección entre la música y la topología matemática, modelando partituras musicales como variedades bidimensionales donde los ejes representan tono y tiempo. A través del análisis de repeticiones y cánones simétricos de Johann Sebastian Bach (específicamente de las Variaciones Goldberg con inversiones melódicas), se demuestra cómo las estructuras musicales periódicas y con simetrías pueden interpretarse topológicamente como cilindros o cintas de Möbius.",
+    "categoria": "Ciencia y Matematica"
   },
   {
     "id": 50921804,
     "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-    "score": 127,
+    "score": 569,
     "time": 1797438197,
-    "titulo_es": "Cómo la trayectoria actual de la IA socava décadas de investigación sobre la resolución efectiva de problemas",
-    "resumen": "A partir de su intervención en NeurIPS, Rachel Thomas sostiene que el paradigma dominante en el desarrollo de modelos de inteligencia artificial contradice décadas de investigación empírica sobre resolución de problemas. Mientras que los modelos actuales de IA están optimizados para procesar problemas rígidamente definidos y escupir soluciones, estudios históricos en arte, biología molecular y diseño demuestran que la fase más crítica y predictora de éxito es la formulación y hallazgo del problema adecuado ('problem finding'). El enfoque contemporáneo de la IA descuida la coevolución iterativa entre el espacio del problema y el espacio de la solución.",
+    "titulo_es": "Cómo la trayectoria actual de la IA socava décadas de investigación sobre la resolución eficaz de problemas",
+    "resumen": "El artículo, basado en una ponencia en NeurIPS, argumenta que el enfoque actual en el entrenamiento y uso de modelos de IA contradice décadas de investigación sobre la resolución de problemas. La investigación en campos como el arte, la biología molecular y el diseño industrial demuestra que la parte más difícil de resolver problemas no es la solución en sí, sino la identificación y formulación del problema correcto. Ejemplos como el estudio de Getzels y Csikszentmihalyi con estudiantes de arte, y estudios en biología molecular y diseño industrial, ilustran que dedicar tiempo a explorar y reformular el problema, en lugar de apresurarse a encontrar una solución a un problema bien definido, conduce a resultados más innovadores y exitosos a largo plazo. La IA actual, centrada en la optimización de soluciones para problemas bien definidos, ignora la importancia crítica del 'descubrimiento de problemas'.",
     "categoria": "IA"
   },
   {
-    "id": 50922922,
-    "url": "https://github.com/kaicianflone/LoomNano",
-    "score": 19,
-    "time": 1797442807,
-    "titulo_es": "Tres pequeños transformers entrenados desde cero para tareas de dígitos y predicción de caracteres en inglés",
-    "resumen": "Presentación de LoomNano, un proyecto que implementa tres modelos transformer compactos entrenados desde cero con capas estándar de Llama y pesos FP32, optimizados para inferencia en CPU y navegadores sin conexión a internet. Destaca el modelo LoomNano-100K, capaz de resolver tareas aritméticas como ordenamiento y suma de dígitos con un 100% de acierto en su suite de pruebas, junto con dos modelos de predicción de texto a nivel de carácter comparados contra arquitecturas GRU y GPT-style. El proyecto incluye código fuente completo para generación de datos, entrenamiento y demostraciones locales reproducibles en Python 3.12.",
+    "id": 50920167,
+    "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+    "score": 504,
+    "time": 1797431354,
+    "titulo_es": "Micron y Apple expanden su asociación con memoria fabricada en América",
+    "resumen": "Micron Technology y Apple han anunciado un acuerdo estratégico para expandir su colaboración, centrándose en el desarrollo de una solución de memoria para integrarse en los módems celulares 5G desarrollados internamente por Apple. Este acuerdo implica compromisos financieros directos de aproximadamente $8.5 mil millones, destinados a la compra de productos de memoria de la planta de Micron en Manassas, Virginia. La memoria se fabricará utilizando la tecnología de proceso 1α (1-alpha) de Micron, lo que marcará la primera producción de LPDDR5X en Estados Unidos y la DRAM de baja potencia más avanzada fabricada a nivel nacional. La producción está programada para comenzar en 2028 y continuar más allá de 2030. Micron invertirá más de $1 mil millones para expandir su capacidad en Manassas, elevando su inversión total en Virginia a más de $3.5 mil millones en varios años y apoyando más de 3,100 empleos directos en manufactura y comunidad. Esta iniciativa se alinea con el objetivo de Apple de construir una cadena de suministro de semiconductores doméstica de extremo a extremo y forma parte de su programa de Manufactura Americana (AMP).",
+    "categoria": "Hardware"
+  },
+  {
+    "id": 50932698,
+    "url": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/",
+    "score": 45,
+    "time": 1797495949,
+    "titulo_es": "Un Bug de Red que Provocaba Incendios y Exigía Complicada Solución con Hardware Específico",
+    "resumen": "El artículo describe un incidente de desarrollo de software en la década de 1990, donde un desarrollador se enfrentó a un bug crítico en una combinación específica de hardware (un modelo de laptop y una tarjeta de red PCMCIA). Al intentar modificar la configuración de la tarjeta de red mientras estaba activa, un chip en la placa base se sobrecalentaba y provocaba que la máquina ardiera. Para depurar y corregir este error, el desarrollador necesitó obtener diez unidades del mismo modelo de laptop y tarjetas de red, ya que el hardware se destruía en el proceso de prueba. Adicionalmente, la reparación se complicó por un 'interbloqueo' físico en el portátil que requería que todos los tornillos estuvieran en su sitio para poder encenderlo, lo que generaba frustración adicional durante el desmontaje y montaje repetidos para acceder a la placa base y probar la corrección.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50904975,
+    "url": "https://upcoder.com/23/the-oldest-digital-signature/",
+    "score": 21,
+    "time": 1797343316,
+    "titulo_es": "Firmas digitales basadas en hash: El esquema de Lamport",
+    "resumen": "El artículo explora las firmas digitales basadas en funciones hash, como alternativa a los esquemas criptográficos tradicionales (RSA, ECDSA) que son vulnerables a computadoras cuánticas. Se centra en el esquema original de Lamport (1975), que utiliza un par de claves secretas (una para '0' y otra para '1') por cada bit del mensaje. La clave pública consiste en los hashes de estos secretos. Para firmar, se revela el secreto correspondiente al bit de la entrada. La seguridad radica en que, sin conocer el otro secreto (solo su hash en la clave pública), es inviable falsificar una firma o modificar un bit del mensaje. Para mensajes largos, se firma el hash del mensaje, requiriendo N pares de secretos para un hash de N bits. Aunque este esquema es robusto contra ataques cuánticos y solo depende de la seguridad de la función hash, su principal desventaja es el tamaño de las claves públicas (16 KB para 256 bits) y las firmas (8 KB), comparado con esquemas modernos como Ed25519 (32 B y 64 B respectivamente).",
+    "categoria": "Ciberseguridad"
+  },
+  {
+    "id": 50920909,
+    "url": "https://github.com/saadkamal/opensky",
+    "score": 569,
+    "time": 1797434346,
+    "titulo_es": "Opensky: Agente de Escritorio AI de Código Abierto",
+    "resumen": "Opensky es un agente de escritorio de código abierto para macOS, Windows y Linux que permite controlar el sistema operativo mediante voz o texto. Se integra con modelos de IA como ChatGPT, Gemini y Ollama, y puede realizar acciones como abrir aplicaciones, interactuar con elementos de la interfaz gráfica (botones, clics, scroll) y escribir texto. Soporta ejecución local con Ollama y Whisper para privacidad y funcionamiento offline. Incluye características de configuración para voz, accesos directos, inicio automático y actualizaciones, con especial atención a la integración en diferentes entornos de escritorio de Linux como GNOME, Hyprland y Sway. Se destaca su facilidad de uso, la opción de probar sin cuenta ni clave API, y su enfoque en la seguridad y privacidad del usuario.",
     "categoria": "IA"
+  },
+  {
+    "id": 50935927,
+    "url": "https://lwn.net/Articles/1102738/",
+    "score": 4,
+    "time": 1797516394,
+    "titulo_es": "Nordstjernen: Un nuevo motor de navegador web generado por IA y su controversia en las distribuciones Linux",
+    "resumen": "El artículo discute la aparición del navegador Nordstjernen, desarrollado en gran parte por modelos de lenguaje de IA (Claude y Codex) y con una base de código de aproximadamente 88,000 líneas de C. El proyecto ha generado controversia debido a su proceso de desarrollo, que parece depender en gran medida de su creador principal, Andreas Røsdal, y el uso de LLMs. La licencia del proyecto es confusa, comenzando con una licencia personalizada no libre (Nordstjernen Source License v1.0) que prohíbe el 'uso competitivo' y se convierte a MIT después de 10 años, aunque el repositorio también menciona la licencia GPLv3. Se derivaron dos navegadores más, Northstar (GPLv3) y Southstar (versión Rust con la misma licencia dual). El intento de incluir Northstar en Debian para aumentar la diversidad de motores de navegadores se encontró con escepticismo debido a la juventud del proyecto y las afirmaciones de auditabilidad del código, que parecen contradecir el tamaño actual del código base y la naturaleza de su desarrollo. Se cuestiona la madurez y los procesos de seguridad de estos nuevos navegadores ante su posible adopción en distribuciones Linux establecidas.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50925298,
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "score": 341,
+    "time": 1797451645,
+    "titulo_es": "Presentamos Gemini Live 1 y Gemini Live Duplex 1: Conversaciones de audio y video en tiempo real con IA",
+    "resumen": "Google DeepMind ha anunciado Gemini Live 1 y Gemini Live Duplex 1, dos nuevos modelos de IA diseñados para mejorar la conversación en tiempo real a través de audio y video. Gemini Live Duplex 1 se destaca por ser un modelo full-duplex capaz de ver, escuchar y hablar simultáneamente, permitiendo una colaboración más natural y fluida sin las interrupciones típicas del intercambio de turnos. Gemini Live 1, por su parte, mejora el motor de producción para escala global. Ambos modelos se basan en una infraestructura actualizada de Gemini 4 Live, ofreciendo voces más expresivas y naturales, y capacidades de comprensión de video y pantalla en tiempo real. Se integran con la nueva nomenclatura de modelos de audio de Google, siguiendo el lanzamiento de Gemini Transcribe 1. Estos modelos están disponibles para prueba en Google AI Studio a través de la API de Live Interactions y Gemini Live 1 puede usarse en dispositivos móviles a través de la aplicación Gemini. En benchmarks como el Artificial Analysis Speech-to-Speech Index y el Hume Real World VoiceEQ, Gemini Live Duplex 1 ha obtenido la primera posición, mientras que Gemini Live 1 ha alcanzado la tercera, demostrando su liderazgo en calidad conversacional, finalización de tareas y naturalidad de voz bajo condiciones adversas. Se ha implementado caché de contexto implícito con una reducción del 95% en costos de tokens para sesiones de voz extensas.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50929378,
+    "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+    "score": 125,
+    "time": 1797472178,
+    "titulo_es": "Reconstrucción de la Ascendencia Genética de Cazadores-Recolectores Europeos Durante el Último Máximo Glacial",
+    "resumen": "El artículo presenta una investigación genética sobre poblaciones de cazadores-recolectores que habitaron Europa durante el Último Máximo Glacial (hace 25,000-20,000 años). Contrario a la suposición de aislamiento entre los refugios genéticos franco-ibérico y balko-italiano, los análisis de genomas de individuos del suroeste de Francia revelan una mezcla entre estas poblaciones. De manera inesperada, se identifica ascendencia similar a la de poblaciones de Siberia, sugiriendo encuentros en Europa del Este y la posterior migración de estos linajes mixtos hacia el oeste. Se analizan genomas de seis individuos, destacando el de una mujer de 23,000 años procedente de Cuzoul de Vers, cuyo ADN muestra una compleja combinación de ascendencias franco-ibérica, balko-italiana y siberiana. La presencia de esta ascendencia siberiana es temporal, desapareciendo de Europa por unos 10,000 años después del máximo glacial. La investigación también correlaciona estos hallazgos genéticos con cambios en las herramientas de piedra y la aparición de agujas de hueso, indicando adaptaciones tecnológicas y de movilidad para sobrevivir a climas extremos. La resiliencia y la vulnerabilidad de estas poblaciones se infieren de su capacidad para migrar y de la aparente extinción de linajes con ascendencia siberiana en la región después del período glacial.",
+    "categoria": "Ciencia y Matematica"
+  },
+  {
+    "id": 50921788,
+    "url": "https://www.allstate.com/serviceupdate",
+    "score": 537,
+    "time": 1797438123,
+    "titulo_es": "Allstate se defiende contra ciberataques impulsados por IA y se prepara para amenazas futuras",
+    "resumen": "El artículo detalla cómo Allstate ha sido objeto de continuos ciberataques impulsados por inteligencia artificial diseñados para infiltrarse o deshabilitar sus sistemas tecnológicos. La compañía ha respondido defendiéndose agresivamente, fortaleciendo sus defensas cibernéticas y, a pesar de las interrupciones operativas temporales, ha implementado planes de respaldo para garantizar la continuidad del servicio al cliente y la gestión de reclamaciones. Allstate ha mitigado el impacto financiero negativo en sus clientes, como la reversión de cargos por mora y la reactivación de pólizas vencidas. La empresa se compromete a remediar cualquier pérdida causada a los clientes por el ataque y abogará por una regulación adecuada de la IA. Se anticipan amenazas de ciberseguridad incrementadas en el futuro, y Allstate reafirma su compromiso de proteger a sus clientes en este nuevo panorama impulsado por la IA.",
+    "categoria": "Ciberseguridad"
+  },
+  {
+    "id": 50921498,
+    "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+    "score": 277,
+    "time": 1797436810,
+    "titulo_es": "Cómo diagnosticar y solucionar el uso excesivo de almacenamiento en 'Datos del sistema' en iPhone",
+    "resumen": "El artículo describe un problema recurrente de crecimiento excesivo del almacenamiento de 'Datos del sistema' en iPhones, que puede alcanzar hasta 50GB. El autor detalla un método para investigar la causa mediante la instalación de un perfil de registro de desarrollador de iOS y el uso de la herramienta `pymobiledevice3` para extraer archivos de registro (`.fslisting`). Estos registros permiten identificar qué archivos y aplicaciones están consumiendo el espacio, descubriendo en el caso del autor que eran archivos de caché eliminados de Google Photos con indicadores de archivo inmutables. Se sugiere que este problema podría ser un error introducido en versiones específicas de iOS 18. La solución actual para liberar el espacio es un respaldo, restablecimiento de fábrica y restauración, ya que no se ha encontrado una forma directa de eliminar estos archivos de caché persistentes. Se mencionan hallazgos de otros usuarios y se hace referencia a la posibilidad de que el error sea específico de ciertas versiones de iOS.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50925648,
+    "url": "https://dev.meta.ai/models/muse-ember",
+    "score": 214,
+    "time": 1797453113,
+    "titulo_es": "Presentación de Muse Ember 1.1: Modelo Multimodal de IA para Flujos de Trabajo Agentes de Alto Volumen",
+    "resumen": "Muse Ember 1.1 es un modelo multimodal pequeño y eficiente diseñado para la ejecución de flujos de trabajo agentes de alto volumen. Soporta procesamiento nativo de texto, imágenes, audio y video, permitiendo la ejecución paralela de cambios de código, llamadas a herramientas y extracción de documentos sin degradación del rendimiento a medida que aumenta el volumen. Destaca en tareas de automatización multi-paso, prototipado visual y 3D, y procesamiento rápido de entradas largas. Puede integrarse con modelos más grandes como Muse Wonder para flujos de trabajo de agentes de extremo a extremo. Las pruebas indican alta precisión, velocidad y eficiencia de tokens, superando a modelos comparables en latencia y uso de tokens. Se ofrece a través de varios planes de suscripción y APIs, incluyendo acceso a través de Google Cloud y OpenRouter, facilitando su adopción en entornos empresariales y de desarrollo.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50921547,
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "score": 728,
+    "time": 1797437008,
+    "titulo_es": "Gemini Titanium: El Modelo de Ciberseguridad Fronterizo de Google",
+    "resumen": "Google presenta Gemini Titanium, un modelo avanzado de inteligencia artificial diseñado específicamente para la ciberseguridad. Este modelo de vanguardia ofrece un rendimiento de última generación para la defensa cibernética, abordando el creciente panorama de ataques asistidos por IA. Gemini Titanium está disponible para socios aprobados a través del nuevo nivel Fairwind Beacon, que exige una gobernanza estricta y controles de seguridad robustos dentro del programa Fairwind. El modelo está construido para superar las capacidades de los modelos de propósito general en flujos de trabajo de pruebas de seguridad desafiantes. Ha demostrado ser capaz de descubrir y reportar rápidamente vulnerabilidades críticas (más de 100 zero-days en 48 horas de pruebas con investigadores externos). Gemini Titanium sobresale en siete capacidades fundamentales: descubrimiento de vulnerabilidades, explotación, pruebas de penetración, parcheo, ingeniería inversa de malware sofisticado, asistencia en operaciones de seguridad y red teaming con IA. Su desarrollo se basa en datos de seguridad de alta calidad y la experiencia histórica de Google en seguridad.",
+    "categoria": "Ciberseguridad"
   },
   {
     "id": 50918356,
     "url": "https://blog.ui.com/article/introducing-unifi-remote",
-    "score": 229,
+    "score": 299,
     "time": 1797422550,
-    "titulo_es": "UniFi Remote: Acceso remoto, escritorio compartido y KVM por hardware",
-    "resumen": "Ubiquiti presenta UniFi Remote, una solución integrada y libre de licencias dentro de UniFi Site Manager que combina gestión remota de endpoints y un nuevo KVM compacto alimentado por PoE. El dispositivo ofrece control a nivel de BIOS con soporte para video 4K, control remoto de energía, intercambio de archivos por USB y consola serie, todo gestionado bajo un esquema de red Zero-Trust.",
+    "titulo_es": "Acceso Remoto Reimaginado con UniFi Remote",
+    "resumen": "UniFi Remote es una plataforma integrada y sin licencia que redefine el acceso remoto. Combina funcionalidades de pantalla compartida, escritorio remoto y un nuevo hardware KVM (teclado, video, ratón). Incorporada en UniFi Site Manager, amplía la observabilidad del dispositivo del cliente a la gestión directa, permitiendo la solución de problemas instantánea de ordenadores gestionados desde cualquier ubicación. UniFi Endpoint facilita el intercambio seguro de pantallas para soporte remoto sin aplicaciones adicionales ni licencias. Permite el acceso a ordenadores Mac y Windows en múltiples sitios directamente desde UniFi Site Manager, requiriendo solo la generación e implementación de un enlace de instalación. El hardware KVM, compacto y alimentado por PoE, ofrece control de nivel BIOS con video 4K, incluso durante arranques fallidos, y puede expandirse con control de energía remoto, transferencia de archivos USB y acceso a consola serie. La plataforma se integra con redes de confianza cero y permisos de acceso granulares, construida para organizaciones de cualquier tamaño sin costes de licencia.",
     "categoria": "Hardware"
+  },
+  {
+    "id": 50903708,
+    "url": "https://www.w3.org/International/type-samples/",
+    "score": 13,
+    "time": 1797335779,
+    "titulo_es": "Filtro y Envío de Muestras en el Repositorio Type-Samples de GitHub",
+    "resumen": "Esta página proporciona una interfaz para buscar elementos dentro del repositorio de GitHub 'type-samples' mediante la aplicación de filtros por etiquetas y temas. Los usuarios también pueden enviar sus propias muestras. La funcionalidad principal incluye la selección de etiquetas relevantes seguida de la acción 'GO' para filtrar, con opciones de filtrado adicionales por tema y script.",
+    "categoria": "Desarrollo de Software"
   },
   {
     "id": 50923155,
     "url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
-    "score": 15,
+    "score": 179,
     "time": 1797443652,
-    "titulo_es": "Un receptor SDR de bajo costo",
-    "resumen": "El artículo detalla el diseño y pruebas de SDR32, un receptor de radio definida por software (SDR) de bajo costo basado en los microcontroladores RISC-V CH32V407/CH32V467. El sistema cubre un rango de 0.5 a 4500 MHz con tasas de muestreo de hasta 25 MSPS y transmisión vía USB High-Speed, integrando un front-end de sintonizador de TV, un oscilador local ADF4360, un mezclador externo y un ADC de 10 bits. El autor describe la evolución del hardware en la versión PCB v0.2, destacando la reducción de tamaño mediante baluns MLCC, la mejora del ruido de fase sustituyendo el reloj PWM por un generador Si5351A con TCXO de ±0.5 ppm, y los desafíos de adquisición y sustitución de componentes durante el ensamblaje.",
+    "titulo_es": "Receptor SDR de Banda Ancha Económico SDR32 Basado en CH32V407",
+    "resumen": "El SDR32 es un receptor de banda ancha controlado por CH32V407, diseñado para operar en el rango de 1 MHz a 4 GHz con un ADC de 10 bits y hasta 20 MHz de ancho de banda a través de USB HS. Utiliza un front-end de sintonizador de TV, un oscilador local ADF4360 y un mezclador externo. Las pruebas muestran que opera hasta 4500 MHz con capacidades de hasta 25 MSPS (un overclock del ADC/tuner), ofreciendo una buena recepción de señal y rechazo de imagen en muchas frecuencias, aunque presenta algunas brechas de cobertura. Las revisiones de diseño recientes (v0.2) se enfocaron en la reducción del tamaño de la PCB, el uso de baluns MLCC y la optimización de la generación de reloj para el ADC y el LO utilizando un Si5351A con un TCXO para mejorar la calidad de la señal y minimizar el ruido de fase. El proyecto también aborda desafíos logísticos como la disponibilidad de componentes, incluyendo el MCU CH32V467/CH32V407.",
     "categoria": "Hardware"
   },
   {
-    "id": 50922254,
-    "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-    "score": 99,
-    "time": 1797440035,
-    "titulo_es": "DeepSeek V4.1 Flash 1214 resuelve el 87,6% de tareas backend en Go a una fracción del coste",
-    "resumen": "Evaluación del modelo DeepSeek V4.1 Flash 1214 en el Requesty Coding Benchmark, donde resolvió 113 de 129 tareas reales de backend en Go (87,6%), empatando en el cuarto puesto general con modelos líderes como Claude Sonnet 5.5 y GPT-6 Astra. El coste total fue de $14,86 ($0,13 por tarea resuelta), siendo entre 7,7 y 30 veces más económico que sus competidores directos. La mejora respecto a la versión anterior (1017) radica en la resolución de tareas complejas ('xhard' y 'xtreme'), reduciendo turnos de interacción, escribiendo más rápido (261 tokens/s) y verificando el código mediante ejecución y pruebas activas en lugar de lecturas pasivas.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50919046,
-    "url": "https://openai.com/index/dynamic-weird-machine-programming/",
-    "score": 85,
-    "time": 1797426307,
-    "titulo_es": "Ejecución de un exploit en vivo de corrupción de memoria de montículo con un modelo de razonamiento",
-    "resumen": "Investigadores de OpenAI presentan una técnica denominada 'dynamic weird machine programming', en la que un modelo de razonamiento (como GPT-6 Cyber) adapta dinámicamente cargas útiles y técnicas de explotación en tiempo real según el estado de la memoria del objetivo. Probado contra una vulnerabilidad HTTP/2 en NGINX, el modelo logró ejecución remota de código en condiciones donde los exploits tradicionales fallaban debido a la volatilidad del heap. El artículo insta a los equipos de defensa a revaluar la explotabilidad de las vulnerabilidades y ajustar las puntuaciones CVSS incorporando pruebas asistidas por IA.",
-    "categoria": "Ciberseguridad"
-  },
-  {
-    "id": 50914441,
-    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-    "score": 448,
-    "time": 1797391599,
-    "titulo_es": "La proliferación de plataformas de ciberataques basadas en IA impulsa una ola de brechas de seguridad",
-    "resumen": "Herramientas autónomas de pruebas de penetración impulsadas por IA, como ARTEX y sus bifurcaciones de código abierto, están siendo utilizadas para automatizar intrusiones a gran escala. Estas plataformas orquestan múltiples agentes mediante modelos de lenguaje (LLM) para mapear y encadenar desconfiguraciones, credenciales filtradas y vulnerabilidades conocidas en sistemas periféricos y servicios heredados. Su éxito radica en la explotación masiva de la deuda técnica corporativa, permitiendo que atacantes con recursos y conocimientos mínimos ejecuten campañas concurrentes de reconocimiento y explotación que antes requerían capacidades a nivel de estados-nación.",
-    "categoria": "Ciberseguridad"
-  },
-  {
-    "id": 50892248,
-    "url": "https://www.nms.ac.uk/discover-catalogue/napiers-bones-the-logarithmic-genius-who-revolutionised-calculations",
-    "score": 12,
-    "time": 1797265349,
-    "titulo_es": "Cómo este brillante matemático escocés inventó un método de cálculo que aceleró el descubrimiento científico",
-    "resumen": "El artículo explora la vida y aportaciones de John Napier, erudito renacentista que en 1614 inventó los logaritmos y artefactos como los 'huesos de Napier' para simplificar cálculos aritméticos complejos. Al transformar multiplicaciones en sumas y divisiones en restas mediante la correspondencia entre progresiones numéricas, su invención revolucionó disciplinas cuantitativas como la astronomía, la navegación y la topografía, influyendo directamente en figuras como Kepler.",
+    "id": 50873899,
+    "url": "https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/",
+    "score": 123,
+    "time": 1797149801,
+    "titulo_es": "La Entropía: Del Caos Cósmico a la Ignorancia del Observador",
+    "resumen": "El artículo explora el concepto de entropía, fundamental en la física y la termodinámica, describiéndola como una medida del desorden y la tendencia universal hacia la desintegración y la disipación de energía. Se detalla la evolución histórica del concepto, desde las ideas iniciales de Sadi Carnot sobre la eficiencia de las máquinas de vapor hasta la visión moderna que reinterpreta la entropía no como una propiedad intrínseca del sistema, sino como una medida de la ignorancia del observador. Esta perspectiva actual conecta la entropía con la información y la energía, sugiriendo un cambio filosófico en la comprensión científica y nuestro rol en el universo, pasando de una visión nihilista a una más oportunista.",
     "categoria": "Ciencia y Matematica"
   },
   {
-    "id": 50921576,
-    "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
-    "score": 13,
-    "time": 1797437136,
-    "titulo_es": "Reflexiones sobre la enseñanza de lenguajes de programación y la mentalidad de diseño",
-    "resumen": "Una reflexión docente sobre un curso de posgrado en lenguajes de programación (PL) en la UCSC, donde se explora cómo adoptar una mentalidad de PL transforma los problemas de computación en problemas de diseño de lenguajes. El texto aborda el análisis formal del comportamiento del software, la importancia de programas que operan sobre otros programas (compiladores, analizadores de tipos e intérpretes) y el uso de abstracciones matemáticas para modelar y comprender sistemas de software complejos.",
+    "id": 50924467,
+    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+    "score": 173,
+    "time": 1797448505,
+    "titulo_es": "Verificación de las Pruebas Lean Alpöge–Anónimo–Claude",
+    "resumen": "El artículo detalla el proceso de verificación de teoremas matemáticos formalizados en el lenguaje Lean. Se centra en la robustez de las pruebas, la reproducibilidad y la corrección contra axiomas estándar. Se describen las pruebas realizadas, incluyendo compilación, comparación de soluciones y exportaciones de proyectos, identificando y abordando problemas específicos como desbordamientos de pila en herramientas de verificación (nanoda) y configurando parámetros (hilos de ejecución) para asegurar la completitud de las verificaciones. Se mencionan varios teoremas, sus fuentes y las estructuras de proyectos involucradas en la verificación.",
+    "categoria": "Ciencia y Matematica"
+  },
+  {
+    "id": 50919789,
+    "url": "https://arxiv.org/abs/2612.23815",
+    "score": 239,
+    "time": 1797429707,
+    "titulo_es": "arXivLabs: Colaboración y Desarrollo de Nuevas Funcionalidades en arXiv",
+    "resumen": "El artículo describe arXivLabs, un marco de trabajo diseñado para facilitar el desarrollo y la colaboración en la creación de nuevas funcionalidades para la plataforma arXiv. Se enfatiza la apertura, la comunidad, la excelencia y la privacidad de los datos del usuario como valores fundamentales, y se menciona que arXiv solo colabora con socios que adhieren a estos principios. Se invita a las partes interesadas a explorar oportunidades de proyecto para añadir valor a la comunidad de arXiv.",
     "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50887950,
-    "url": "https://www.blocksandfiles.com/disk/2026/12/08/wd-trackflex-switches-between-conventional-and-shingled-capacity-levels/5315256",
-    "score": 36,
-    "time": 1797243772,
-    "titulo_es": "WD TrackFlex: Commutación de software para capacidades de disco dinámicas CMR/SMR",
-    "resumen": "El artículo detalla la tecnología TrackFlex de Western Digital (WD), una característica de software innovadora que permite a las unidades de disco pasar dinámicamente entre modos de grabación magnética convencional (CMR) y grabación magnética apilada (SMR). La tecnología SMR, denominada UltraSMR por WD, aumenta la capacidad del disco hasta en un 25% al superponer las pistas de escritura, pero tradicionalmente sufre velocidades de escritura más lentas. TrackFlex aborda esto permitiendo a los usuarios cambiar la unidad a capacidad UltraSMR (mayor capacidad) o a CMR (mejor rendimiento de escritura) a través de comandos de software estándar. Esto elimina la necesidad de comprar unidades CMR y SMR por separado, ofreciendo flexibilidad para que los clientes adapten la capacidad a sus necesidades cambiantes, optimicen el costo por terabyte y prevean el costo total de propiedad. La migración de datos se gestiona durante la transición. La tecnología se basa en las plataformas ePMR actuales de WD y se extenderá a HAMR, con muestras de clientes a finales de 2026 y envíos a escala completa a mediados de 2027. WD posee patentes sobre estos diseños híbridos dinámicos.",
-    "categoria": "Hardware"
-  },
-  {
-    "id": 50923471,
-    "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
-    "score": 3,
-    "time": 1797444815,
-    "titulo_es": "Indicadores Clave del Impacto Económico de la IA",
-    "resumen": "El artículo analiza los impactos económicos de la Inteligencia Artificial (IA) en el mercado laboral de EE. UU. Se enfoca en tres indicadores principales: productividad, desempleo y ganancias. Los hallazgos sugieren que, si bien el desempleo y las ganancias parecen no haber sido afectados significativamente por la IA hasta la fecha, la productividad laboral ha mostrado una aceleración notable, especialmente en industrias expuestas a la IA. La exposición se midió calculando la frecuencia con la que se utiliza Claude para tareas típicas de ocupaciones específicas. Industrias como procesamiento de datos, seguros y publicación, con alta exposición a la IA, han experimentado un crecimiento de productividad superior al 20% desde finales de 2022, en comparación con un 3% en industrias menos expuestas. A nivel granular, se observa una disminución desproporcionada del empleo junior en ocupaciones expuestas a la IA, un aumento en la preocupación por la pérdida de empleo y una disminución en las matrículas de informática. El artículo también señala que la IA está cambiando la naturaleza del trabajo, con un rápido aumento en su adopción por parte de las empresas (25% en EE. UU.) y mejoras significativas en la productividad reportadas por usuarios globales. Se destaca que la difusión de la IA ha sido más rápida que la de las computadoras o Internet.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50873515,
-    "url": "https://plus.maths.org/myths-maths-golden-ratio",
-    "score": 192,
-    "time": 1797145483,
-    "titulo_es": "El engaño de la Proporción Áurea",
-    "resumen": "El artículo desmitifica la supuesta omnipresencia de la proporción áurea (phi, aproximadamente 1.618) en la naturaleza, el arte, la arquitectura y el cuerpo humano. El autor, un matemático aplicado, relata su escasa experiencia directa con la proporción áurea en su carrera. Explica que las afirmaciones sobre su presencia en el Partenón, las pirámides o las proporciones humanas son infundadas. Argumenta que la tendencia humana a encontrar patrones, conocida como correlación espuria, lleva a identificar la proporción áurea donde no existe. La existencia de múltiples proporciones medibles y la vaguedad de las definiciones permiten 'encontrar' números cercanos a phi en cualquier conjunto de datos suficientemente grande o ambiguo. Se compara este fenómeno con la identificación de patrones en las nubes. Se advierte sobre el peligro de estas correlaciones espurias, especialmente cuando se usan para validar hipótesis sin fundamento, citando ejemplos en el descubrimiento de patrones en datos.",
-    "categoria": "Ciencia y Matematica"
-  },
-  {
-    "id": 50917420,
-    "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
-    "score": 102,
-    "time": 1797416391,
-    "titulo_es": "Have I Been Pwned 'Rewind': Una Visualización de Historial de Brechas de Datos Impulsada por IA",
-    "resumen": "El artículo presenta 'Rewind', una nueva funcionalidad desarrollada por Troy Hunt para Have I Been Pwned (HIBP). Inspirado por los resúmenes de Spotify Wrapped y Duolingo, y en el contexto de preocupaciones sobre brechas de datos, Rewind ofrece una visualización interactiva del historial de exposición de un usuario a brechas de datos. La herramienta se construyó utilizando GitHub Copilot y la versión 6.3 de ChatGPT Astra. Técnicamente, Rewind es un sitio web estático servido por Cloudflare Pages y el procesamiento ocurre completamente en el cliente. La lista de incidentes de brecha se pasa al frontend a través de parámetros de URL codificados en base64 como hashes parciales, evitando el envío de Información Personal Identificable (PII) como direcciones de correo electrónico al servidor. El sitio consulta la API de HIBP para obtener la lista completa de brechas y las compara con los hashes proporcionados en la URL para generar la línea de tiempo. Los resultados no incluyen brechas marcadas como sensibles, y cualquier intento de agregarlas manualmente es filtrado. El código fuente está disponible en GitHub, permitiendo la contribución de la comunidad. El proyecto busca ofrecer una forma más interesante de presentar la información sobre brechas de datos.",
-    "categoria": "Ciberseguridad"
-  },
-  {
-    "id": 50911482,
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-    "score": 592,
-    "time": 1797372440,
-    "titulo_es": "Lanzamiento de Gemini Decision 2: Un nuevo hito en modelos de decisión de IA",
-    "resumen": "El artículo anuncia el lanzamiento de Gemini Decision 2, un modelo de decisión de IA avanzado que supera a su predecesor (Gemini Decision 1) en velocidad y precisión, especialmente en tareas multimodales nativas (texto, imagen, audio, video, PDF) y de contexto largo. Ofrece soporte nativo para múltiples modalidades de entrada y permite puntuar estas entradas mediante preguntas de sí/no, opción múltiple o evaluación por rúbrica en una sola pasada y en milisegundos. El modelo se posiciona como líder en el Índice de Decisión de Análisis Artificial (Artificial Analysis Decision Index) y reduce la latencia de la API a 120-170 ms. Las mejoras clave se centran en el razonamiento multi-paso, evaluación de contexto largo (256K), puntuación por rúbrica, comprensión multilingüe y tareas multimodales nativas. Se destaca su eficiencia, con un costo de $0.10 por 1 millón de tokens de entrada y $0 por tokens de salida, sin cargos adicionales por la complejidad de la pregunta o el contenido de salida. Gemini Decision 2 ya está siendo adoptado por equipos dentro de Google y por desarrolladores externos para reemplazar clasificadores personalizados y optimizar flujos de trabajo de producción, demostrando su capacidad en casos de uso como el análisis de documentos legales, el enrutamiento de llamadas de soporte al cliente y la evaluación de contenido de video. Está disponible a través de Google AI Studio y en vista previa pública con Gemini para empresas.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50914594,
-    "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-    "score": 249,
-    "time": 1797392904,
-    "titulo_es": "Resolución del Logaritmo Discreto Elíptico en Campos Finitos Explícitamente Presentados",
-    "resumen": "Este artículo de investigación aborda el problema del Logaritmo Discreto Elíptico (ELD) sobre curvas elípticas definidas en campos finitos explícitamente presentados (Fq). El objetivo es encontrar el menor entero no negativo x tal que [x]P = Q, dados dos puntos P y Q en la curva, o determinar que no existe tal x. El algoritmo propuesto emplea una técnica de redes elípticas, sumando pesos sobre esferas de vectores de dígitos para reducir el problema a sumas gaussianas de retículos. Una vez evaluados ciertos polinomios fijos en nodos de interpolación, el cálculo se completa localmente sin necesidad de acceder a grandes arreglos de coeficientes. El trabajo se enfoca en la eficiencia temporal y presenta un análisis asintótico de los tiempos de ejecución. Se compara con enfoques anteriores y se discuten diferentes cotas de espacio. El artículo destaca la contribución sustancial de OpenAI Codex en el diseño del algoritmo, argumentos matemáticos, formalización, experimentos y redacción, indicando que es primariamente generado por IA y solicitando revisión independiente.",
-    "categoria": "Ciencia y Matematica"
-  },
-  {
-    "id": 50906571,
-    "url": "https://github.com/lostfnm/hotd0g",
-    "score": 2453,
-    "time": 1797350612,
-    "titulo_es": "Hotd0g: Un Escape de Sandbox en iOS con Lectura y Escritura de Datos de Aplicaciones",
-    "resumen": "El artículo detalla 'Hotd0g', una vulnerabilidad de escape de sandbox en iOS 15.0 a 27.3 RC. La falla reside en el servicio XPC 'com.apple.siri.VoiceShortcuts.xpc' (siriactionsd), específicamente en el método -[VCVoiceShortcutManagerAccessWrapper resolveBookmarkData:completion:]. Este método permite a las aplicaciones resolver datos de marcadores (bookmarks) sin la validación adecuada de acceso a archivos, a diferencia de otros métodos similares que sí aplican restricciones como 'allowFileBookmarksAccess'. El atacante puede manipular los datos del marcador, sustituyendo el identificador del proveedor ('provider') y el elemento ('item'), para engañar al sistema. Al utilizar 'PhotosFileProvider' como proveedor y un item que explota una vulnerabilidad de traversal de path en el mismo, es posible obtener permisos de lectura y escritura sobre directorios sensibles como '/private/var/mobile/Containers' y '/private/var/mobile/Media', permitiendo el acceso y modificación de datos de otras aplicaciones. Adicionalmente, se menciona la posibilidad de usar 'LocalStorage' y la herramienta 'fsgetpath' para acceder a rutas como '/private/var/mobile/Library' a través de inodos.",
-    "categoria": "Ciberseguridad"
-  },
-  {
-    "id": 50922999,
-    "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.51.0",
-    "score": 21,
-    "time": 1797443093,
-    "titulo_es": "Ladybird 2026.51.0 introduce extensiones de navegador, service workers y DNS sobre HTTPS",
-    "resumen": "El artículo anuncia la versión 2026.51.0 del navegador Ladybird, destacando la incorporación de extensiones de navegador, service workers y DNS sobre HTTPS (DoH). Se menciona que la API de extensiones está incompleta, pero muchas extensiones populares ya son compatibles. Se detalla el proceso de actualización en macOS y Linux (a través del gestor de paquetes), y se proporciona un enlace para la descarga directa desde ladybird.org.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50874877,
-    "url": "https://marlinski.org/2026/12/13/bumblebee-toy-drones-3d-mapping.html",
-    "score": 85,
-    "time": 1797158896,
-    "titulo_es": "Creación de un modelo 3D de una habitación usando drones de juguete controlados por laptop y visión por computadora",
-    "resumen": "El artículo detalla el proceso de hackeo de dos drones de juguete económicos (Broadream mini foldable y Kavoid K55) para ser controlados desde una laptop y generar un modelo 3D de una habitación sin calibración ni hardware especializado como lidar. El autor describe la ingeniería inversa de los protocolos de comunicación WiFi y UDP de los drones, la implementación de un puente de comunicación usando un microcontrolador ESP32-S3 (M5Stack StickS3) para mejorar el alcance y la fiabilidad de la conexión, y el desarrollo de un sistema de SLAM visual en Rust utilizando técnicas como FAST-9 y BRIEF rotado para estimar el movimiento de la cámara y reconstruir la geometría 3D a partir de video de baja calidad y sin calibrar. Se mencionan los desafíos encontrados, como la falta de documentación, la encriptación del video y la gestión de las conexiones de red.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50880194,
-    "url": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/",
-    "score": 130,
-    "time": 1797190626,
-    "titulo_es": "Revolución Matemática Impulsada por IA: OpenAI Demuestra Conjeturas Clave",
-    "resumen": "El artículo detalla afirmaciones impactantes de OpenAI sobre avances matemáticos significativos, incluyendo la prueba de la trascendencia de 'e' y la independencia algebraica de los valores de la función zeta de Riemann en enteros impares (ζ(3), ζ(5), ζ(7),...). Estos logros se basan en la 'geometría tensorial aritmética', una teoría novedosa que también se relaciona con avances en la complejidad de la multiplicación de matrices y la prueba de la conjetura abc. Además, OpenAI afirma haber demostrado la hipótesis de Riemann extendida utilizando una variante del método de Stepanov, empleando también la geometría tensorial y aritmética. Se menciona la verificación de estas pruebas utilizando Lean y la generación de artículos por IA. El texto reflexiona sobre la posible naturaleza disruptiva o el uso excesivo de estas nuevas técnicas matemáticas por parte de la IA.",
-    "categoria": "Ciencia y Matematica"
-  },
-  {
-    "id": 50921499,
-    "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-    "score": 8,
-    "time": 1797436813,
-    "titulo_es": "Estándar de Hardware de Modelos (MHS) para la Interoperabilidad de Agentes de IA con Dispositivos Físicos",
-    "resumen": "El artículo describe la evolución y adopción del Estándar de Hardware de Modelos (MHS), una especificación que permite a los agentes de inteligencia artificial operar dispositivos físicos de forma segura. Anthropic y HHMI Janelia Research Campus, junto con Arm, han liderado el desarrollo de MHS, centrándose en sus características de red y su aplicabilidad a una amplia gama de equipos, desde sensores hasta robots. MHS permite a los agentes controlar múltiples dispositivos desde una única interfaz, estableciendo límites de seguridad para cada uno. La especificación se está integrando en productos de diversos sectores como ciencias de la vida, manufactura avanzada y robótica, y se ha adaptado para funcionar en dispositivos con recursos limitados, como sensores en un chip. Actualmente en vista previa de investigación, MHS se está probando y refinando con socios, con planes de hacerlo de código abierto para fomentar su adopción generalizada en la conexión de hardware con agentes de IA.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50913048,
-    "url": "https://openintelligence.foundation/protect-open-models/",
-    "score": 1117,
-    "time": 1797381417,
-    "titulo_es": "Petición para proteger la IA de código abierto y la libertad de expresión frente a la legislación restrictiva",
-    "resumen": "El artículo aboga por la protección de la inteligencia artificial (IA) de código abierto y de código ponderado (open-weight) ante una ola de legislación propuesta en el Congreso de los Estados Unidos. Se argumenta que leyes como la TRACE Act (H.R. 11301), que exigiría a las plataformas online recopilar información personal de individuos que descargan modelos de IA de origen extranjero, plantean serias preocupaciones sobre la libertad de expresión, la libertad científica, la competencia y la innovación tecnológica. Se establecen paralelismos con precedentes constitucionales que protegen la expresión y el acceso a la información (como publicaciones científicas y código fuente). Se destaca que la IA, al consistir en arquitecturas computacionales y parámetros matemáticos que codifican conocimiento, debe ser tratada de manera similar a otras formas de conocimiento y expresión. La regulación excesiva, especialmente la que impone requisitos de identificación obligatorios, corre el riesgo de crear barreras que solo las grandes corporaciones puedan superar, concentrando el poder tecnológico y debilitando la innovación independiente. Si bien se reconoce la necesidad de abordar el uso indebido de la IA y las amenazas a la seguridad nacional, se insiste en que el acceso y el estudio de modelos de IA no deben ser criminalizados ni obstaculizados por requisitos de identificación innecesarios, para preservar el ecosistema de IA competitivo e innovador de Estados Unidos.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50905666,
-    "url": "https://go.dev/blog/llm-era",
-    "score": 504,
-    "time": 1797346427,
-    "titulo_es": "El Impacto de la IA Generativa en el Desarrollo de Software y la Necesidad de Revisión Humana en Proyectos Fundamentales",
-    "resumen": "El artículo discute la creciente capacidad de los sistemas de IA generativa (LLMs) para producir código de alta calidad, lo que ha llevado a un aumento significativo en las contribuciones a proyectos de código abierto como Go. Si bien esta tecnología ofrece beneficios para la prototipación y desarrollo rápido ('vibe-coding'), presenta desafíos para los mantenedores de proyectos fundamentales. Estos proyectos, que incluyen sistemas operativos, compiladores y bases de datos, requieren criterios de calidad mucho más estrictos debido a los riesgos de seguridad y la necesidad de mantenibilidad a largo plazo. Los LLMs, a pesar de su poder analítico y de generación de código, carecen del juicio humano necesario para mantener valores clave como la simplicidad, legibilidad y visión arquitectónica a largo plazo. Por lo tanto, el artículo argumenta que la revisión humana sigue siendo esencial, combinando las fortalezas de los desarrolladores humanos con las capacidades de los LLMs para elevar los estándares de ingeniería y asegurar la calidad y mantenibilidad del software crítico.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50909348,
-    "url": "https://blog.comma.ai/openpilot1.0/",
-    "score": 1069,
-    "time": 1797362076,
-    "titulo_es": "openpilot 1.0: Un Sistema Avanzado de Asistencia al Conductor Basado en IA Aprende de la Experiencia Humana",
-    "resumen": "openpilot 1.0 representa un hito significativo en la evolución de los sistemas de asistencia al conductor (ADAS). Tras diez años de desarrollo, la versión 1.0 unifica el control de dirección, aceleración y frenado bajo un único modelo de conducción entrenado de extremo a extremo. Este modelo ha aprendido de 10 millones de minutos de conducción humana real, permitiéndole adquirir de forma autónoma comportamientos complejos como detenerse en semáforos, mantenerse dentro de los carriles y reducir la velocidad en curvas, sin necesidad de reglas programadas explícitamente. Incorpora un sistema de monitorización del conductor basado en visión para asegurar la atención y detección de somnolencia, incluso cuando el sistema no está activo. openpilot es compatible con 335 modelos de coches de 26 marcas, funcionando como una actualización del control de crucero. El proyecto se distingue por su desarrollo abierto, publicando investigaciones, datos y código, y ha logrado un rendimiento de vanguardia en benchmarks de conducción, superando a otros modelos de código abierto.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50913660,
-    "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-    "score": 184,
-    "time": 1797385332,
-    "titulo_es": "ilogs: Compresión de Texto Eficiente Basada en LLM para Logs de Agentes",
-    "resumen": "El artículo presenta ilogs, un sistema de compresión de texto que co-optimiza un modelo de lenguaje pequeño (LM) y un motor de compresión para lograr una compresión de texto sin pérdidas de manera eficiente. Aborda la lentitud y el alto costo de los LLM en la compresión de datos de texto, un problema crítico dado el rápido crecimiento de los logs de agentes utilizados en el desarrollo y aseguramiento de software. ilogs utiliza técnicas como la poda de modelos y la descompresión especulativa para mejorar la velocidad, logrando mejoras de rendimiento significativas en comparación con los compresores clásicos y otros enfoques basados en LLM. En pruebas con logs de agentes y datos de Wikipedia, ilogs demuestra ser sustancialmente más rápido que los métodos de compresión con LLM existentes, superando al mejor baseline en 138 veces a una relación de compresión de 10x, y destacando especialmente en la compresión de logs de agentes, para los cuales fue diseñado. Aunque es más lento que los compresores tradicionales como gzip, ilogs ofrece un ratio de compresión superior donde el costo computacional es un factor secundario.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50911359,
-    "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-    "score": 363,
-    "time": 1797371854,
-    "titulo_es": "La evolución del costo y el uso de ChatGPT y otros asistentes de IA",
-    "resumen": "El artículo analiza la transición de los asistentes de IA, como ChatGPT, de ser herramientas gratuitas y de acceso libre a modelos de suscripción con costos y limitaciones crecientes. Inicialmente, ChatGPT se lanzó como una vista previa gratuita, permitiendo a los usuarios experimentar con sus capacidades. Posteriormente, OpenAI introdujo ChatGPT Plus por $20 al mes, ofreciendo beneficios como respuestas más rápidas y acceso prioritario. Con la llegada de GPT-4, se implementaron límites de uso. La competencia siguió, con servicios como Claude Pro y Google Gemini Advanced adoptando modelos de precios y suscripción similares. El artículo destaca la falta de transparencia en la política de tokens para los usuarios, donde el costo es claro pero la cantidad de uso recibido no lo es. Se presenta un estudio de Anthropic que demuestra cómo el acceso gratuito a herramientas de IA aumenta significativamente la probabilidad de que los usuarios paguen por ellas después, además de fomentar la iniciación de más proyectos. También se menciona un aumento en la presión percibida por los empleados para usar IA en el lugar de trabajo, afectando especialmente a profesionales independientes y pequeñas empresas que deben cumplir con expectativas de entrega incrementadas por la eficiencia de la IA.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50914988,
-    "url": "https://sparkyniner.github.io/undertone/",
-    "score": 113,
-    "time": 1797396223,
-    "titulo_es": "Las publicaciones públicas viajan entre teléfonos cercanos mediante sonido",
-    "resumen": "El artículo describe un sistema de comunicación descentralizado donde las publicaciones de usuarios se comparten entre dispositivos móviles cercanos utilizando sonido. La confianza juega un papel crucial: 'Trust' permite retener más publicaciones de contactos y agregarlos a 'People I know'. 'Vouch' permite recomendar públicamente a alguien, lo que hace que los teléfonos que confían en ti retengan más publicaciones de esa persona. La función 'Mute' oculta publicaciones y detiene su retransmisión. El sistema también limita el almacenamiento para autores desconocidos, implicando un mecanismo de control de difusión y confianza en una red peer-to-peer.",
-    "categoria": "Ciberseguridad"
   }
 ]
