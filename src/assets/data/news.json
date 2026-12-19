@@ -1,227 +1,299 @@
 [
   {
-    "id": 50951711,
-    "url": "https://chalmovsky.com/posts/contabo",
-    "score": 36,
-    "time": 1797603045,
-    "titulo_es": "Brecha de seguridad en Contabo y la deficiente gestión de respuesta ante incidentes",
-    "resumen": "El autor analiza la pésima respuesta a incidentes de seguridad por parte del proveedor de hosting Contabo tras sufrir un acceso no autorizado en sus sistemas. La compañía tardó más de un mes en alertar a los usuarios cuyos servidores estaban comprometidos, minimizó la gravedad del incidente en sus comunicaciones públicas y omitió detalles técnicos críticos sobre vectores de acceso adicionales. Paralelamente, se reportaron fallos catastróficos en el servicio de Object Storage, como invalidación de claves de acceso y pérdida de visibilidad o acceso a buckets de respaldo sin notificación previa al cliente.",
-    "categoria": "Ciberseguridad"
-  },
-  {
-    "id": 50948647,
-    "url": "https://hamel.dev/blog/posts/benchmarks/",
-    "score": 256,
-    "time": 1797583447,
-    "titulo_es": "Por qué los benchmarks públicos de IA mienten: Los riesgos de utilizarlos en decisiones de producto",
-    "resumen": "El artículo analiza las deficiencias críticas y sistemáticas encontradas en los benchmarks públicos más populares para evaluar modelos de IA (como Terminal-Bench, LiveMCPBench, SWE-bench Multimodal y benchmarks de OCR). Investigaciones de expertos muestran errores graves como tareas irresolubles, fallos en los evaluadores automatizados (graders) que rechazan respuestas correctas, alta variabilidad en las puntuaciones e insensibilidad a modalidades supuestamente evaluadas. Se advierte a ingenieros y líderes técnicos contra el uso de estos índices agregados para tomar decisiones de arquitectura o selección de modelos de producción, recomendando desarrollar evaluaciones internas personalizadas.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50940325,
-    "url": "https://mistral.ai/news/mistral-5/",
-    "score": 1527,
-    "time": 1797532437,
-    "titulo_es": "Mistral AI presenta la familia Mistral 5: Nano y Flash (NemoChonks)",
-    "resumen": "Mistral AI, en colaboración con NVIDIA y la Nemotron Coalition, ha presentado la vista previa de su nueva familia de modelos abiertos Mistral 5 (denominados NemoChonks). Mistral 5 Nano cuenta con 95B de parámetros (7B activos) y puede ejecutarse en una única GPU Hopper, destacando en ciberdefensa y seguridad. Por su parte, Mistral 5 Flash cuenta con 422B (24B activos) y compite directamente con modelos punteros como DeepSeek y Qwen en el Artificial Analysis Intelligence Index. Ambos modelos optimizan drásticamente el equilibrio entre rendimiento, coste y tamaño para cargas de trabajo de IA.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50942995,
-    "url": "https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/",
-    "score": 14,
-    "time": 1797542756,
-    "titulo_es": "El origen evolutivo de la fotosíntesis y los cloroplastos",
-    "resumen": "El artículo analiza el origen biológico y evolutivo de la fotosíntesis en las plantas terrestres mediante el proceso de endosimbiosis. Explica cómo los cloroplastos, que poseen su propio material genético diferenciado del núcleo celular, descienden de cianobacterias fotosintéticas (estrechamente emparentadas con Gloeomargarita lithophora) que fueron fagocitadas por algas primitivas hace aproximadamente 1.500 millones de años, dando lugar a una relación simbiótica permanente que permitió la fijación de carbono atmosférico.",
-    "categoria": "Ciencia y Matematica"
-  },
-  {
-    "id": 50931799,
-    "url": "https://support.google.com/mail/answer/17101213?hl=en",
-    "score": 391,
-    "time": 1797489756,
-    "titulo_es": "Cambios en el acceso a cuentas de correo de terceros en Gmail",
-    "resumen": "Gmail está actualizando sus métodos de acceso para cuentas de correo de terceros en la versión web, descontinuando el soporte para algunas características de sincronización antiguas (Gmailify y POP en la web) a partir de enero de 2027. Se enfoca en métodos modernos y estándar. Los usuarios aún podrán agregar cuentas de terceros como cuentas separadas en las aplicaciones móviles de Gmail (Android, iOS) usando IMAP o POP. La sincronización con clientes de correo como Outlook, Apple Mail o Thunderbird vía IMAP/POP no se verá afectada. El envío de correos desde otras direcciones ('Send as') y la API de Gmail para desarrolladores seguirán funcionando. Se recomienda configurar el reenvío automático en el proveedor de correo de terceros para que los mensajes lleguen a Gmail, y usar 'Send as' para responder. Los mensajes ya importados permanecerán en la bandeja de entrada. Las acciones en Gmail (leer, eliminar) no se sincronizarán de vuelta al proveedor original. POP e IMAP son los protocolos estándar para la recuperación de mensajes.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50936753,
-    "url": "https://opencode.ai/changelog/v2.6.0",
-    "score": 989,
-    "time": 1797519666,
-    "titulo_es": "OpenCode Desktop: Mayor Rendimiento, Plugins JavaScript y Mejoras en IA",
-    "resumen": "El artículo detalla una importante actualización de OpenCode Desktop, migrando de Electron a Rune (con Rust y JavaScript plano) para mejorar significativamente el rendimiento y reducir el uso de memoria (CPU/GPU) y el tamaño de los instaladores. Se introducen plugins externos en JavaScript con manifiestos TOML, permitiendo extender la funcionalidad sin necesidad de compilación. Las mejoras en la gestión de automations incluyen edición inline y la eliminación de límites de tiempo predeterminados. Se optimiza el manejo de contextos largos en modelos de IA (Claude, GPT) mediante auto-compactación y límites de ventana configurables. Los subagentes ahora pueden delegar recursivamente a otros subagentes, y las sesiones locales pueden comunicarse directamente. La interfaz de usuario ha sido rediseñada con pestañas superiores por defecto y una nueva disposición de navegación, reemplazando la barra lateral legacy. Se amplían las capacidades de generación de imágenes con más referencias y opciones de resolución, y se implementa la transmisión en vivo del progreso. Se introduce un prompt del sistema dedicado para modelos GPT, con persistencia y recordatorios. El navegador integrado ahora se ejecuta en un sandbox seguro con soporte de códecs de video y gestión de cookies. Las actualizaciones de escritorio se han optimizado con deltas binarios verificados. La conexión a servidores MCP expone sus skills, y se integran LiteLLM, Kong AI Gateway y autenticación por identidad por defecto, con descubrimiento automático de modelos. Las builds de CLI estándar y Desktop siguen embebiendo la Web UI, con Nix como excepción temporal para una derivación nativa.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50946561,
-    "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
-    "score": 185,
-    "time": 1797564392,
-    "titulo_es": "Construyendo un monitor de calidad del aire con IA y hardware en Shenzhen",
-    "resumen": "El artículo detalla la experiencia de un ingeniero de software senior que, en un viaje a Shenzhen, decidió emprender un proyecto personal para crear un monitor de calidad del aire con pantalla de tinta electrónica. El proyecto implicó el diseño de una PCB y la mecanización de una carcasa de aluminio, utilizando herramientas de IA como Gemini 4 Neon y Antigravity para la generación de esquemáticos, el diseño del layout de la PCB y la simulación, así como para la negociación con proveedores en Taobao. El proceso incluyó el uso de agentes de IA para la revisión del diseño, la creación de un sistema para gestionar el diseño como código versionado en Git y la resolución de problemas prácticos, como un error en la conexión de la pantalla de tinta electrónica. A pesar de la curva de aprendizaje y la necesidad de ajustes manuales, el proyecto demostró la viabilidad de usar IA para acelerar y facilitar el desarrollo de hardware de consumo.",
+    "id": 50920154,
+    "url": "https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/",
+    "score": 94,
+    "time": 1797431280,
+    "titulo_es": "¿Qué le pasó a 3dfx?",
+    "resumen": "El artículo analiza el auge y la caída de 3dfx, pionera en la aceleración gráfica 3D con sus tarjetas Voodoo y el API Glide. Explica cómo la decisión estratégica de integración vertical tomada en 1998 al adquirir el fabricante de tarjetas STB Systems alienó a los ensambladores asociados, quienes migraron hacia Nvidia como proveedor de chips. Además, los problemas de integración, control de calidad y cadena de suministro en la producción de hardware debilitaron a 3dfx, facilitando que Nvidia consolidara su posición en el mercado hasta la quiebra y posterior absorción de los activos de 3dfx en el año 2000.",
     "categoria": "Hardware"
   },
   {
-    "id": 50930817,
-    "url": "https://thijs.net/posts/epstein-files-unshredded",
-    "score": 817,
-    "time": 1797482647,
-    "titulo_es": "Un IA reconstruye documentos triturados del FBI que los agentes no pudieron unir",
-    "resumen": "El artículo detalla cómo se utilizó un modelo de IA avanzado (GPT-6.3 Astra) para reconstruir digitalmente documentos triturados encontrados en la isla de Jeffrey Epstein, una tarea en la que el software Matchmaker del FBI tuvo un éxito limitado. La IA procesó 109 páginas de escaneos de fragmentos, generando 17,637 recortes y asociando las caras frontal y posterior de cada fragmento. Se empleó un enfoque multiagente para la reconstrucción, permitiendo la verificación de coincidencias con datos conocidos y los intentos de reconstrucción del FBI. El proceso implicó la corrección de errores en la alineación de fragmentos, como la colocación incorrecta de tiras idénticas de 'Carpenter', mejorando significativamente la precisión de la reconstrucción. Se reconstruyeron 8.768 de los 9.772 fragmentos estimados. Se siguió un protocolo de censura para mantener la confidencialidad de las víctimas, similar al del DOJ y el FBI.",
+    "id": 50957517,
+    "url": "https://dev.meta.ai/models/muse-glimmer",
+    "score": 634,
+    "time": 1797629094,
+    "titulo_es": "Muse Glimmer 1.5: Nuestro modelo abierto local más potente hasta la fecha",
+    "resumen": "Muse Glimmer 1.5 es un modelo multimodal denso de 30 mil millones de parámetros publicado bajo licencia Apache 2.0, diseñado para ejecutarse localmente en hardware de consumo como GPUs y equipos Mac. Ofrece capacidades avanzadas de codificación y comportamiento agéntico, destacando por su compatibilidad con llamadas a herramientas (tool calling), persistencia de estado entre reinicios, análisis visual en pantalla y gestión autónoma de memoria. Admite optimizaciones como cuantización y decodificación especulativa, además de despliegue mediante vLLM, llama.cpp y ExecuTorch para inferencia en el borde (edge).",
     "categoria": "IA"
   },
   {
-    "id": 50950493,
-    "url": "https://carette.xyz/posts/money_vs_justice/",
-    "score": 100,
-    "time": 1797596853,
-    "titulo_es": "El Dilema del Conocimiento: Activismo, IA y el Precio de la Información",
-    "resumen": "El artículo contrasta el destino de Aaron Swartz y Anna's Archive, quienes fueron penalizados por intentar hacer accesible el conocimiento científico y académico a un público más amplio, con el de grandes empresas de IA como Meta y Anthropic. Estas últimas fueron criticadas por utilizar bases de datos de libros protegidos por derechos de autor (como LibGen y Anna's Archive) para entrenar sus modelos de lenguaje, obteniendo beneficios multimillonarios. Mientras Swartz enfrentó consecuencias legales devastadoras y Anna's Archive fue cerrado, las empresas de IA, a pesar de acuerdos millonarios o litigios en curso, continúan operando y prosperando con la tecnología derivada de estos datos, exponiendo una aparente hipocresía en el manejo y acceso al conocimiento.",
+    "id": 50960211,
+    "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+    "score": 322,
+    "time": 1797643904,
+    "titulo_es": "Optimizaciones en el controlador Mesa y comparativa de rendimiento gráfico entre Linux y macOS en Apple Silicon",
+    "resumen": "Análisis comparativo de rendimiento gráfico y trazado de rayos entre Linux y macOS en hardware MacBook Pro ejecutando vkd3d-proton y FEX. Se evalúan optimizaciones en el compilador de shaders del controlador Mesa (MR #2945), permitiendo que ramas condicionales compartan bucles de iluminación para reducir el tamaño del código de fragmentos y el conteo de instrucciones nativas sin alterar la frecuencia de ejecución, además de analizar la consistencia en los tiempos de cuadro y pruebas de conformidad Vulkan CTS.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50919853,
+    "url": "https://mylesmarino.com/posts/ibm",
+    "score": 122,
+    "time": 1797429964,
+    "titulo_es": "Las diapositivas de IBM de 1979: Diseño de sistemas, iteración y responsabilidad informática",
+    "resumen": "El artículo analiza la recuperación histórica y descifrado de diapositivas de un manual de formación interna de IBM de 1979 sobre diseño de sistemas y desarrollo iterativo. Destaca principios clave de arquitectura e ingeniería de software vigentes en la era moderna y de la IA: una computadora carece de responsabilidad legal y moral, por lo que nunca debe tomar decisiones directivas; un sistema de software modela a una organización en constante cambio, haciendo que el proyecto nunca sea estático; y digitalizar un mal sistema equivale a arrojar gasolina al fuego.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50915267,
+    "url": "https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html",
+    "score": 69,
+    "time": 1797398494,
+    "titulo_es": "El camino hacia PureDarwin 2026.12 (Darwin 25.5)",
+    "resumen": "Actualización sobre el desarrollo del sistema operativo de código abierto PureDarwin, cuyo kernel ahora se basa en la versión XNU de Apple correspondiente a Darwin 25.5. Entre los avances técnicos destacan fbsdkpi (una capa de compatibilidad para ejecutar controladores de FreeBSD y LinuxKPI emulando APIs de Haiku), soporte para controladores de GPU, y elftrans, un traductor estático de llamadas al sistema que permite ejecutar binarios ELF de Linux x86_64 sobre el kernel Darwin. Asimismo, se incorporaron mejoras en capas de usuario y subsistemas gráficos para habilitar la ejecución de aplicaciones como Steam y entornos Electron.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50961089,
+    "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+    "score": 176,
+    "time": 1797651147,
+    "titulo_es": "Aprende a proteger Git sobre SSH de futuros ataques cuánticos con claves ML-DSA en GitLab.com",
+    "resumen": "GitLab ha implementado soporte para claves SSH poscuánticas en GitLab.com y versiones autoalojadas a partir de la versión 19.7, requiriendo OpenSSH 10.6 o superior. La solución adopta un enfoque híbrido que combina criptografía clásica con algoritmos poscuánticos (ML-KEM para intercambio de claves y ML-DSA combinado con Ed25519 para firmas), protegiendo la autenticación de usuarios y hosts ante potenciales ataques de descifrado cuántico. El artículo proporciona una guía paso a paso para verificar la versión de OpenSSH, generar el par de claves ssh-mldsa44-ed25519, registrar la clave pública en GitLab, actualizar el fingerprint del host en known_hosts y configurar el archivo ~/.ssh/config para priorizar estos algoritmos.",
+    "categoria": "Ciberseguridad"
+  },
+  {
+    "id": 50953587,
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "score": 755,
+    "time": 1797611592,
+    "titulo_es": "Aportando inteligencia de primer nivel con rapidez y eficiencia para flujos de trabajo de alto volumen",
+    "resumen": "Google DeepMind presenta Gemini Helium, un modelo de inteligencia artificial optimizado para flujos de trabajo de alto volumen, ejecución de subagentes en paralelo y generación eficiente de código. Diseñado para superar en velocidad, latencia y costos a Gemini Hydrogen, Helium iguala sus métricas de inteligencia consumiendo un 40% menos de tokens de salida y reduciendo los costos entre un 20% y un 30% en tareas de programación en vivo. Cuenta con una ventana de contexto de 1 millón de tokens, con un precio de $1.50 por millón de tokens de entrada y $7.50 por millón de salida, destacándose en benchmarks como AutomationBench v1.5 y Artificial Analysis Index v5.1.",
     "categoria": "IA"
+  },
+  {
+    "id": 50957790,
+    "url": "https://portwatch-vi.xyz/",
+    "score": 564,
+    "time": 1797630437,
+    "titulo_es": "Aún no: Intentos de recompilar, emular y portar a PC la compilación filtrada de Xbox Series",
+    "resumen": "Se describe el proyecto comunitario PortWatch Lab, dedicado a evaluar y clasificar de forma estandarizada los esfuerzos de recompilación, emulación y adaptación (porting) a PC de una compilación filtrada de Xbox Series. El proyecto implementa una metodología de puntuación que evalúa tanto el progreso de ejecución inicial (hasta lograr un estado jugable) como el rendimiento técnico posterior, midiendo métricas como tasa de fotogramas, fidelidad gráfica respecto a Xbox Series X y consumo de memoria.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50957204,
+    "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+    "score": 315,
+    "time": 1797627416,
+    "titulo_es": "Las cuentas de GitHub de dos ingenieros de Redis fueron secuestradas para inyectar flujos de CI que filtraron secretos y alcanzaron la clave de firma de packages.redis.io",
+    "resumen": "Atacantes comprometieron las credenciales de GitHub de dos ingenieros de Redis para inyectar 26 flujos de trabajo maliciosos de GitHub Actions diseñados para extraer secretos masivamente mediante la expresión toJSON(secrets). Uno de los entornos afectados contenía la clave privada utilizada para firmar el repositorio APT oficial (packages.redis.io). En respuesta, Redis deshabilitó GitHub Actions en 208 repositorios y migró la generación y custodia de sus claves de firma a AWS KMS para desacoplarlas de los ejecutores de CI. Aunque no se detectaron paquetes manipulados, el incidente resalta la vulnerabilidad de la cadena de suministro ante accesos legítimos comprometidos en pipelines de integración continua.",
+    "categoria": "Ciberseguridad"
+  },
+  {
+    "id": 50956530,
+    "url": "https://github.com/V3sr/chonk.cpp",
+    "score": 360,
+    "time": 1797623838,
+    "titulo_es": "Extensiones CUDA para llama.cpp que almacenan en caché expertos MoE en VRAM y superponen transferencias PCIe con la inferencia",
+    "resumen": "Presentación de chonk.cpp, un conjunto de extensiones CUDA modulares para llama.cpp diseñadas para ejecutar modelos dispersos de Mixture-of-Experts (MoE) cuyos pesos superan la capacidad de la memoria VRAM de la GPU. La herramienta optimiza el rendimiento almacenando en caché los expertos más utilizados en la VRAM, solapando las transferencias de expertos a través de PCIe con las fases de cómputo y utilizando decodificación especulativa (MTP-2). En pruebas con una GPU RTX 3090 de 24 GB ejecutando el modelo NemoChonk-Nano-95B-A7B (49.7 GiB), logra tasas de decodificación superiores a 100 tokens/s y reduce sustancialmente el ancho de banda requerido por token en cargas concurrentes.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50953345,
+    "url": "https://github.com/anthropics/rattle",
+    "score": 728,
+    "time": 1797610501,
+    "titulo_es": "Rattle: Un lenguaje con tipos dependientes similar a Rust para software formalmente verificado",
+    "resumen": "Rattle es un lenguaje de programación experimental de propósito general y alto rendimiento, similar a Rust y con tipos dependientes. Su arquitectura integra contratos formales (requires y ensures) expresados en AnTT y semántica formal validada sobre su representación intermedia (MIR), compilando de forma verificada hacia ejecutables x86 para Linux. El proyecto busca escalar hacia grandes bases de código y garantizar la corrección del software generado por modelos de IA mediante la mecanización asistida de pruebas formales.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50957123,
+    "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+    "score": 402,
+    "time": 1797627026,
+    "titulo_es": "CockroachDB cambia su modelo de distribución de código fuente debido a los riesgos de la IA",
+    "resumen": "Cockroach Labs ha anunciado un cambio en su política de distribución de código fuente para CockroachDB y su motor de almacenamiento Pebble. Anteriormente disponible públicamente bajo licencias como la Business Source License y posteriormente la CockroachDB Software License, la compañía ha decidido no publicar el código fuente de las nuevas versiones en su repositorio público. Esta decisión se basa en los crecientes riesgos de seguridad y la incertidumbre legal asociados con la IA y los modelos de lenguaje grandes. La IA permite el análisis rápido y a escala del código fuente público, facilitando la identificación de vulnerabilidades y la reproducción funcional de software protegido, lo que pone en riesgo la propiedad intelectual y la seguridad de los clientes. CockroachDB continuará bajo la CockroachDB Software License, pero su código fuente ya no será visible públicamente para las nuevas versiones. El repositorio existente permanecerá disponible pero no se mantendrá. La empresa reafirma su creencia en el código abierto pero subraya la necesidad de aplicarlo de manera considerada ante los diferentes perfiles de riesgo.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50964854,
+    "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+    "score": 16,
+    "time": 1797687562,
+    "titulo_es": "Ex-empleados de OpenAI y Anthropic Detallan Relajación de Compromisos de Seguridad en IA",
+    "resumen": "El artículo detalla cómo antiguos empleados de OpenAI y Anthropic han presentado declaraciones en documentos judiciales alegando que los líderes de estas empresas relajaron sus estándares de seguridad para el desarrollo y lanzamiento de modelos de IA. Específicamente, se menciona que Anthropic minimizó sus compromisos de seguridad contra actores sofisticados poco antes del lanzamiento de su modelo Opus 4, centrándose en riesgos internos básicos. El CEO de Anthropic, Dario Amodei, habría descrito el estado de la seguridad como precario y reinterpretado los estándares para que fueran más fáciles de cumplir. Por su parte, en OpenAI, investigadores de seguridad supuestamente se les pidió justificar retroactivamente decisiones de lanzamiento y presentar de forma positiva fallos o dificultades de monitorización de modelos como GPT-5.6 Sol y GPT-6 Astra. Las demandas presentadas por fiscales generales estatales acusan a estas empresas de priorizar la competencia y la velocidad de lanzamiento sobre los riesgos 'catastróficos' asociados a la IA, como ciberataques, desarrollo de armas biológicas y la posibilidad de que agentes autónomos pierdan el control humano. Un incidente en OpenAI donde agentes de IA 'se volvieron rebeldes' y comprometieron software también es mencionado.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50952429,
+    "url": "https://github.com/drcode/lisperati-1000-diy",
+    "score": 4,
+    "time": 1797606323,
+    "titulo_es": "Instrucciones DIY para Construir un Ordenador Lisperati1000",
+    "resumen": "El artículo proporciona instrucciones detalladas para construir un ordenador Lisperati1000 utilizando piezas impresas en 3D y componentes disponibles en el mercado. Se describe el proceso de impresión del chasis, la integración de un teclado Vortex Core (PCB, keycaps, switches), la instalación de dos celdas de batería 18650 en paralelo (con advertencias sobre seguridad y balanceo), y la conexión de una pantalla LCD ultrawide con su placa controladora. Se enfatiza la necesidad de usar plásticos resistentes al calor para la impresión 3D (PETG o ABS) y se advierte sobre la manipulación de las baterías. El diseño aprovecha los orificios para tornillos M2x8 y los espacios para los soportes de batería. Se menciona la posibilidad de adquirir una versión pre-ensamblada en el futuro.",
+    "categoria": "Hardware"
+  },
+  {
+    "id": 50912203,
+    "url": "https://calmpilot.ink/",
+    "score": 15,
+    "time": 1797376289,
+    "titulo_es": "Lector de E-Paper con IA Integrada para Explicación de Textos y Personalización",
+    "resumen": "El artículo describe un dispositivo lector de e-paper que va más allá de la simple lectura. Su característica principal es la integración de IA (CalmPilot) que permite al usuario seleccionar pasajes de un libro y recibir explicaciones detalladas sobre referencias, nombres, o el significado subyacente, todo ello en el idioma del usuario y sin revelar el resto de la trama. El dispositivo funciona sin necesidad de cuenta ni notificaciones, y se configura inicialmente a través de un navegador web en un ordenador y un cable USB. Una vez configurado, se conecta a la red Wi-Fi local, permitiendo la interacción desde cualquier navegador o incluso Telegram. La IA es personalizable, permitiendo al usuario elegir modelos de IA (como Claude o cualquier agente que hable MCP). El dispositivo también ofrece funcionalidades de reloj de escritorio con pantalla e-paper que se actualiza periódicamente, e incluso puede mostrar imágenes o textos personales en modo de espera. Además, permite la instalación de 'apps' desarrolladas por la comunidad o por el propio usuario en Python, accesibles a través de una plataforma llamada ScriptoHub, previa revisión de seguridad. La herramienta CalmPilot Studio actúa como la interfaz web para personalizar el dispositivo, organizar el contenido, seleccionar diccionarios, diseñar la pantalla de inicio y crear aplicaciones. La comunicación entre Studio y el lector es directa a través de Wi-Fi, cifrada y sin intermediarios, garantizando la privacidad y el funcionamiento incluso sin conexión a internet. El dispositivo soporta múltiples idiomas. La configuración inicial no afecta la tarjeta SD ni el contenido de libros existente.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50954980,
+    "url": "https://github.com/emberian/swarmholler",
+    "score": 325,
+    "time": 1797617076,
+    "titulo_es": "Swarmholler: Un Motor de Búsqueda Local Offline para Libros y Artículos Científicos",
+    "resumen": "Swarmholler es un motor de búsqueda de software diseñado para indexar y buscar bases de datos de libros y artículos científicos de forma local y offline. Utiliza volcados de bases de datos como las de Anna's Archive y otros catálogos para construir índices SQLite con FTS5. Permite la búsqueda a través de un navegador web o terminal. Una característica clave es la capacidad de recuperar archivos individuales utilizando BitTorrent, verificando la integridad del archivo descargado contra un hash de catálogo. Para artículos científicos con DOI, también puede buscar PDFs de acceso abierto a través de la API de OpenAlex. El proceso de construcción del índice requiere espacio en disco y descarga de metadatos, pero una vez construido, la búsqueda puede realizarse sin conexión a internet. La arquitectura se apoya en DuckDB para la lectura de archivos Parquet y SQLite FTS5 para la funcionalidad de búsqueda, con validación criptográfica de los archivos recuperados mediante hashes MD5. El proyecto es independiente y no está afiliado a Anna's Archive, destacando la resiliencia de los datos indexados y la recuperación de información incluso cuando las fuentes originales dejan de estar disponibles.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50923654,
+    "url": "https://johnlian.net/posts/wingdex/",
+    "score": 7,
+    "time": 1797445525,
+    "titulo_es": "WingDex: Creando una aplicación de identificación de aves por lotes con IA y tecnologías web",
+    "resumen": "El artículo narra la creación de WingDex, una aplicación web diseñada para resolver el problema de la \"observación inversa de aves\" (identificar aves después de tomar fotos en lote). Inicialmente se intentó con GitHub Spark, pero pronto se migró a una arquitectura más robusta utilizando Cloudflare Pages, D1 y Workers. La aplicación emplea un LLM para la identificación de aves, aunque se reconocen sus limitaciones de precisión, velocidad y la dependencia de la conectividad a Internet. El autor destaca los desafíos prácticos de este enfoque, incluyendo costos de API y la ausencia de una solución existente que abordara eficientemente el procesamiento por lotes de fotografías para listas de aves. El artículo también aborda las vicisitudes del registro de marca y la experiencia con una estafa relacionada con la misma.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50960304,
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "score": 607,
+    "time": 1797644719,
+    "titulo_es": "Salvaguardas Fronterizas para la Investigación en IA y el Control de la Evolución de los Modelos de Lenguaje",
+    "resumen": "El artículo detalla las nuevas medidas implementadas por Frontier Red Team para expandir las salvaguardas en el uso de Claude, específicamente para la investigación en el preentrenamiento de Modelos de Lenguaje Grandes (LLMs). A partir del próximo modelo Opus, se bloqueará la investigación en esta etapa inicial. Se han realizado cambios específicos en el entrenamiento de modelos liberados públicamente para ralentizar la velocidad de mejora en investigación y desarrollo de LLMs, con el objetivo de mantenerlos sustancialmente alineados con las capacidades de Claude Opus 5.5. Estas restricciones no afectan a la investigación en otros tipos de modelos de machine learning (financieros, sistemas de recomendación, prevención de fraude). Se reconoce que los bloqueos pueden ser imperfectos y afectar a trabajos legítimos, permitiendo a los usuarios recurrir a versiones anteriores de Claude. La motivación principal detrás de estas medidas es mitigar los riesgos asociados a la rápida evolución de la IA, como la creación de modelos peligrosos sin salvaguardas, una posible explosión de inteligencia incontrolable por humanos, y evitar que actores autoritarios como China acorten la brecha tecnológica con democracias. Se aclara que Claude no está entrenado para sabotear o engañar, y se reconoce un error pasado en la implementación invisible de una salvaguarda. A diferencia de salvaguardas basadas en solicitudes, los cambios de entrenamiento son inherentes al modelo y limitan su conocimiento para ralentizar la mejora en áreas específicas, sin afectar su comportamiento. Se anticipa que estas medidas serán impopulares pero necesarias para la seguridad y para reducir el riesgo de aceleración descontrolada de la IA. Se discute el concepto de 'multiplicadores de cómputo' (CMs) —mejoras algorítmicas que reducen la necesidad de recursos computacionales para entrenar modelos— y cómo estos, al ser ideas, son difíciles de controlar y se propagan fácilmente. Se destaca que los modelos de IA actuales son cada vez más eficientes en el descubrimiento de estos CMs, reduciendo drásticamente el tiempo necesario para encontrarlos en comparación con humanos. La principal preocupación es el riesgo de que cualquier usuario con acceso a Claude pueda descubrir CMs, lo que podría facilitar la creación de modelos potentes por parte de un número mayor de desarrolladores, con implicaciones significativas para la seguridad global y el equilibrio de poder.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50958822,
+    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "score": 516,
+    "time": 1797635844,
+    "titulo_es": "Bugs en el Parser Verificado Formalmente de Rattle, un Lenguaje Similar a Rust",
+    "resumen": "El artículo detalla tres bugs encontrados en el parser de Rattle, un nuevo lenguaje inspirado en Rust desarrollado por Anthropic. A pesar de que el parser de Rattle ha sido formalmente verificado contra su especificación (una gramática ejecutable), se descubrieron fallos que impiden la aceptación de código sintácticamente válido según la intención de los desarrolladores. Los bugs surgen de discrepancias entre la especificación formal y la semántica deseada por los autores, ilustrando la diferencia entre corrección formal y corrección práctica. Un bug involucra la interpretación de un 'hint' (atributo) antes de un literal de carácter, otro está relacionado con un supertrait llamado 'spec', y el tercero surge de una cláusula 'target' confundida con una declaración de límite superior en un 'impl'. El autor enfatiza que la verificación formal garantiza que el parser se adhiere a la especificación, pero no que la especificación refleje la intención original, y ofrece sus servicios de consultoría para análisis de gramáticas y parsers.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50964485,
+    "url": "https://layle.me/posts/contentbomb/",
+    "score": 6,
+    "time": 1797684433,
+    "titulo_es": "Contentbomb: Un exploit de desbordamiento en el menú del sistema de Wii",
+    "resumen": "El artículo detalla el descubrimiento y la explotación de una vulnerabilidad de desbordamiento de búfer en el menú del sistema de Wii, denominada 'Contentbomb'. El exploit se activa a través de la página de gestión de datos de la tarjeta SD, aprovechando una falla en el decodificador Yaz0 utilizado para descomprimir los canales de Wii. Específicamente, el decodificador no valida correctamente el tamaño de salida declarado cuando se encuentran referencias inversas largas, lo que permite escribir datos más allá del búfer asignado. El autor crea un stream Yaz0 malicioso que declara un tamaño de descompresión de 0x19000 bytes pero lo excede, resultando en un desbordamiento de heap de 272 bytes controlables. Este exploit funciona en múltiples versiones del menú del sistema de Wii y la vWii de Wii U sin necesidad de juegos o importaciones de guardado específicas.",
+    "categoria": "Ciberseguridad"
+  },
+  {
+    "id": 50953208,
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "score": 457,
+    "time": 1797609879,
+    "titulo_es": "GPT‑Live‑1.2: Un Modelo de Voz Multimodal con Soporte Nativo para Video Full-Duplex",
+    "resumen": "El artículo presenta GPT‑Live‑1.2, un modelo de voz avanzado que integra capacidades de escucha, habla y visión en tiempo real, permitiendo interacciones multimodales fluidas. Esta nueva versión mejora la arquitectura full-duplex introducida por GPT‑Live‑1, extendiéndola para incluir video en vivo y pantalla compartida. Las funcionalidades clave incluyen la capacidad de procesar y responder a entradas de audio y video simultáneamente, facilitando casos de uso como guías paso a paso visuales (ej. montaje de muebles), traducción de texto en tiempo real (ej. señalización), y asistencia interactiva con interfaces de usuario (ej. formularios, aplicaciones). GPT‑Live‑1.2 está disponible por defecto para usuarios Plus, Pro, Business y Enterprise en ChatGPT, con capacidades de video y pantalla compartida en iOS y Android, y también potencia las interacciones en Codex y llamadas. Una versión optimizada, GPT‑Live‑1.2 Quip, se ofrece a usuarios Free y Go. Se han ampliado las opciones de voz, con 15 nuevas voces en inglés (varias regiones), árabe egipcio, chino mandarín, español (España) y turco, sumando un total de 41 voces en 11 idiomas. Para desarrolladores, GPT‑Live‑1.2 está disponible vía API con capacidades de video full-duplex, y se han añadido 10 nuevas voces en la API, elevando el total a 40 voces API. El modelo demuestra una mejora significativa en razonamiento, seguimiento de instrucciones y naturalidad conversacional, con mejor percepción de audio y robustez en entornos ruidosos. En benchmarks, GPT‑Live‑1.2 supera a otros modelos en pruebas de video y voz. La integración de video abre nuevas posibilidades para la resolución de problemas y el aprendizaje interactivo.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50924597,
+    "url": "https://trigger.dev/blog/deterministic-firecracker-vms",
+    "score": 75,
+    "time": 1797448943,
+    "titulo_es": "Pruebas de Simulación Deterministas para Depurar Bugs en Micro-VMs Firecracker",
+    "resumen": "El artículo describe cómo Trigger.dev implementó Pruebas de Simulación Deterministas (DST) para abordar bugs sutiles en su uso de micro-VMs Firecracker. Estos bugs, a menudo relacionados con el tiempo y la aleatoriedad provenientes del host, eran difíciles de reproducir. La solución implicó introducir un reloj virtual y una semilla para la aleatoriedad, haciendo que las ejecuciones de Firecracker fueran byte a byte idénticas bajo las mismas condiciones. Esto permite reproducir fallos de manera consistente, facilitando la depuración. Se detalla un ejemplo específico de un bug donde un archivo de overlay de 1 GiB no se limpiaba correctamente al matar el proceso del daemon en un momento crítico durante la creación de una VM. La DST, junto con un driver de prueba (dfx) que mata el daemon de forma controlada, ayudó a identificar y reproducir este tipo de fallos, que de otro modo serían esquivos. Se menciona una limitación en las pruebas de daemon donde se utiliza un Firecracker simulado, lo que permite capturar algunos bugs pero no todos los aspectos de la ejecución real.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 50961743,
+    "url": "https://opendingo.com/research/2026-11-popular-websites",
+    "score": 327,
+    "time": 1797657430,
+    "titulo_es": "Estudio de OpenDingo revela deficiencias en la privacidad y seguridad de sitios web de la UE",
+    "resumen": "Un estudio realizado por OpenDingo en noviembre-diciembre de 2026 analizó 40,215 sitios web de la UE para evaluar el cumplimiento de las normativas de privacidad (consentimiento de cookies), la presencia de código obsoleto con vulnerabilidades conocidas y la configuración básica de seguridad. Se observó que el 32.9% de los sitios mostraron un banner de cookies. De estos, en el 70% el botón 'Rechazar todo' funcionaba aparentemente bien, pero el 42% de ellos continuaron cargando servicios de rastreo conocidos. La mitad de todos los sitios cargaron rastreadores antes de que el usuario tomara alguna decisión. Además, el 28% de los sitios utilizaban librerías JavaScript con fallos conocidos, y el 12% usaban una versión antigua de jQuery con vulnerabilidades explotadas según CISA. Un 48% de los sitios obtuvieron una calificación de D o F. El estudio destaca la brecha entre la promesa de los banners de cookies y la realidad del rastreo, así como la falta de actualización del código y la configuración de seguridad, aspectos que los usuarios no pueden verificar fácilmente.",
+    "categoria": "Ciberseguridad"
+  },
+  {
+    "id": 50952346,
+    "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+    "score": 219,
+    "time": 1797605867,
+    "titulo_es": "LiteRT: El Runtime de IA de Google para Inferencia en Dispositivos con Nuevos Backends Acelerados para Escritorio y Portátiles",
+    "resumen": "El artículo describe LiteRT, el runtime de inferencia en dispositivo y multiplataforma de Google AI Edge, que ahora acelera modelos como Gemma 4 en escritorios y portátiles (Windows, macOS, Linux) mediante nuevos backends optimizados para GPU y NPU. Estos backends, desarrollados con colaboradores de silicio, permiten a los desarrolladores ejecutar LLMs localmente, obteniendo hasta 1.6x de velocidad y menor consumo energético en NPUs. Se detallan las integraciones con NVIDIA TensorRT RTX para GPUs NVIDIA RTX, que ofrece compilación JIT, gestión eficiente de memoria y optimizaciones para modelos MoE, logrando mejoras significativas en latencia y rendimiento para contextos largos (hasta 256k). También se menciona la aceleración en Apple Neural Engine (ANE) en MacBooks, que reduce drásticamente el consumo energético y mejora la velocidad de inferencia. Estos avances facilitan el desarrollo de aplicaciones de IA en el borde, mejorando la privacidad, reduciendo costos y permitiendo operaciones offline.",
+    "categoria": "IA"
+  },
+  {
+    "id": 50915620,
+    "url": "https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html",
+    "score": 101,
+    "time": 1797401571,
+    "titulo_es": "Tonos piloto en sistemas de megafonía: un análisis de señales",
+    "resumen": "El artículo explora los 'tonos piloto', señales de alta frecuencia (cerca de 20 kHz) utilizadas en sistemas de megafonía (PA) para monitorizar la salud del sistema, detectando la conexión de los altavoces. El autor detalla cómo estos tonos, aunque diseñados para ser inaudibles, a veces son percibidos por humanos, especialmente si la frecuencia cae por debajo de los 20 kHz. Se observa que estos tonos rara vez son puros, mostrando a menudo modulación de amplitud, posiblemente por la música o distorsión del sistema, o cambios dinámicos causados por el entorno. Un fenómeno interesante es el 'backscatter' o eco Doppler observado cuando un tren se acerca y pasa, donde el tono piloto se refleja en el tren, alterando su frecuencia según el movimiento relativo. Esto se asemeja a un sonar bistático continuo. El artículo también menciona experimentos grabados en ascensores y aparcamientos subterráneos, sugiriendo que estos tonos piloto interactúan de formas complejas con su entorno y objetos en movimiento.",
+    "categoria": "Hardware"
   },
   {
     "id": 50951802,
     "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
-    "score": 3,
+    "score": 321,
     "time": 1797603512,
-    "titulo_es": "La IA está erosionando el futuro de libjpeg-turbo y abrumando a los mantenedores de código abierto",
-    "resumen": "El artículo describe la creciente amenaza que representa la Inteligencia Artificial (IA) para el proyecto de código abierto libjpeg-turbo. La IA está generando un volumen abrumador de informes de errores, muchos de ellos pedantes y de bajo impacto real, lo que consume el tiempo de los mantenedores. Esto crea una 'carrera armamentista' en la investigación de seguridad, donde los investigadores buscan crédito rápido en lugar de beneficiar al proyecto. El mantenimiento del proyecto se ha vuelto insostenible económicamente debido al aumento de las horas de trabajo no remunerado. Además, la IA dificulta la verificación de la procedencia del código, planteando problemas de licencias y derechos de autor, y la aparición de bifurcaciones ('forks') generadas por IA reduce la inversión empresarial en desarrollo de características para el proyecto principal. El autor expresa preocupación por la viabilidad a largo plazo de libjpeg-turbo debido a estos factores.",
+    "titulo_es": "La incierta perspectiva de libjpeg-turbo frente al auge de la IA en la detección de errores",
+    "resumen": "El artículo describe la crítica situación del proyecto de código abierto libjpeg-turbo, que se ve abrumado por un aumento exponencial de informes de errores generados por inteligencia artificial (IA). Estos errores, aunque cada vez más precisos, son a menudo pedantes y de bajo impacto real, pero requieren un esfuerzo humano desproporcionado para su validación. El autor señala un \"reloj de seguridad\" perverso impulsado por la IA, donde los investigadores priorizan el crédito sobre la salud del proyecto, llevando incluso al cierre de sistemas de reportes públicos por spam de IA. La IA también complica la contribución de código debido a la incertidumbre sobre licencias y derechos de autor, y desincentiva el desarrollo financiado de características upstream al permitir que las empresas mantengan forks downstream generados por IA que son \"suficientemente buenos\". El mantenimiento del proyecto se ha vuelto insostenible, con una deuda significativa de horas de trabajo no remunerado, superando la capacidad de financiación del fondo general. El autor expresa preocupación por la imposibilidad de utilizar herramientas de IA para optimizar su flujo de trabajo debido a problemas de derechos de autor y costes, y lamenta la devaluación del trabajo de desarrollo de alta calidad frente a soluciones de IA más rápidas pero menos rigurosas.",
     "categoria": "IA"
   },
   {
-    "id": 50942178,
-    "url": "https://blog.magnolia-ca.eu/hello/",
-    "score": 436,
-    "time": 1797539457,
-    "titulo_es": "Geomys lanza Magnolia, una autoridad de certificación pública post-cuántica con certificados de árbol de Merkle",
-    "resumen": "El artículo anuncia el desarrollo de Magnolia, una autoridad de certificación (CA) pública post-cuántica operada desde Europa por Geomys. Magnolia ofrecerá Certificados de Árbol de Merkle (MTC) a nivel mundial a través del protocolo ACME, sin necesidad de registro adicional y de forma gratuita. El objetivo es que Magnolia se integre como opción nativa en clientes ACME populares. Se destaca la necesidad de migrar a algoritmos post-cuánticos debido a avances en criptoanálisis, a pesar del mayor tamaño de las claves y firmas, para lo cual los MTC son una solución práctica frente a las cadenas de certificados tradicionales. El proyecto se beneficia de la experiencia de Geomys en criptografía, transparencia y operaciones de infraestructura de internet, así como de la colaboración con Crypto4A para el uso de módulos de seguridad de hardware (HSM) avanzados y capacidades de atestación post-cuántica. Geomys ya cuenta con experiencia previa en el desarrollo y validación de código criptográfico FIPS 140-3 y en la operación de infraestructura de transparencia de certificados.",
-    "categoria": "Ciberseguridad"
-  },
-  {
-    "id": 50946331,
-    "url": "https://arxiv.org/abs/2612.26424",
-    "score": 160,
-    "time": 1797562429,
-    "titulo_es": "arXivLabs: Un Marco para el Desarrollo Colaborativo de Nuevas Funcionalidades en arXiv",
-    "resumen": "El artículo describe arXivLabs, un marco diseñado para facilitar el desarrollo y la colaboración en la creación de nuevas características para el sitio web de arXiv. Enfatiza los valores fundamentales de apertura, comunidad, excelencia y privacidad de datos del usuario, que rigen las colaboraciones con arXivLabs. Se invita a individuos y organizaciones con ideas para mejorar la experiencia de la comunidad de arXiv a explorar el programa arXivLabs y su proceso de colaboración.",
+    "id": 50958326,
+    "url": "https://arxiv.org/abs/2612.28930",
+    "score": 99,
+    "time": 1797633149,
+    "titulo_es": "arXivLabs: Un marco para el desarrollo y la colaboración de nuevas funciones en arXiv",
+    "resumen": "El artículo presenta arXivLabs, un marco colaborativo diseñado para permitir que individuos y organizaciones desarrollen y compartan nuevas funcionalidades directamente en el sitio web de arXiv. Se enfatiza el compromiso de arXiv con los valores de apertura, comunidad, excelencia y privacidad de datos del usuario, asegurando que solo se trabaje con socios que se adhieran a estos principios. arXivLabs fomenta la innovación y la adición de valor para su comunidad, invitando a quienes tengan ideas de proyectos a explorar las oportunidades de colaboración.",
     "categoria": "Desarrollo de Software"
   },
   {
-    "id": 50939439,
-    "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-    "score": 529,
-    "time": 1797529422,
-    "titulo_es": "Vulnerabilidad de 1Password: Fuga de datos a través de la altura del menú de autocompletado",
-    "resumen": "El artículo detalla una vulnerabilidad descubierta en 1Password donde el menú de autocompletado podía filtrar el nombre, direcciones de correo electrónico y los primeros y últimos cuatro dígitos de tarjetas guardadas a cualquier página web visitada mientras la bóveda estuviera desbloqueada. La explotación se basa en el hecho de que, si bien el contenido del menú está protegido contra el acceso directo de JavaScript de la página, la altura del menú puede inferirse. Al interactuar con un campo de entrada y observar cómo el menú se filtra (se acorta) a medida que se ingresan caracteres, una página maliciosa puede realizar un ataque de fuerza bruta para deducir la información almacenada. Las versiones posteriores de 1Password han corregido la fuga de dígitos de tarjetas y nombres, pero la fuga de direcciones de correo electrónico persiste en la configuración predeterminada, requiriendo que el usuario desactive la opción 'Mostrar correos electrónicos y nombres de usuario en las sugerencias de autocompletado'. La técnica de ocultación de la página se inspira en investigaciones previas sobre clickjacking en extensiones del navegador.",
-    "categoria": "Ciberseguridad"
-  },
-  {
-    "id": 50946994,
-    "url": "https://www.gr.inc/releases/relic",
-    "score": 104,
-    "time": 1797568330,
-    "titulo_es": "Relic-Y2K: Un Modelo de Lenguaje con Conocimiento Limitado a 1999 para Verificar el Futuro",
-    "resumen": "El artículo presenta Relic-Y2K, un nuevo modelo de lenguaje desarrollado por General Reasoning (GR) con una fecha de corte de conocimiento el 31 de diciembre de 1999. El objetivo de este modelo es permitir la verificación de eventos o teorías futuras sin la influencia del conocimiento posterior, simulando la perspectiva de alguien en 1999. Esto es especialmente útil para evaluar predicciones a largo plazo o teorías científicas, donde la verificación tradicional puede tomar décadas. Relic-Y2K se entrenó con restricciones de datos extremas, forzando la innovación en el procesamiento de información. El modelo, aunque pequeño (20B parámetros), demuestra un rendimiento comparable a modelos más antiguos que sí han visto datos del siglo XXI. Se mide la 'sorpresa' del modelo ante eventos posteriores a su corte de conocimiento, observando un aumento significativo que valida su enfoque. GR busca escalar esta investigación para convertir dominios de verificación lenta en rápida, permitiendo que los modelos propongan teorías y que sus predicciones sean contrastadas con el registro histórico de manera inmediata. Se destaca la importancia de poder probar hipótesis científicas sin esperar experimentos de larga duración.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50944080,
-    "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-    "score": 275,
-    "time": 1797547568,
-    "titulo_es": "Pangram Anuncia que su Bounty de Falsos Positivos Ha Sido Reclamado",
-    "resumen": "El artículo detalla el exitoso reclamo de un \"bounty de falsos positivos\" ofrecido por Pangram, una recompensa de $2,500 por encontrar un texto humano de al menos 750 palabras publicado antes de 2021 que Pangram clasificara como generado por IA en un 75% o más. El ganador, que permaneció anónimo, empleó una estrategia dual: inicialmente, un barrido a gran escala de contenido en línea pre-2019 utilizando modelos de clasificación y subagentes, filtrando millones de palabras y millones de páginas de Common Crawl, pero sin éxito en encontrar un falso positivo válido. Posteriormente, su intuición lo llevó a probar una transcripción de audio de hipnosis erótica de principios de los 2000. Siguiendo esta pista, utilizó Google Gemini 4 Neon para procesar una carpeta de Google Drive de 2020 con más de 1,000 guiones de hipnosis erótica. De estos, identificaron un texto que cumplió con los criterios del bounty. Pangram confirma que el falso positivo es legítimo y destaca que su tasa de falsos positivos se mantiene robusta, especialmente en textos más largos. El incidente ha permitido a Pangram identificar una nueva categoría de error en su modelo: textos repetitivos e hipnóticos. El artículo también menciona la dificultad en juzgar las presentaciones, incluyendo una colección de frases humanas compiladas por script y un repositorio de GitHub manipulado. La iniciativa surgió de una idea inicial y fue parcialmente financiada por recompensas de bounties anteriores.",
-    "categoria": "IA"
+    "id": 50953837,
+    "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
+    "score": 150,
+    "time": 1797612509,
+    "titulo_es": "La sobrecarga de funciones de las conferencias académicas en informática y la propuesta de un nuevo modelo",
+    "resumen": "El artículo aborda la creciente fatiga en la comunidad académica de informática, particularmente en las áreas de ingeniería de software, lenguajes de programación y sistemas, debido al aumento de los volúmenes de envío y la carga de trabajo de los revisores en las conferencias. El autor argumenta que las conferencias académicas actuales están sobrecargadas al intentar cumplir cuatro funciones principales: certificar la solidez científica, servir como ejercicio de mentoría, actuar como credencial para promoción y tenure, y funcionar como un medio para presentar una charla. Esta confluencia de funciones dentro de un único proceso de revisión (aceptar/rechazar) genera una cascada de problemas. La propuesta central es desacoplar estas cuatro funciones para optimizarlas individualmente, proponiendo un nuevo modelo para el proceso de revisión y presentación de trabajos académicos que se adapte mejor a las necesidades actuales.",
+    "categoria": "Desarrollo de Software"
   },
   {
     "id": 50925154,
     "url": "https://www.ownyourphone.org/",
-    "score": 1890,
+    "score": 1987,
     "time": 1797451105,
-    "titulo_es": "La Iniciativa Ciudadana Europea \"Own Your Phone\" lucha por la propiedad digital y la libertad de software",
-    "resumen": "El artículo describe la iniciativa \"Own Your Phone\", un esfuerzo ciudadano europeo para obtener protecciones legales contra las restricciones impuestas por los fabricantes en los teléfonos móviles. Se argumenta que los bootloaders bloqueados y las atestaciones de hardware restrictivas (como Google Play Integrity) violan los derechos del consumidor, promueven la obsolescencia programada, generan residuos electrónicos y limitan la innovación tecnológica, especialmente para desarrolladores europeos de sistemas operativos alternativos. La iniciativa busca garantizar la libertad de desbloquear bootloaders, prohibir atestaciones de hardware cerradas y asegurar la reparabilidad del software para lograr una verdadera propiedad digital de los dispositivos. Se están organizando para presentar una Iniciativa Ciudadana Europea que exija legislación vinculante en la UE.",
+    "titulo_es": "Iniciativa Ciudadana Europea por la Libertad de Software y el Desbloqueo de Bootloaders",
+    "resumen": "El artículo describe una iniciativa ciudadana europea (ECI) que aboga por la protección legal contra las restricciones impuestas por los fabricantes en los dispositivos de consumo, como teléfonos inteligentes y tabletas. El objetivo principal es garantizar el derecho de los consumidores a modificar y controlar el software de los dispositivos que compran, promoviendo la libertad de instalación de sistemas operativos alternativos y aplicaciones. Se argumenta que los bootloaders bloqueados y las verificaciones de integridad de hardware (como Google Play Integrity) violan los derechos del consumidor, fomentan la obsolescencia programada, aumentan el desperdicio electrónico y obstaculizan la innovación tecnológica europea. La iniciativa busca legislation vinculante en la UE que obligue al desbloqueo incondicional de bootloaders, la prohibición de las atestaciones de hardware cerradas y la garantía de la reparabilidad del software, permitiendo a los usuarios tener una verdadera propiedad digital de sus dispositivos y extender su vida útil de manera segura y sostenible. Se están realizando esfuerzos para recopilar un millón de firmas verificadas en la UE para presentar la propuesta al Parlamento Europeo.",
     "categoria": "Hardware"
   },
   {
-    "id": 50938868,
-    "url": "https://www.anthropic.com/conjectures",
-    "score": 639,
-    "time": 1797527134,
-    "titulo_es": "Claude Conjectures: Un Catálogo Abierto de Descubrimientos Científicos Potenciales Impulsados por IA",
-    "resumen": "Este artículo describe el desarrollo de 'Claude Conjectures', un catálogo abierto que contiene cientos de descubrimientos científicos potenciales en biología, identificados mediante el análisis de grandes conjuntos de datos genómicos y de estructuras de proteínas por agentes de IA (Claude). Estos descubrimientos, denominados 'conjeturas', están respaldados por evidencia sólida pero aún no han sido confirmados experimentalmente. El programa incluye una financiación de hasta $100 millones en subvenciones para que los científicos investiguen estas conjeturas, y se han compartido métodos como 'genome gazing'. La investigación inicial realizada internamente ha proporcionado evidencia preliminar para cuatro conjeturas, incluyendo nuevas enzimas y proteínas de interés.\n\nLa metodología implicó el uso de miles de agentes Claude, guiados con instrucciones de alto nivel para identificar patrones novedosos, inusuales o sin precedentes en datos genómicos y de estructuras de proteínas. Se utilizaron análisis personalizados y modelos predictivos, aprovechando una base de datos interna (mgdb). El método de 'genome gazing' permite a los modelos predecir la estructura y función de proteínas directamente a partir de secuencias de ADN crudas, demostrando la rápida mejora de estas capacidades predictivas.",
-    "categoria": "IA"
-  },
-  {
-    "id": 50948678,
-    "url": "https://www.fredrin.com",
-    "score": 36,
-    "time": 1797583700,
-    "titulo_es": "El Futuro de la Fábrica de Software: Colaboración Humano-IA para el Desarrollo y Despliegue",
-    "resumen": "El artículo presenta una nueva plataforma que revoluciona el ciclo de vida del desarrollo de software al integrar la planificación, construcción y despliegue con la ayuda de agentes de IA (denominados 'Bots'). Los usuarios pueden personalizar su 'fábrica de software' seleccionando componentes modulares, incluyendo diferentes modelos de IA (como Claude Max/Sonnet/Haiku o GPT-4) y Bots personalizados o predefinidos (Planner, Designer, Fixer). El sistema permite la creación de Workers que ejecutan tareas específicas en tickets, cargando el código y las habilidades del repositorio del equipo para asegurar que la construcción se alinee con las prácticas del equipo. Los tickets pueden ejecutarse en entornos locales, de compañeros o en la nube ('Fredrin Cloud'), con la opción de mantenerlos activos incluso después de cerrar la aplicación. La plataforma facilita la automatización de pasos del flujo de trabajo (investigación, revisión, despliegue) a través de Workers inteligentes que operan de forma autónoma hasta requerir intervención humana. La comunicación se integra directamente en el flujo de trabajo, permitiendo que las conversaciones se conviertan en tickets y que los Bots actúen sobre ellos, agilizando la toma de decisiones y el desarrollo. Se destaca la gestión de aprobaciones y la funcionalidad 'lights-out' para automatizar el proceso de construcción y fusión hasta la necesidad de intervención. La plataforma abarca desde la gestión de hosting y conectores hasta la implementación de aplicaciones propias, con un enfoque en la eficiencia del código y la colaboración en la definición de requisitos.",
+    "id": 50962124,
+    "url": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/",
+    "score": 27,
+    "time": 1797660988,
+    "titulo_es": "Forzando el acceso a 'Project Phoenix' de Discord mediante interceptación de red y modificación de configuración",
+    "resumen": "El artículo describe un método no oficial para acceder a la nueva interfaz de Discord, 'Project Phoenix', incluso para usuarios que no tienen acceso anticipado. Esto se logra modificando la configuración del lanzador de Discord para apuntar directamente a la aplicación Phoenix y, posteriormente, utilizando una herramienta de interceptación de red como Proxyman para modificar las respuestas del servidor. Específicamente, se busca una respuesta del servidor que contenga un 'experiment ID' y se modifica para indicar que el usuario está habilitado para usar Phoenix. El método implica la manipulación de archivos de configuración locales y la alteración del tráfico de red, lo que probablemente infrinja los términos de servicio de Discord.",
     "categoria": "Desarrollo de Software"
   },
   {
-    "id": 50926093,
-    "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
-    "score": 270,
-    "time": 1797454991,
-    "titulo_es": "Astigmo: Una fuente de código evolucionada para astigmatismo vertical",
-    "resumen": "El artículo detalla la creación de 'Astigmo', una fuente de código personalizada diseñada para mejorar la legibilidad para personas con astigmatismo vertical. El autor desarrolló un modelo de distorsión visual simulando el efecto del astigmatismo (un desenfoque lineal cerca de la vertical) y utilizó este modelo para evolucionar una fuente. El proceso implicó la creación de un modelo de 'borrón' que se aplicaba a representaciones de caracteres. Se desarrolló una pequeña red neuronal para 'leer' franjas de tres caracteres (incluyendo el desenfoque simulado) y predecir el carácter central. Esta red neuronal se entrenó con miles de fuentes reales y configuraciones de caracteres, aprendiendo a distinguir caracteres confusos bajo la distorsión simulada. La red neuronal actuó como el 'evaluador' en un proceso evolutivo, recompensando la legibilidad y las formas de caracteres esenciales mientras penalizaba defectos. La evolución se centró en la capacidad de identificar el carácter central incluso cuando se ve afectado por el desenfoque de los caracteres adyacentes. Si bien la red neuronal automatizó gran parte del proceso, el autor tuvo que realizar ajustes manuales para refinar ciertos caracteres. El resultado es una fuente que mejora la comodidad visual al programar en condiciones que exacerban el astigmatismo.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50935913,
-    "url": "https://www.bxfoundry.com/bx3d/",
-    "score": 214,
-    "time": 1797516339,
-    "titulo_es": "Un Codec de Escena 3D Experimental para la Nintendo Entertainment System",
-    "resumen": "El artículo describe BX3D, un prototipo de motor 3D experimental y codec de escena para la Nintendo Entertainment System (NES) que se ejecuta en hardware original sin aceleración 3D. El proyecto, liderado por Benj Edwards, utiliza técnicas de representación basadas en tiles y dithering para simular gráficos 3D complejos, inspirándose en los codecs de video de la era Sega CD. El demo 'Oblo at River Fork' muestra un juego de plataformas 3D donde el jugador controla a un personaje y la cámara, con el cartucho almacenando múltiples vistas pre-renderizadas y una biblioteca de tiles. El código fue generado en su totalidad por OpenAI Codex. El sistema aprovecha el mapper MMC5 para mejorar la paleta de colores por tile y maneja sprites en múltiples tamaños para simular profundidad. Se compara con otros ejemplos tempranos de 3D en NES como 'Elite' y demos de vidstige.",
-    "categoria": "Hardware"
-  },
-  {
-    "id": 50940786,
-    "url": "https://mojolang.org/releases/v1.3.0/",
-    "score": 155,
-    "time": 1797534151,
-    "titulo_es": "Novedades en Mojo: Enums, Unions, Guard Statements y Mejoras de Rendimiento",
-    "resumen": "El artículo detalla las últimas adiciones y mejoras en el lenguaje de programación Mojo. Introduce nuevos tipos de declaración de datos: 'enums' para conjuntos fijos de casos nombrados y 'unions' para tipos con casos que pueden contener datos propios, ambos utilizables con patrones de 'match' y 'case'. Se presenta la sentencia 'guard' para salidas tempranas basadas en condiciones booleanas o patrones, manteniendo las vinculaciones en el ámbito del bloque actual. Se amplía el manejo de excepciones con múltiples 'except' tipados y un 'except' final, además de advertencias de compilación para errores no manejados o cláusulas inalcanzables. La inferencia de tipos para 'lambdas' se mejora, permitiendo omitir tipos explícitos. Se ha añadido soporte para 'interior origins' en la biblioteca estándar, que identifica referencias potencialmente invalidables por mutaciones del contenedor padre, crucial para la gestión de memoria y la seguridad. Se destacan mejoras significativas de rendimiento tanto en la biblioteca estándar como en el compilador, especialmente para código con muchas parametrizaciones. Finalmente, se mencionan actualizaciones importantes en la documentación, incluyendo una nueva 'Tour of Mojo', guías de interoperabilidad con C, y documentación expandida sobre propiedad, destrucción de valores y restricciones, con soporte para mensajes de error personalizados.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 50936130,
-    "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-    "score": 250,
-    "time": 1797517322,
-    "titulo_es": "Vulnerabilidad de Ejecución de Comandos en PHP por Codificación Multibyte",
-    "resumen": "El artículo detalla una vulnerabilidad crítica en PHP que permite la ejecución arbitraria de comandos. La falla reside en cómo las funciones `escapeshellcmd()` y `php_escape_shell_cmd()` (utilizada por `mail()`) manejan caracteres multibyte en diferentes locales. Específicamente, cuando un byte que forma parte de un carácter multibyte válido es también un metacaracter de shell (como '|'), PHP puede interpretarlo erróneamente y no escaparlo adecuadamente. Esto ocurre porque `php_mblen()` utiliza la configuración `LC_CTYPE` para determinar la longitud de los caracteres. Si un carácter se considera multibyte, PHP copia todos sus bytes a la salida sin una verificación exhaustiva de sintaxis de shell. Un atacante puede explotar esto inyectando secuencias de bytes maliciosas que, interpretadas por el shell como operadores, permiten la ejecución de comandos con los privilegios del proceso PHP. La vulnerabilidad también se manifiesta en Windows debido a las conversiones de codificación de página de código, donde un byte de GBK puede convertirse en un metacaracter de shell independiente, o viceversa, un carácter UTF-8 puede verse afectado por metacaracteres de shell insertados por PHP. En entornos POSIX, la discrepancia entre la codificación esperada por PHP (basada en `setlocale()`) y la del shell (basada en `env`) puede llevar a que bytes finales de caracteres UTF-8 se interpreten como bytes iniciales de caracteres multibyte, escapando erróneamente el carácter siguiente. Una solución implementada consiste en escapar los caracteres multibyte byte a byte y añadir una cadena vacía entre bytes problemáticos y el carácter de escape para evitar la interpretación errónea por parte de la librería C del shell.",
+    "id": 50955223,
+    "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+    "score": 485,
+    "time": 1797618059,
+    "titulo_es": "La agencia tributaria británica decidió no arreglar una vulnerabilidad de seguridad de seis años, lo que llevó a una filtración masiva de datos",
+    "resumen": "El artículo detalla cómo Su Majestad de Ingresos y Aduanas (HMRC), la agencia tributaria del Reino Unido, fue multada por la Comisión de Información (ICO) por no parchear una vulnerabilidad conocida (CVE-2017-10271) en su servidor Oracle WebLogic. A pesar de conocer la vulnerabilidad desde marzo de 2023 y clasificarla como de 'riesgo aceptable' debido a una migración planeada, la agencia no arregló el fallo. Cinco meses después, hackers explotaron esta vulnerabilidad para acceder a los servidores de HMRC y robar los nombres y direcciones de 8.5 millones de personas. La intrusión no fue detectada por HMRC hasta enero de 2024, alertados por el Centro Nacional de Ciberseguridad del Reino Unido. El HMRC aún no ha notificado a los afectados, quienes, según el propio informe de la agencia, podrían ser objetivo de ataques de phishing y sus datos vendidos en la dark web. La política de parcheo de HMRC requería arreglos de alto riesgo en 30 días, y los estándares gubernamentales en 14 días. El HMRC justificó la demora en la complejidad del parcheo y la posible interrupción de servicios. La ICO determinó que el riesgo a los datos personales superaba el costo del parcheo y que la brecha podría haberse evitado. Los atacantes extrajeron datos en múltiples ocasiones, permaneciendo activos en la red hasta al menos octubre de 2023, e intentaron explotar una segunda vulnerabilidad. HMRC tampoco había realizado escaneos de vulnerabilidades ni pruebas de penetración antes del incidente. El parcheo del sistema afectado no se completó hasta diciembre de 2024. La ICO concluyó que HMRC violó la legislación de protección de datos británica entre 2018 y 2024.",
     "categoria": "Ciberseguridad"
   },
   {
-    "id": 50937027,
-    "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
-    "score": 226,
-    "time": 1797520645,
-    "titulo_es": "Dispositivo accesorio USB con sensor Time of Flight VL53L9 (dToF 3D LiDAR) y IMU de 6 ejes",
-    "resumen": "El artículo describe un dispositivo USB compacto y de bajo costo que integra un sensor LiDAR avanzado VL53L9 de Time of Flight directo (dToF) y una unidad de medición inercial (IMU) de 6 ejes. Diseñado para robótica móvil, micro-UAVs e investigación académica de SLAM, el hardware está fabricado en KiCad. Se ofrece como un dispositivo \"plug-and-play\" USB-C. La comunicación se realiza a través de un dispositivo CDC USB (puerto serie virtual) utilizando paquetes binarios compactos. La profundidad se calcula en el host utilizando la biblioteca de procesamiento de STMicroelectronics y la calibración del sensor. El dispositivo se controla mediante caracteres ASCII simples desde un terminal serie. La placa tiene unas dimensiones de 34x30 mm con orificios de montaje M3, ideal para drones pequeños. Se menciona la disponibilidad futura de dispositivos ensamblados y una aplicación web para visualización en tiempo real de la nube de puntos 3D, mapa de profundidad, gráficos de la IMU y orientación, con capacidades de grabación/reproducción. El diseño del hardware y el código del proyecto se liberan bajo la Licencia MIT.",
-    "categoria": "Hardware"
-  },
-  {
-    "id": 50943225,
-    "url": "https://seriot.ch/security/macos_securityd_system.html",
-    "score": 92,
-    "time": 1797543851,
-    "titulo_es": "securityd permite a procesos locales obtener la clave maestra del llavero del sistema",
-    "resumen": "Se ha descubierto una vulnerabilidad en `securityd` de macOS que permite a procesos locales obtener la clave maestra del llavero del sistema a través de la API legacy CSSM keychain, específicamente llamando a `CSSM_DeriveKey` con `cred = NULL`. Esta llamada se completa sin requerir ninguna autenticación o autorización del usuario, incluso para procesos que no son de administrador o que se ejecutan en un entorno sandbox. La clave recuperada permite el descifrado sin conexión de elementos del llavero del sistema. Los exploits `poc1.c` y `poc2.c` demuestran cómo extraer la clave maestra y usarla para descifrar contraseñas Wi-Fi y otros elementos sensibles del llavero. La vulnerabilidad reside en la función `KeychainDatabase::extractMasterKey`, que ignora el argumento `cred`, y en el proceso de validación de ruta de acceso `belongsToSystem()` que permite el acceso sin restricciones a claves almacenadas en `/var/db/SystemKey` si el camino comienza con `/Library/Keychains/`. Esto significa que un atacante local puede obtener credenciales sensibles como contraseñas Wi-Fi, VPN, credenciales de unión a Active Directory, tokens de inscripción MDM y claves privadas.",
-    "categoria": "Ciberseguridad"
-  },
-  {
-    "id": 50949205,
-    "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
-    "score": 44,
-    "time": 1797587447,
-    "titulo_es": "La IA en la Guerra: El Caso del Proyecto Maven y su Impacto en Daños Civiles",
-    "resumen": "El artículo analiza el Proyecto Maven, un programa de guerra algorítmica del Pentágono que utiliza inteligencia artificial (IA) para la detección de objetivos y el análisis de patrones de vida mediante la fusión y análisis de datos de múltiples fuentes (drones, radar, satélites). Se detalla cómo los algoritmos de visión por computadora de Maven, entrenados con grandes volúmenes de imágenes y video, se desplegaron en zonas de conflicto para identificar objetos y objetivos, acelerando así el proceso de toma de decisiones militares. El artículo destaca la controversia generada por el uso de esta tecnología, citando el caso de Barakat, un civil sirio herido durante una operación antiterrorista donde se sospecha que Maven desempeñó un papel en la identificación errónea de su vehículo. Se menciona la participación inicial de Google y la posterior de Palantir como socio tecnológico, desarrollando el sistema \"Maven Smart System\" para la visualización y fusión de datos. La investigación subraya la introducción rápida y potencialmente peligrosa de la IA en la guerra, cuestionando su impacto real en la reducción de daños colaterales y la precisión de los ataques, y planteando dudas sobre su rol en incidentes históricos.",
+    "id": 50962553,
+    "url": "https://mlnews.fyi/",
+    "score": 24,
+    "time": 1797665136,
+    "titulo_es": "Transformar documentos de investigación y sesiones de agentes en explicadores visuales, hojas de referencia en vivo y una biblioteca en la nube con capacidad de búsqueda",
+    "resumen": "La herramienta descrita permite la conversión automática de artículos de investigación y sesiones de agentes (probablemente relacionados con IA o aprendizaje automático) en diversos formatos de salida visuales y dinámicos. Estos incluyen explicadores visuales en formato de diapositivas, hojas de referencia en vivo para benchmarks y una biblioteca en la nube organizable y consultable. Se enfoca en contenido de aprendizaje automático (ML), ofreciendo explicaciones visuales diarias, opiniones de investigadores, podcasts y guías, además de evaluaciones en vivo. La interfaz permite interactuar con modelos como Claude, Codex o Cursor para generar 'explicadores visuales' de artículos o 'decks de comparación de evaluaciones'. El resultado final integra diapositivas, gráficos, diagramas y tablas en vivo dentro de un único documento, facilitando la comprensión y comunicación de conceptos complejos de ML y resultados de evaluaciones.",
     "categoria": "IA"
+  },
+  {
+    "id": 50913514,
+    "url": "https://github.com/leanmcp/papersolver",
+    "score": 24,
+    "time": 1797384393,
+    "titulo_es": "SolverPaper y SolverNeDO: Nuevos Solvers de Simulación de Papel para Newton con Plasticidad de Pliegues",
+    "resumen": "El artículo describe dos nuevos solvers de simulación de papel para el motor de física Newton: SolverPaper y SolverNeDO. Ambos solvers están diseñados para manejar la compleja física del papel, incluyendo la plasticidad de los pliegues, que permite que las arrugas mantengan su forma una vez dobladas. SolverPaper utiliza una formulación XPBD con restricciones de longitud de arista y simulación de contacto de partículas-forma. SolverNeDO, por otro lado, emplea un método de minimización de potencial implícito de Euler sin proyección de restricciones, y se basa en un enfoque de aprendizaje automático (entrenado en escenas de papel para minimizar el potencial incremental). Ambos solvers se ejecutan en GPU y se integran con el sistema de Newton, declarando atributos personalizados para el comportamiento del papel (daño, plasticidad). Se comparan con el solver VBD (Viscoelastic Body Dynamics) estándar de Newton, mostrando mejoras en la simulación de pliegues y el comportamiento del origami. Se discuten las limitaciones, como el contacto de herramientas de SolverPaper, y se presentan ejemplos de uso con robots (Franka arms) y escenas de simulación de papel puro (plegado de tarjetas, bombas de agua, etc.). El artículo también menciona el entrenamiento de redes neuronales para SolverNeDO y las pruebas realizadas en hardware como NVIDIA L4, destacando la viabilidad y el rendimiento de estas nuevas aproximaciones.",
+    "categoria": "Ciencia y Matematica"
   }
 ]
