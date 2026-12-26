@@ -1,182 +1,245 @@
 [
   {
-    "id": 50991550,
-    "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-    "score": 1306,
-    "time": 1797865191,
-    "titulo_es": "Guía práctica y directa para iniciarse en LLMs y modelos abiertos",
-    "resumen": "El artículo ofrece una introducción técnica y pragmática sobre cómo empezar a trabajar con modelos neuronales y LLMs de pesos abiertos (open-weight), tanto en entornos locales como mediante proveedores de inferencia alojados en la nube. Explica la arquitectura modular de las soluciones de agentes de IA, descomponiéndolas en: el 'agent harness' (la interfaz o middleware que gestiona la interacción, como OpenCode o Goose), el servidor de la API de inferencia (responsable del enrutamiento, guardrails y registro) y el propio modelo de lenguaje. Asimismo, analiza los requisitos y la viabilidad del hardware necesario según la escala del modelo, recomendando herramientas como OpenRouter para acceder a modelos de frontera alojados, Hugging Face para la descarga de modelos y runtimes como LM Studio para la inferencia local en hardware de consumo.",
+    "id": 51059526,
+    "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+    "score": 146,
+    "time": 1798280778,
+    "titulo_es": "Tessera: pantallas táctiles sencillas y atractivas para Home Assistant en paneles ESP32 económicos",
+    "resumen": "Tessera (anteriormente ESP Screens) es un proyecto que proporciona firmware y herramientas para transformar pantallas táctiles económicas basadas en ESP32 (de 2,8 a 10,1 pulgadas, como CYD, Guition y Waveshare) en paneles de control para Home Assistant. Mediante la aplicación integrada Tessera Screen Manager, permite flashear dispositivos vía USB, actualizarlos por Wi-Fi y diseñar interfaces interactivas con un editor visual de arrastrar y soltar, eliminando la necesidad de configuraciones complejas en YAML o MQTT.",
+    "categoria": "Hardware"
+  },
+  {
+    "id": 51054158,
+    "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+    "score": 704,
+    "time": 1798234197,
+    "titulo_es": "El fin del software tal como lo conocemos: El auge del desarrollo impulsado por agentes de IA",
+    "resumen": "El autor expone una reflexión técnica sobre el impacto transformador de los modelos avanzados de inteligencia artificial en la ingeniería de software. A través de herramientas de desarrollo autónomo y modelos como GPT-6, tareas de extrema complejidad —como la ingeniería inversa masiva, la descompilación de videojuegos para su ejecución nativa en plataformas no soportadas, la elusión de esquemas de cifrado como FairPlay y la creación desde cero de emuladores QEMU funcionales para iOS con aceleración gráfica y soporte de periféricos— se han vuelto triviales y realizables en cuestión de días, alterando de forma irreversible los paradigmas tradicionales del desarrollo.",
     "categoria": "IA"
   },
   {
-    "id": 51049676,
-    "url": "https://github.com/cl3m/swift-native",
-    "score": 21,
-    "time": 1798207349,
-    "titulo_es": "Desarrollo de Aplicaciones Nativas iOS y Android con Swift y Hot Reload",
-    "resumen": "El artículo describe una nueva tecnología que permite escribir aplicaciones nativas para iOS y Android utilizando Swift y un estilo similar a SwiftUI. La propuesta principal es tener una única base de código Swift que genere vistas nativas en ambas plataformas. Permite el uso de características de SwiftUI como View structs, @State y NavigationStack, con hot reload en segundos y manteniendo el estado. Para componentes específicos de plataforma (ej. gráficos), se pueden integrar vistas nativas escritas en SwiftUI para iOS y Jetpack Compose para Android. La herramienta requiere un entorno de desarrollo específico (Xcode, Node.js, Swift toolchain, Android Studio) y no funciona con Expo Go en su forma de demostración, necesitando una aplicación propia. Menciona dos enfoques: 'Skip' (SwiftUI en iOS, Compose en Android, sin motor JS, listo para producción) y 'Swift Native' (un motor y layout unificado, hot reload en ambas, testeo sin simulador, pero con un motor JS incluido y es más joven). Se compara la velocidad de actualización con React y se mencionan las inspiraciones del proyecto (Blood Native, Angular Native, multiplatform-compose).",
+    "id": 51060935,
+    "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
+    "score": 48,
+    "time": 1798292619,
+    "titulo_es": "Blizzard suspende la publicación de mapas en Arcade tras incidentes de distribución de malware",
+    "resumen": "Blizzard desactivó temporalmente la publicación de mapas personalizados en el modo Arcade tras detectar archivos sospechosos cacheados en las computadoras de varios usuarios. Los análisis de la comunidad apuntan al uso de previsualizaciones de imágenes PNG en mapas personalizados como vector de entrega para el troyano njRAT, permitiendo la descarga automática al navegar por el menú. Jugadores y analistas sugieren implementar escaneos automatizados de seguridad, validación de integridad de archivos y firmas digitales previas a la distribución para mitigar vulnerabilidades en la cadena de contenido generado por usuarios.",
+    "categoria": "Ciberseguridad"
+  },
+  {
+    "id": 51058956,
+    "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+    "score": 43,
+    "time": 1798275313,
+    "titulo_es": "¿Está rota GNU libc? Pérdida de monotonicidad en la raíz cúbica",
+    "resumen": "El autor analiza un comportamiento inesperado en la función de raíz cúbica (cbrt) de GNU libc, donde la propiedad matemática de monotonicidad estricta (x < y ⇒ ∛x < ∛y) no se mantiene para valores en punto flotante extremadamente cercanos. Al examinar el manual y el código fuente de glibc, se destaca que la biblioteca no garantiza propiedades analíticas como la monotonicidad ni redondeos exactos para funciones no estrictamente estandarizadas por IEEE 754, explorando las implicaciones de diseño y la evolución histórica de las aproximaciones de punto flotante en C.",
     "categoria": "Desarrollo de Software"
   },
   {
-    "id": 51045612,
-    "url": "https://nithinbekal.com/posts/ruby-4-1/",
-    "score": 241,
-    "time": 1798167534,
-    "titulo_es": "Ruby 4.1.0: Mejoras en Compiladores JIT, Ractors y Más",
-    "resumen": "Ruby 4.1.0 se lanza el 25 de diciembre de 2026, introduciendo mejoras significativas. El compilador ZJIT se considera ahora listo para producción y compite fuertemente con YJIT, superándolo en varios benchmarks, aunque YJIT sigue siendo más rápido en el calentamiento inicial. Los Ractors, aunque aún no recomendados para producción general, están más cerca de ser viables en aplicaciones Rails, con mejoras en la recolección de basura propia. Se ha implementado la carga perezosa para gemas de visualización de errores (error_highlight, syntax_suggest, did_you_mean), reduciendo drásticamente el tiempo de arranque. Se introduce AbstractMethodError para definir métodos abstractos de forma más clara. Otras adiciones notables incluyen tap_each para depurar enumeradores perezosos, una nueva funcionalidad para reemplazar caracteres en strings mediante un hash, un método counterpart a 'ancestors' para obtener la jerarquía completa de módulos y clases, autoload_relative para autoloading relativo a archivos, la congelación por defecto de símbolos convertidos a strings, una función para obtener múltiples valores de variables de entorno, y una optimización para la conversión de símbolos a enteros que evita asignaciones intermedias.",
+    "id": 51055742,
+    "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+    "score": 114,
+    "time": 1798245554,
+    "titulo_es": "El fosfuro de niobio supera al cobre como conductor en nanocables para la industria de chips",
+    "resumen": "Investigadores de la Universidad de Stanford descubrieron que el fosfuro de niobio (NbP) presenta menor resistividad eléctrica que el cobre a escalas nanométricas (5-6 nm de ancho y 1,5 nm de espesor). A diferencia del cobre, cuyo confinamiento físico degrada la conducción debido a la rugosidad superficial relativa, la resistividad del NbP disminuye a medida que los nanocables se vuelven más delgados. Este semimetal opera a temperatura ambiente y es compatible con las técnicas estándar de fabricación de la industria de semiconductores, posicionándose como una alternativa viable para interconexiones de alta densidad en futuras generaciones de chips.",
+    "categoria": "Hardware"
+  },
+  {
+    "id": 51050669,
+    "url": "https://docs.inference.coop/",
+    "score": 403,
+    "time": 1798213794,
+    "titulo_es": "IA, gobernada en conjunto",
+    "resumen": "The Inference Cooperative es una iniciativa comunitaria que ofrece servicios de inferencia de modelos de inteligencia artificial ética mediante una infraestructura compartida y cooperativa. Los miembros contribuyen con cuotas bajo una escala móvil a cambio de acceso a interfaces de chat y APIs de IA, contando con el patrocinio fiscal de la organización sin fines de lucro Metagov.",
+    "categoria": "IA"
+  },
+  {
+    "id": 51060211,
+    "url": "https://mossward.li/articles/a-year-of-grapheneos/",
+    "score": 35,
+    "time": 1798286953,
+    "titulo_es": "Un año usando GrapheneOS tras abandonar iOS y los ecosistemas cerrados",
+    "resumen": "El autor detalla su migración técnica hacia un entorno centrado en la privacidad y el endurecimiento de la seguridad, destacando su experiencia de un año utilizando GrapheneOS en un Google Pixel en sustitución de iOS. Analiza los beneficios del desacoplamiento de servicios propietarios y telemetría invasiva de las grandes tecnológicas, resaltando una notable optimización en la duración de la batería al prescindir de procesos en segundo plano, así como una reducción drástica en la exposición de datos personales y huella digital frente a intermediarios de datos publicitarios.",
+    "categoria": "Ciberseguridad"
+  },
+  {
+    "id": 51049398,
+    "url": "https://grugbrain.dev/",
+    "score": 705,
+    "time": 1798205744,
+    "titulo_es": "Pensamientos sobre el desarrollo de software recolectados por Grug",
+    "resumen": "El artículo, escrito desde la perspectiva de un desarrollador con \"cerebro de grug\", enfatiza la simplicidad y la aversión a la complejidad en el desarrollo de software. La complejidad se describe como un \"demonio espiritual\" que infecta las bases de código y dificulta el trabajo, a menudo introducido por desarrolladores bien intencionados o gerentes de proyecto que no temen o desconocen su peligro. La principal arma contra este \"demonio\" es decir \"no\" a nuevas funcionalidades o abstracciones innecesarias. Cuando \"no\" no es una opción, se recomienda la regla del 80/20 para encontrar soluciones pragmáticas y menos complejas. También se menciona la importancia de refactorizar el código adecuadamente, aunque se advierte sobre la dificultad de dar consejos generales sobre este tema. El autor contrasta este enfoque de \"no\" con la \"carrera de roca brillante\" que a menudo se promueve, sugiriendo que la simplicidad y la entrega de valor son más importantes a largo plazo, incluso si eso significa sacrificar el ascenso profesional convencional.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 51058093,
+    "url": "https://github.com/resarytrew/bookworm",
+    "score": 62,
+    "time": 1798266735,
+    "titulo_es": "Bookworm: Lector 3D de Libros Digitales con Estantería Local y en la Nube",
+    "resumen": "Bookworm es un lector de libros digitales que soporta formatos PDF, EPUB, FB2, TXT y CBZ, ofreciendo una experiencia de lectura inmersiva con transiciones de página realistas en 3D, anotaciones manuscritas y control de iluminación. Gestiona una estantería local en el navegador y opcionalmente sincroniza a través de una base de datos Firestore en la nube, utilizando un sistema de acceso basado en códigos privados sin recuperación. La aplicación se basa en Node.js y React, con PDF.js para el renderizado de PDFs y un motor de paginación propio para otros formatos. El desarrollo y despliegue se gestionan a través de GitHub Pages, con una opción de producción que utiliza PostgreSQL. El acceso a la nube se cifra con AES-GCM, y se recomienda mantener copias de seguridad independientes.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 51054657,
+    "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+    "score": 116,
+    "time": 1798238047,
+    "titulo_es": "Exposiciones virtuales exploran el impacto duradero de la patente de Bell",
+    "resumen": "El artículo detalla la celebración del 150 aniversario de la patente del teléfono de Alexander Graham Bell, organizada por IEEE y otras organizaciones. Se destaca la importancia histórica y continua de las patentes, especialmente en el campo de las comunicaciones. Se mencionan exposiciones virtuales y documentales que exploran el trabajo de Bell, su desarrollo del telégrafo armónico utilizando señales analógicas en lugar de digitales para transmitir voz, y su posterior éxito en la transmisión de sonidos y la primera llamada telefónica. El artículo también contextualiza el trabajo de Bell dentro de la historia de la comunicación, desde las cartas hasta la Internet y la inteligencia artificial, y reconoce sus logros a través de tres \"IEEE Milestones\". Se traza la influencia de Bell, incluyendo la educación de su padre en \"visible speech\" y su propia transición de la enseñanza de la elocución a la investigación tecnológica.",
+    "categoria": "Hardware"
+  },
+  {
+    "id": 51047663,
+    "url": "https://github.com/1c3d1v3r/C-Portify",
+    "score": 249,
+    "time": 1798189955,
+    "titulo_es": "Kit de conversión de USB-B a USB-C C-Portify",
+    "resumen": "C-Portify es un kit de conversión que permite reemplazar conectores USB-B 'through hole' por conectores USB-C. El kit requiere soldadura de un conector J1, resistencias R1 y R2, y la placa frontal. Se describe el proceso de soldadura de la placa frontal y las almohadillas laterales, mencionando la opción de omitir la placa frontal si no se utiliza un recinto. Se destaca que el diseño original utilizaba agujeros 'castellated' pero se descartó para reducir costes. Se ofrecen kits DIY y kits ensamblados para venta en la zona UE, con detalles de contacto y licencia.",
+    "categoria": "Hardware"
+  },
+  {
+    "id": 51051998,
+    "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+    "score": 144,
+    "time": 1798221469,
+    "titulo_es": "El Domo del Telescopio Extremadamente Grande (ELT) Completa una Rotación de 180 Grados",
+    "resumen": "El Extremely Large Telescope (ELT) en Chile ha alcanzado un hito significativo: la rotación completa de su domo de 6,000 toneladas métricas en 180 grados. Este domo, con 262 pies de alto y 305 pies de ancho, se mueve independientemente del telescopio para minimizar vibraciones y mejorar la claridad de las observaciones. Utiliza un sistema de 36 carros sobre rieles invertidos, similar a un miniferrocarril. La rotación inicial, realizada a una velocidad controlada de 0.03 grados por segundo durante aproximadamente 100 minutos, permitió la verificación del sistema. Una vez operativo, el domo podrá completar esta maniobra en unos 90 segundos. El ELT, que será el telescopio óptico más grande del mundo, está diseñado para buscar planetas similares a la Tierra, signos de vida extraterrestre y las primeras galaxias. Se espera que la construcción del domo se complete el próximo año, seguida de la instalación del espejo y la calibración, previendo su plena operatividad en 2029.",
+    "categoria": "Ciencia y Matematica"
+  },
+  {
+    "id": 51052301,
+    "url": "https://austinhenley.com/blog/challengingprojects.html",
+    "score": 228,
+    "time": 1798223187,
+    "titulo_es": "Construyo herramientas para la gente",
+    "resumen": "El artículo discute la creación de proyectos de software como una forma de aprendizaje para desarrolladores. Presenta dos ejemplos principales: un editor de texto y un juego simple. Para el editor de texto, se enfoca en la implementación de funcionalidades básicas como un cursor de texto movible, selección, inserción y eliminación de texto, destacando la importancia de estructuras de datos eficientes para almacenar el contenido y la gestión del comportamiento del cursor. Sugiere añadir características como deshacer/rehacer (utilizando patrones como Memento o Command) y ajuste de línea (word wrapping), que implican separar la representación visual de la lógica de almacenamiento. Para el juego simple, se enfatiza el uso de librerías gráficas de bajo nivel (SDL, SFML, PyGame) en lugar de motores completos. Los puntos clave de aprendizaje incluyen el dibujo en pantalla, el ciclo de juego (game loop) que maneja la actualización del estado y la representación visual, el procesamiento de entradas del usuario (teclado, ratón), la gestión de objetos de juego y sus estados (usando patrones como Factory), y la aplicación de la lógica del juego (actualización de posiciones, detección de colisiones, condiciones de fin de juego). El artículo promueve la construcción iterativa y la exploración de diferentes enfoques y patrones de diseño para profundizar la comprensión.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 51053272,
+    "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+    "score": 173,
+    "time": 1798229139,
+    "titulo_es": "Natalie: Un Compilador de Ruby y el Impacto de la IA en el Desarrollo de Software",
+    "resumen": "El artículo narra la evolución de Natalie, un proyecto personal de compilador de Ruby iniciado en 2019. Inicialmente concebido como un proyecto \"solo por diversión\" y desarrollado a un ritmo pausado con la ayuda de numerosos colaboradores, el autor experimentó una crisis existencial al darse cuenta de que las herramientas de IA como Claude podían superar sus propias habilidades de depuración y desarrollo. Esta percepción, comparada con la de un programador de ensamblador de antaño, lo llevó a reevaluar sus objetivos. Inspirado por la capacidad de las IAs para acelerar el desarrollo, decidió reescribir partes de Natalie en Rust, utilizando GPT-6 como herramienta para mejorar la compatibilidad y el rendimiento. El objetivo final es que Natalie alcance un nivel de madurez que permita su uso en el despliegue de software real, reconociendo que si bien el desarrollo manual tiene su encanto, la eficiencia y la escalabilidad que ofrecen las IAs son fundamentales para el envío de software en la actualidad.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 51025885,
+    "url": "https://eieio.games/shellvetica/",
+    "score": 1469,
+    "time": 1798046028,
+    "titulo_es": "Shellvetica: Un Sistema Operativo Tipo Unix en una Fuente",
+    "resumen": "Shellvetica es un sistema operativo moderno y portable similar a Unix que se ejecuta dentro de una fuente TrueType. Está diseñado para usuarios de Unix, ofreciendo funcionalidades básicas de procesamiento de datos (como cut, grep) y edición de texto con `ed`. Opera respetando las convenciones de permisos de archivos y directorios de Unix. Su distribución se realiza completamente a través de un archivo de fuente, sin depender de JavaScript. Aunque puede funcionar en algunos navegadores modernos, puede presentar problemas en Safari. Se pueden descargar el sistema y su licencia, y se requiere instalación manual de la fuente. El soporte para sistemas operativos no Unix, como Windows, es limitado. Los errores se pueden reportar a eieiogames@gmail.com, pero no hay garantía de respuesta.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 51027595,
+    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "score": 1983,
+    "time": 1798053465,
+    "titulo_es": "Inteligencia para la Nueva Economía Mundial",
+    "resumen": "Una coalición de defensores de la IA de código abierto está uniéndose en Washington para influir en la legislación y contrarrestar a los grandes laboratorios de IA. Buscan educar al Congreso sobre los beneficios de la IA de código abierto, oponerse a regulaciones que consideran perjudiciales (como la TRACE Act) y proponer alternativas. Organizaciones como la Finney Foundation, Hugging Face, DeFi Education Fund, Open Intelligence Foundation y Mozilla están liderando este esfuerzo, buscando amplificar su mensaje a través de eventos y la colaboración con grupos no tecnológicos. Se enfrentan a desafíos regulatorios y a la influencia de grandes jugadores, pero ven una oportunidad para que el código abierto gane terreno ante el escrutinio de rivales como Nvidia. La Casa Blanca parece tener una postura más favorable a la IA de código abierto, considerándola un antídoto contra la consolidación del poder y un impulsor de la competencia.",
+    "categoria": "IA"
+  },
+  {
+    "id": 51049767,
+    "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+    "score": 161,
+    "time": 1798207911,
+    "titulo_es": "La Hipótesis de Riemann Generalizada y la Reciprocidad de Langlands",
+    "resumen": "El artículo introduce una propuesta para un nuevo conjunto de problemas matemáticos post-milenio, inspirados en los problemas del Milenio originales. El primer problema propuesto, la 'Gran Hipótesis de Riemann', amplía la Hipótesis de Riemann original, que trata sobre las raíces de la función zeta de Riemann, a las funciones zeta de diversas 'formas' (definidas por ecuaciones polinómicas) y, más generalmente, a las funciones L de 'motivos' abstractos. La Gran Hipótesis de Riemann conjetura la ubicación de los ceros y polos de estas funciones L, con el objetivo de unificar la comprensión de estas propiedades en una vasta red de objetos matemáticos interconectados, incluyendo la 'reciprocidad de Langlands', que establece profundas relaciones entre diferentes áreas de las matemáticas, como la teoría de números y el análisis armónico.",
+    "categoria": "Ciencia y Matematica"
+  },
+  {
+    "id": 51058253,
+    "url": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+    "score": 38,
+    "time": 1798268566,
+    "titulo_es": "SonicBoom v0.2.0: Computación Vulkan 1.2+ para IA en Dispositivos",
+    "resumen": "SonicBoom v0.2.0 representa un avance significativo en la computación de IA cross-vendor utilizando Vulkan 1.2+. Su objetivo principal es permitir que hardware no-CUDA ejecute modelos de IA de manera eficiente, con un binario de tamaño reducido que se integra fácilmente en sistemas existentes, incluyendo dispositivos móviles. La versión se centra en la optimización de shaders Vulkan y ha pasado pruebas exhaustivas en hardware NVIDIA y Intel. La librería compartida, de solo 14.5 MiB, permite la inferencia de LLMs y modelos de IA de 7 modalidades directamente en aplicaciones C, C++ o Guile, eliminando la dependencia de Python y entornos de contenedores. La arquitectura está diseñada para ser portable, soportando Vulkan 1.2 sin suposiciones de warp-32 y UMA zero-copy, cumpliendo las restricciones de smartphones y SoCs de borde. Se fomenta la integración directa en aplicaciones Android/ARM64 para inferencia en dispositivo. Al utilizar Vulkan y Mesa de código abierto, SonicBoom opera en un stack de software libre (GPLv3+), promoviendo la transparencia y auditabilidad a través de un SBOM verificable. Esto contrasta con las APIs opacas en la nube y las complejas dependencias de Python, defendiendo la soberanía individual y la democracia computacional.",
+    "categoria": "IA"
+  },
+  {
+    "id": 51048204,
+    "url": "https://github.com/D-Modem",
+    "score": 99,
+    "time": 1798195934,
+    "titulo_es": "D-Modem: Un Softmodem V.92 de Código Abierto para Conectar Sistemas Antiguos a Redes Modernas",
+    "resumen": "El artículo describe D-Modem, un proyecto de software de código abierto que implementa un softmodem V.92. Su objetivo principal es permitir la conexión de módems dial-up, terminales y computadoras antiguas a sistemas telefónicos modernos utilizando protocolos SIP y VoIP. El conjunto D-Modem incluye el propio softmodem (desarrollado en C++ y Go con soporte para múltiples estándares como V.92, V.90, V.34, etc.), aplicaciones de escritorio (Windows, macOS, Linux, Haiku) y móviles (Android, iOS) que integran el módem con clientes de terminal y SSH, un sistema telefónico (D-PBX) similar a Asterisk/FreePBX para servicios de módems y BBS, y hardware de código abierto (adaptadores serie RP2040, módems USB para línea telefónica). También menciona drivers para Windows 95-XP y soporte para tarjetas de telefonía DAHDI. El proyecto se enfoca en la compatibilidad con diversos estándares, módems externos y hosts, promoviendo la interoperabilidad entre tecnologías de comunicación antiguas y modernas.",
     "categoria": "Desarrollo de Software"
   },
   {
     "id": 51045657,
     "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-    "score": 169,
+    "score": 286,
     "time": 1798167917,
-    "titulo_es": "Un backdoor descubierto en Anacron y las implicaciones para la seguridad del software libre",
-    "resumen": "El artículo detalla un incidente de seguridad donde se introdujo un backdoor en Anacron, una utilidad de cron para sistemas Unix-like. El backdoor pasó desapercibido durante aproximadamente un año, a pesar de haber sido revisado por el mantenedor y haber llegado a distribuciones como Debian y Ubuntu. A diferencia del reciente ataque a XZ, este backdoor no tuvo un impacto de rendimiento notable, lo que dificultó su detección accidental. Se clasifica como una escalada de privilegios local, pero su larga permanencia y el hecho de que no fue descubierto internamente resaltan vulnerabilidades en los procesos de revisión de código y la dependencia de revisiones manuales. El autor explora la ineficacia de algunas mitigaciones sugeridas tras el caso XZ, como requerir más firmas de commits, debido a la falta de personal y la posibilidad de que los atacantes manipulen el proceso de ganancia de confianza. Se plantea la hipótesis de que las herramientas de IA, específicamente los modelos LLM, podrían ser efectivas para detectar este tipo de backdoors, incluso sin acceso al código fuente. El artículo concluye reflexionando sobre si la mejor estrategia para proteger a los usuarios de software libre es apoyarse en LLMs (incluso locales) o mantener una postura de evitación, reconociendo la necesidad de debatir estas opciones.",
+    "titulo_es": "Un backdoor en Anacron y las lecciones aprendidas para la seguridad del software libre",
+    "resumen": "El artículo analiza un incidente de seguridad en Anacron, donde un backdoor permaneció sin ser detectado durante aproximadamente un año. A diferencia del ataque a xz, este backdoor se incrustó de manera sutil en el código fuente, evadiendo revisiones convencionales y pasando desapercibido por su bajo impacto en el rendimiento. A pesar de no ser un vector de acceso remoto inmediato, su presencia en distribuciones como Debian y Ubuntu subraya la vulnerabilidad de los sistemas de software libre. Se discuten las limitaciones de las mitigaciones sociales y de revisión de código tradicionales, proponiendo la evaluación del uso de Modelos de Lenguaje Grandes (LLMs) como una herramienta potencial para la detección de código malicioso, incluso en software propietario, y planteando la cuestión de cómo equilibrar esta tecnología con la protección de los usuarios y el ecosistema del software libre.",
     "categoria": "Ciberseguridad"
   },
   {
-    "id": 51043148,
-    "url": "https://calif.io/research/airdrop",
-    "score": 392,
-    "time": 1798148551,
-    "titulo_es": "Cadena completa de AirDrop 0-click a partir de un error TLS, más un segundo ataque utilizando credenciales de dispositivo robadas",
-    "resumen": "El artículo detalla una vulnerabilidad de seguridad en iOS 27.3, específicamente en la implementación de TLS por parte de Apple a través de BoringSSL. Un error (CVE-2026-114015) permite a un atacante interceptar conexiones TLS. Los investigadores de Calif han explotado esto para crear una cadena de ataque 0-click para AirDrop, incluso cuando la configuración de seguridad está en 'Solo Contactos'. El ataque se inicia enviando una tarjeta de Navidad en formato PDF a un iPhone 18 Pro. El PDF malicioso, combinado con exploits posteriores para iOS 27.3, permite la ejecución remota de código sin interacción del usuario. La vulnerabilidad principal reside en la función `boringssl_helper_copy_certificates_from_CRYPTO_BUFFERs` en `libboringssl.dylib`, donde un manejo incorrecto de certificados malformados o ausentes por parte de BoringSSL (que opera en modo 'buffers' sin validación X.509 completa) permite la explotación. El parche de Apple corrige este comportamiento haciendo que el fallo de análisis en la posición 0 sea fatal. El artículo también menciona un segundo vector de ataque que utiliza credenciales de dispositivo robadas y proporciona Indicadores de Compromiso (IoCs).",
+    "id": 51049698,
+    "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+    "score": 201,
+    "time": 1798207526,
+    "titulo_es": "Ladybird 2026.52.0: Nuevas funciones y actualizaciones",
+    "resumen": "Ladybird 2026.52.0 introduce nuevas funcionalidades orientadas al usuario final y al desarrollador, incluyendo la capacidad de extensiones para utilizar barras laterales (sidebars), la implementación de prompts de inicio de sesión para sitios que requieren autenticación y sugerencias predictivas mientras se completan campos de formularios. Las actualizaciones se manejan de forma nativa en macOS, a través del gestor de paquetes en Linux, y también se ofrece descarga directa desde el sitio oficial.",
+    "categoria": "Frontend"
+  },
+  {
+    "id": 51051727,
+    "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+    "score": 77,
+    "time": 1798220119,
+    "titulo_es": "Plataforma de IA para la Cadena de Suministro en Centros de Datos Utilizando Google Cloud y Agentes",
+    "resumen": "El artículo describe la construcción de una plataforma interna de IA para la cadena de suministro en centros de datos, abordando los cuellos de botella en la planificación y seguimiento de activos de infraestructura eléctrica y mecánica con largos plazos de fabricación. La solución se basa en Google Cloud, utilizando componentes como Agent Development Kit (ADK), Gemini 4 Hydrogen, BigQuery y Spanner. La plataforma emplea un enrutador semántico basado en conceptos de negocio como contratos versionados para gestionar la complejidad de múltiples fuentes de datos (ERP, portales de proveedores, BOMs). Expone un modelo de datos unificado y un catálogo de esquemas a través de un servidor Remote MCP, sirviendo tanto a equipos de operaciones (con un asistente interactivo) como a ingenieros (para el desarrollo rápido de herramientas internas y agentes de codificación en IDEs). La plataforma ha demostrado su valor al identificar proactivamente desabastecimientos de equipos críticos (chillers) y acelerar el desarrollo de herramientas de auditoría y análisis de datos de la cadena de suministro.",
+    "categoria": "IA"
+  },
+  {
+    "id": 51053511,
+    "url": "https://github.com/daedlock/hyperbox",
+    "score": 207,
+    "time": 1798230419,
+    "titulo_es": "Hyperbox: Un cliente de correo electrónico rápido escrito en Rust",
+    "resumen": "Hyperbox es un cliente de correo electrónico multiplataforma (Linux, macOS, Windows) desarrollado en Rust. Ofrece una interfaz unificada para gestionar múltiples cuentas de correo, integrando un calendario y enlaces de reserva de citas. Destaca por mantener el correo del usuario localmente en el ordenador, utilizando el protocolo JMAP cuando está disponible para una comunicación más eficiente en lugar de IMAP/SMTP. Se diferencia de otras aplicaciones al renderizar el contenido del correo mediante litehtml y dibujarlo directamente en la GPU, evitando el uso de motores de navegador web. La aplicación implementa su propia gestión de actualizaciones y ofrece opciones de personalización en apariencia y atajos de teclado. Se menciona un proceso de auditoría de seguridad para la integración con Gmail/Google Workspace y una política de privacidad sobre el envío de datos de uso anónimos, que pueden ser desactivados. La instalación se describe para varios sistemas operativos, incluyendo gestores de paquetes de Linux como Nix y Homebrew para macOS, así como instaladores y opciones portátiles para Windows.",
+    "categoria": "Desarrollo de Software"
+  },
+  {
+    "id": 51050196,
+    "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+    "score": 617,
+    "time": 1798210750,
+    "titulo_es": "Detección de backdoor en NixOS y análisis de ligolo-ng",
+    "resumen": "El artículo detalla la detección de un programa backdoor, identificado como una versión personalizada de ligolo-ng, en un portátil NixOS. El backdoor se comunicaba con un servidor C2 (pytorch-models-cdn.com / 139.180.189.72). El usuario no pudo rastrear la instalación a cambios en su configuración de NixOS o home-manager, a pesar de que ClamAV no lo detectó. Se exploraron posibles vectores de entrada, incluyendo servicios proxy de IA de terceros, aunque no se confirmó esta vía. La investigación continuó con el uso de `strace` y la habilitación de `auditd` para monitorizar la posible reaparición del programa. El incidente subraya la importancia de la procedencia del software y la dificultad de auditar configuraciones complejas como las de NixOS.",
     "categoria": "Ciberseguridad"
   },
   {
-    "id": 51039008,
-    "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-    "score": 529,
-    "time": 1798126971,
-    "titulo_es": "Hackintosh 2.0: macOS en hardware Arm con 128 núcleos y GPUs AMD",
-    "resumen": "El artículo describe la exitosa ejecución nativa de macOS en el hardware Thelio Astra (con CPU Ampere Altra Max de 128 núcleos) y Raspberry Pi 5, apodado \"Hackintosh 2.0 (Arm edition)\". Se detalla la implementación de drivers Metal personalizados para GPUs AMD discretas y la GPU VideoCore VII del Pi, permitiendo un rendimiento competitivo en tareas específicas como la generación de tokens en LLMs y cómputo Metal, superando a modelos de Mac mini y Mac Pro con Apple Silicon en ciertas métricas. Se abordan desafíos como la optimización de UI, el soporte de aceleración Metal para Safari y aplicaciones como Weather, y la superación de límites de núcleos de CPU impuestos por Apple mediante modificaciones en el kernel XNU. A pesar de las limitaciones y la falta de soporte oficial, el proyecto abre la puerta a la experimentación con macOS en hardware Arm no-Apple, destacando el potencial para cargas de trabajo altamente paralelas y la expansión de E/S a través de PCIe.",
-    "categoria": "Hardware"
-  },
-  {
-    "id": 51046539,
-    "url": "https://meetevenlab.vercel.app/",
-    "score": 94,
-    "time": 1798178070,
-    "titulo_es": "Herramientas gratuitas de color para CSS, JavaScript, Python y shaders",
-    "resumen": "El artículo presenta Evenlab, un sistema de color diseñado para mejorar la manipulación del color en diversas aplicaciones de desarrollo. A diferencia de HSL, Evenlab mantiene la legibilidad del texto al cambiar el matiz y ofrece funciones para generar tonos, gradientes y colores de gráficos coincidentes. Se compara con otros espacios de color como Oklab, CIELAB y CAM16, destacando sus fortalezas en la creación de paletas, gráficos y gradientes, y su rendimiento en azules. El artículo detalla cómo usar Evenlab a través de CSS (con un plugin PostCSS y hoja de estilo nativa), JavaScript (con un archivo independiente o como complemento para Color.js/culori/D3), Python (con NumPy y Matplotlib) y shaders (GLSL). Se enfatiza su capacidad para preservar el contraste, su adaptabilidad a diferentes espacios de color y su integración fluida en flujos de trabajo de desarrollo web y de gráficos.",
-    "categoria": "Frontend"
-  },
-  {
-    "id": 51025885,
-    "url": "https://eieio.games/shellvetica/",
-    "score": 1422,
-    "time": 1798046028,
-    "titulo_es": "Shellvetica: Un Sistema Operativo Tipo Unix que Corre Dentro de una Fuente",
-    "resumen": "Shellvetica es un sistema operativo moderno y portable inspirado en Unix que se ejecuta dentro de un archivo de fuente TrueType. Está diseñado para usuarios de Unix, ofreciendo funcionalidades básicas de procesamiento de datos (como 'cut' y 'grep') y edición de texto con 'ed'. Respeta las convenciones de permisos de archivos y directorios de Unix. Su distribución es completamente a través de un archivo de fuente, sin depender de JavaScript. Se ha demostrado su funcionamiento en aplicaciones como Apple Pages y algunos navegadores modernos, aunque puede presentar problemas en Safari. El proyecto permite la descarga del sistema operativo y su licencia, y utiliza glifos de Wei Huang's Fragment Mono. Se recomienda instalar la fuente y seleccionarla en un editor de texto para usar Shellvetica. Algunas características pueden no funcionar en sistemas operativos no Unix como Windows. Los errores se pueden reportar a eieiogames@gmail.com, aunque no se garantiza una respuesta.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 51030842,
-    "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-    "score": 306,
-    "time": 1798069816,
-    "titulo_es": "El Problema Difícil de la Conciencia: ¿Una Cuestión de Percepción o Computación?",
-    "resumen": "El artículo explora el 'problema difícil de la conciencia', que se refiere a cómo la materia inerte da lugar a la experiencia subjetiva, la autoconciencia y el valor moral. Presenta dos posturas principales: que es el misterio más grande del universo o que es trivial y reducible a la computación neuronal. El autor investiga si las diferencias en la percepción de la conciencia se correlacionan con variaciones psicológicas como la afantasia (incapacidad para visualizar mentalmente), la disociación (sensación de irrealidad) o la dificultad en la interocepción (percepción de las sensaciones corporales). Sin embargo, un estudio realizado a través de una encuesta no encontró correlación significativa entre estas variaciones psicológicas y la opinión de los encuestados sobre la dificultad del problema de la conciencia. Curiosamente, se encontró una correlación significativa entre la preocupación por amenazas futuras (como el terrorismo habilitado por IA, el calentamiento global o el retroceso democrático) y una mayor percepción del problema de la conciencia como un misterio fascinante, sugiriendo que el nivel de ansiedad ante problemas complejos y existenciales podría influir en cómo se aborda la cuestión de la conciencia.",
-    "categoria": "Ciencia y Matematica"
-  },
-  {
-    "id": 51048483,
-    "url": "https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html",
-    "score": 15,
-    "time": 1798198760,
-    "titulo_es": "Experiencia con las gafas de audio Nuance Audio",
-    "resumen": "El artículo detalla la experiencia del autor con las gafas de audio Nuance Audio, adquiridas para mejorar la audición en entornos ruidosos. Se discuten la velocidad de entrega, el diseño del producto, la configuración de la aplicación, las preocupaciones sobre la privacidad de datos (requiriendo cuenta y compartiendo telemetría opcional), y las limitaciones técnicas como la conexión a un solo dispositivo. El autor compara estas gafas con otras soluciones como tapones para los oídos y auriculares, destacando la alta barrera de precio inicial y las mejoras introducidas por ofertas y reembolsos.",
-    "categoria": "Hardware"
-  },
-  {
-    "id": 51028540,
-    "url": "https://adam.am/saysans/",
-    "score": 253,
-    "time": 1798058069,
-    "titulo_es": "Fuente Gratuita con Pistas de Pronunciación para Inglés Americano",
-    "resumen": "El artículo describe 'Say Sans', una fuente tipográfica diseñada para proporcionar pistas de pronunciación visuales para el inglés americano. La fuente es adaptable, permitiendo ocultar algunas pistas mediante un control deslizante. La tecnología subyacente analiza las palabras circundantes para determinar la pronunciación correcta, dejando las palabras ambiguas sin pistas. Las pistas se representan con caracteres especiales (por ejemplo, una 'i' roja para el sonido /ɪ/ y 'eye' para el sonido /aɪ/). La fuente es una versión temprana, probada con motores de texto en macOS, Chrome y Safari, pero no en Windows o Google Docs. Se proporciona en formatos TTF y WOFF2 para instalación local y uso web, requiriendo soporte para fuentes de color. Se recomienda ajustar el interlineado para acomodar las pistas.",
-    "categoria": "Frontend"
-  },
-  {
-    "id": 51035762,
-    "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
-    "score": 196,
-    "time": 1798108413,
-    "titulo_es": "TinyRink: App de iPhone para comentar y editar videos de hockey de mesa en tiempo real",
-    "resumen": "TinyRink es una aplicación para iPhone desarrollada para rastrear en tiempo real la posición del disco y de los 12 jugadores en un juego de hockey de mesa. Utiliza técnicas de visión por computadora para lograrlo: primero, se realiza una calibración de la vista cenital del tablero de juego mediante la correspondencia de publicidad en el hielo con una foto de referencia usando ORB de OpenCV y calculando una homografía; el seguimiento de los jugadores se realiza luego mediante flujo óptico. Para la detección de jugadores bajo cambios de iluminación, se ajustan los canales de color RGB en áreas específicas y se inferen las posiciones basándose en cascos y camisetas. La detección del disco, inicialmente desafiante debido a su tamaño y posibles oclusiones, se mejora con un filtro de Kalman para predecir su movimiento. Adicionalmente, se entrenó una red neuronal convolucional (CNN) pequeña (4,761 parámetros, 19 kB) para clasificar la probabilidad de que un objeto detectado sea realmente el disco, utilizando secuencias de imágenes temporales. La aplicación genera automáticamente comentarios en vivo y un resumen con los mejores momentos del juego.",
+    "id": 51057625,
+    "url": "https://github.com/openpol-world/openpol",
+    "score": 11,
+    "time": 1798261560,
+    "titulo_es": "OpenPOL: IA Abierta para la Protección de Todos",
+    "resumen": "OpenPOL es un proyecto de código abierto que busca construir una IA global y accesible, con el objetivo inicial de proteger a individuos, empresas y grupos que sufren ataques en línea. Aunque la IA aún no existe, el proyecto presenta un prototipo interactivo y establece contactos oficiales para 119 países. Se enfoca en la protección debido a la alta incidencia de pérdidas económicas por estafas (9 de cada 100 adultos perdieron dinero según la Global Anti-Scam Alliance, 2026). La iniciativa se rige por seis reglas inmutables: no atacar a nadie, no vender datos, servir a ninguna entidad particular, priorizar al atacado, no permitir el mando unipersonal y no crear criptomonedas propias. La participación se fomenta a través de contribuciones de trabajo, que otorgan derechos de voto. El desarrollo requiere Node.js 24 y no tiene dependencias externas. El código fuente está disponible bajo la licencia AGPL-3.0. La comunidad se autodenomina la 'policía digital de la comunidad', enfatizando que no son una autoridad oficial ni tienen relación con OpenPol.org ni con los artistas Patti Smith y Fred \"Sonic\" Smith, de cuya canción proviene el lema.",
     "categoria": "IA"
   },
   {
-    "id": 51042528,
-    "url": "https://arjunbajaj.com/roc-is-sans-io/",
-    "score": 156,
-    "time": 1798144816,
-    "titulo_es": "Roc: Un Lenguaje Funcional Puro con un Enfoque en la Separación de Efectos",
-    "resumen": "El artículo describe Roc, un nuevo lenguaje de programación funcional, rápido y amigable, destacando su característica principal: la pureza forzada por el compilador. En Roc, las funciones que realizan efectos secundarios (como I/O) deben finalizar con '!' y no pueden ser llamadas por funciones puras. Los efectos secundarios no existen en la biblioteca estándar de Roc; en su lugar, deben ser proporcionados por una 'plataforma' externa. Esta plataforma expone funciones del host (escritas en lenguajes como Rust, Zig, Go, C/C++) al programa Roc, incluyendo la gestión de memoria y manejadores de errores, además de las funciones de I/O necesarias. Esta separación estricta entre el código Roc y los efectos del host promueve el modelo de programación 'sans-io', donde el comportamiento determinista se encapsula en funciones puras y el I/O se maneja solo en las capas superiores. Esto facilita las pruebas de simulación determinista (DST) y la verificación de corrección, ya que se pueden sustituir plataformas reales por simuladas. Se compara esta tendencia con Zig, que también introduce interfaces de I/O pasadas como parámetros. Mantener el I/O fuera de las bibliotecas permite su reutilización multiplataforma, como se ilustra con las bibliotecas http y roc-pg, donde la lógica de datos está en Roc y las operaciones de I/O específicas de la plataforma se proporcionan externamente.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 51048456,
-    "url": "https://pixelart.studio/",
-    "score": 58,
-    "time": 1798198471,
-    "titulo_es": "Editor Online y Aplicación de Escritorio para Crear Juegos con IA",
-    "resumen": "El artículo describe una plataforma para crear juegos, destacando un editor online y una aplicación de escritorio que utilizan IA para generar código y guías a partir de ejemplos existentes. Se menciona la posibilidad de integrar el editor como un servidor remoto en clientes, con opciones de inicio de sesión en el navegador o mediante una clave sin inicio de sesión en el cliente. El enfoque principal es la creación de juegos, asistida por IA, y la accesibilidad a través de herramientas web y de escritorio.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 51023662,
-    "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
-    "score": 187,
-    "time": 1798036751,
-    "titulo_es": "Análisis Crítico de Pangram: Precisión y Fiabilidad de los Detectores de IA",
-    "resumen": "El artículo presenta una investigación exhaustiva sobre la herramienta de detección de contenido generado por IA, Pangram. El autor, actuando como arquitecto de software senior, detalla cómo descubrió limitaciones significativas en la precisión de Pangram. Se observaron altas tasas de falsos positivos, donde contenido humano legítimo fue marcado erróneamente como generado por IA. Las pruebas demostraron que modificaciones aparentemente triviales en el texto, como cambiar un año o reemplazar sinónimos ('smartphone' por 'cellphone'), podían alterar drásticamente los resultados de detección. Se construyeron modelos de IA propios del autor, inspirados en la metodología publicada por Pangram, revelando que los detectores aprendían a depender de información cronológica y de patrones sutiles del texto. Se logró demostrar cómo un artículo generado por ChatGPT, con modificaciones mínimas, podía ser clasificado como 100% escrito por humanos con alta confianza. La investigación también evidenció inconsistencias entre versiones de Pangram (4.0 vs. 4.1) y la volatilidad de los resultados incluso en la misma versión del modelo a lo largo del tiempo. Las conclusiones plantean serias dudas sobre la fiabilidad de estos detectores, especialmente en entornos de alto riesgo donde la precisión es crucial.",
+    "id": 51056536,
+    "url": "https://mindstalk.net/vinge/vinge-sing.html",
+    "score": 49,
+    "time": 1798251824,
+    "titulo_es": "La Singularidad Tecnológica",
+    "resumen": "El artículo postula que en las próximas tres décadas (aproximadamente entre 2005 y 2030) la humanidad creará inteligencia artificial superior a la humana. Este evento, denominado la Singularidad, marcará el fin de la era humana tal como la conocemos. El progreso tecnológico, acelerado exponencialmente por inteligencias superiores, se volverá incontrolable y transformará la realidad a una velocidad sin precedentes, similar a la transición de la vida animal a la humana en la Tierra. Se discuten los posibles medios para alcanzar esta inteligencia (principalmente mejoras en hardware informático) y las implicaciones existenciales para la humanidad, planteando la cuestión de si es evitable o si se puede guiar para asegurar la supervivencia humana.",
     "categoria": "IA"
   },
   {
-    "id": 51041097,
-    "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-    "score": 140,
-    "time": 1798137237,
-    "titulo_es": "La importancia de los archivos de cabecera (header files) para la ingeniería de software moderna",
-    "resumen": "El artículo defiende la práctica de separar las declaraciones de la API pública en archivos de cabecera (header files), argumentando que, a pesar de ser una característica primitiva de C/C++, ofrece beneficios cruciales para la ingeniería de software moderna. Aunque los lenguajes modernos a menudo colapsan la interfaz y la implementación en un solo archivo y han superado los problemas técnicos que los archivos de cabecera resolvían para los compiladores (como la compilación separada), el autor sostiene que la separación explícita de la interfaz pública es fundamental para la gestión de la complejidad del software. Los archivos de cabecera actúan como un contrato claro y centrado en el usuario, especificando la interfaz pública de un módulo sin detalles de implementación. El autor propone una versión modernizada de los archivos de cabecera que se centraría exclusivamente en la API pública, a diferencia de C/C++ que a menudo incluyen detalles de implementación privada (como miembros privados, plantillas y funciones inline). La falta de una especificación de interfaz clara y separada conduce a la confusión y dificulta la comprensión del contrato de un módulo. Las herramientas de generación de documentación se consideran el análogo más cercano en lenguajes modernos a la función de los archivos de cabecera.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 51021064,
-    "url": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
-    "score": 107,
-    "time": 1798021751,
-    "titulo_es": "Cómo funciona el 'cortar' archivos entre aplicaciones y por qué es un desafío",
-    "resumen": "El artículo explica la diferencia fundamental entre el comportamiento de 'cortar' (cut) en editores de texto y sistemas de gestión de archivos. En editores, 'cortar' es una operación combinada de 'copiar y eliminar' que ocurre inmediatamente. Sin embargo, al cortar archivos en un gestor de archivos, la operación es más compleja: se copia el archivo y se marca internamente como 'cortado'. Al pegar dentro del mismo gestor, se realiza un 'mover'. Pero al pegar en una aplicación externa (como un cliente de mensajería), se comporta como una copia normal, dejando el original intacto. Esto se debe a que eliminar el archivo original antes de confirmar la acción en la aplicación receptora sería arriesgado (ej. cancelar el envío). A diferencia del texto, la eliminación del archivo ocurre al pegar, no al copiar. Se concluye que el corte de archivos no funciona de manera consistente entre aplicaciones y no hay una abstracción simple y unificada. Se menciona como ejemplo positivo el enfoque de macOS, que distingue entre 'copiar aquí' y 'mover aquí' al pegar, y la metáfora del 'estante' (shelf) de NextStep como una alternativa interesante para gestionar objetos temporales.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 51036170,
-    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-    "score": 1246,
-    "time": 1798111989,
-    "titulo_es": "Jensen Huang: Nvidia será una empresa de modelos de IA de vanguardia y alquilará, no venderá, chips donde existan dudas",
-    "resumen": "El CEO de Nvidia, Jensen Huang, en su primera entrevista tras ser restituido, declara que la compañía se posicionará como una empresa de modelos de IA de vanguardia. Nvidia se centrará en modelos abiertos que los socios afinan para sistemas especializados en diversas áreas como lenguaje, IA física, robótica humanoide, conducción y biología. Aunque competidores como OpenAI, Anthropic y Google mantendrán el liderazgo en modelos de propósito general, Nvidia buscará la excelencia en nichos específicos mediante el post-entrenamiento.  La estrategia de seguridad de Nvidia se basará en modelos abiertos y gratuitos para la defensa, y la compañía reforzará su cumplimiento normativo con un oficial de cumplimiento y un equipo de inteligencia para rastrear el uso de sus chips y compartir información con el gobierno de EE.UU.  Una parte clave de la nueva estrategia es un modelo de negocio de alquiler de chips en lugar de venta, donde Nvidia retendrá la propiedad y monitorizará la tecnología a lo largo de toda la cadena de suministro, buscando generar ingresos recurrentes significativos. Huang también abordó sus errores personales y su regreso completo a la compañía.",
-    "categoria": "IA"
-  },
-  {
-    "id": 51040683,
-    "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
-    "score": 152,
-    "time": 1798135016,
-    "titulo_es": "El Futuro del Modelo de Negocio de la App Store de Apple Ante la Caída de los Costos de Desarrollo de Software",
-    "resumen": "El artículo argumenta que el mercado de aplicaciones comerciales está al borde del colapso debido a la inminente caída de los costos de desarrollo de software, que se acercarán a cero. Si bien existirán aplicaciones de alta calidad que requerirán un esfuerzo considerable, el promedio del costo de desarrollo disminuirá drásticamente, democratizando la creación de apps. Esta tendencia pone en riesgo el modelo de negocio actual de la App Store de Apple, particularmente su comisión del 30%. Apple, que ha defendido este modelo en litigios, podría encontrarse protegiendo un sistema obsoleto. El autor sugiere que la reinvención de la App Store es crucial, haciendo eco de análisis previos sobre las implicaciones de las aplicaciones gratuitas y la distribución fuera de la tienda, anticipando un futuro donde la mayoría de las aplicaciones sean gratuitas y el modelo actual sea insostenible.",
-    "categoria": "Desarrollo de Software"
-  },
-  {
-    "id": 51011477,
-    "url": "https://thinkingmachines.ai/news/inkling-interaction/",
-    "score": 243,
-    "time": 1797966236,
-    "titulo_es": "Inkling Interaction: Colaboración en Tiempo Real con Modelos de IA",
-    "resumen": "El artículo presenta Inkling Interaction, un nuevo modelo de IA diseñado para la colaboración en tiempo real a través de diversas modalidades. Las características clave incluyen la inteligencia inherente a la interacción (el modelo es proactivo y contextual), y la salida paralela (maneja tareas agentivas y fusiona resultados sin interrumpir la presencia). Se describen casos de uso como tutoría inteligente, asistencia discreta, multitarea en un playground, control de robots, tutoriales de video interactivos, co-creación musical y adaptabilidad de comportamiento. La tecnología se basa en micro-turnos alineados en el tiempo y un modelo de interacción rápido combinado con razonamiento backend, permitiendo acciones como escuchar, hablar, llamar a herramientas y procesar sus resultados, con un control contextual sobre cuándo intervenir o esperar. Se abre una lista de espera para la API de Interaction para desarrolladores.",
+    "id": 51055548,
+    "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+    "score": 39,
+    "time": 1798244397,
+    "titulo_es": "Proyección Curativa: Una Defensa en Tiempo de Ejecución para Redes Neuronales Resistentes a la Radiación",
+    "resumen": "El artículo presenta \"Projection Healing\", una técnica de defensa en tiempo de ejecución diseñada para proteger modelos de aprendizaje profundo desplegados en entornos hostiles, como naves espaciales, detectores de partículas y reactores nucleares. Estos entornos están expuestos a radiación de alta energía que puede corromper los pesos y activaciones de los modelos al afectar la memoria (como la HBM apilada en GPUs). A diferencia de los códigos de corrección de errores (ECC) estándar que fallan ante errores de múltiples bits comunes en dispositivos apilados, Projection Healing detecta y repara daños en los pesos y activaciones durante la inferencia. Se basa en la hipótesis de la variedad (manifold hypothesis), que postula que las representaciones latentes de los datos de entrenamiento residen en un subespacio de baja dimensión. Los errores de bits, al ser perturbaciones aleatorias, tienden a sacar estas representaciones del subespacio. El método identifica el daño examinando cuánto se mueve una representación al ser proyectada en un subespacio fijo (como la base DCT-II). Si una representación se desvía significativamente y concentradamente del subespacio, se considera dañada y se procede a su reparación, devolviéndola al subespacio esperado sin necesidad de copias adicionales de la red. En hardware comercial, esta técnica proporciona aproximadamente el doble de supervivencia frente a fallos inducidos por radiación.",
     "categoria": "IA"
   }
 ]
